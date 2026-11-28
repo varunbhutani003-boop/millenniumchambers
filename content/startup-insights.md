@@ -1,5 +1,25 @@
 # Startup Insights
 
+## Startup Insights — 28 Nov 2026
+
+### Regulatory Watch
+
+- DPDP: Consent Manager registration is now open (framework in force from 13 November 2026; portal launched 14 November 2026). The Ministry of Electronics and Information Technology has confirmed that the registration framework for Consent Managers under the Digital Personal Data Protection Act, 2023 took effect on 13 November 2026, and its Secretary has launched the portal [dpbi.gov.in](https://dpbi.gov.in) for applications to the Data Protection Board of India. Only companies incorporated in India may apply, they must show adequate technical, operational and financial capacity, and the minimum net worth is ₹2 crore. The Board assesses each application against Rule 4 and the First Schedule of the DPDP Rules, 2025 and may register companies that qualify. A Consent Manager is a registered intermediary through which a person can give, manage, review and withdraw consent across the businesses that hold their personal data.
+
+### Founder Takeaway
+
+Nothing new applies to an ordinary startup at this stage: the November 2026 step concerns only companies that want to operate as Consent Managers. The obligations that reach every business handling personal data (notice and consent, security safeguards, breach intimation, retention limits, children's data and data principal rights) are scheduled to apply from 13 May 2027, a little under six months away. What does change is the planning assumption. Once Consent Managers are registered, a user may send or withdraw consent through one of them instead of through the company's own app, so consent records and withdrawal handling are worth designing with that route in mind. Startups building consent-management products should read the First Schedule conditions before applying. Our [DPDP guide for startups](/dpdp-act-compliance-startups-india) sets out the full timeline.
+
+### Sources
+
+- [PIB — Consent Manager Registration Framework comes into effect; MeitY Secretary launches online registration portal (14 Nov 2026)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336151)
+
+- [Inc42 — DPDP Act implementation: MeitY opens Consent Manager registration portal](https://inc42.com/buzz/dpdp-act-implementation-meity-opens-consent-manager-registration-portal/)
+
+- [LiveLaw — DPDP Dilemma: Consent Managers are ready. Is India's Data Protection Board? (26 Nov 2026)](https://www.livelaw.in/articles/dpdp-dilemma-consent-managers-india-data-protection-board-560111)
+
+This update is general information, not legal advice.
+
 ## Startup Insights — Week of 11 Nov 2026
 
 ### Funding Roundup
