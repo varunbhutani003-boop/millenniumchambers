@@ -22,7 +22,9 @@ Members hold office for the period the employer specifies, up to three years. An
 
 ### Who can be the external member
 
-The Act does not ask for the external member to be a woman. What it asks for is independence from the employer and familiarity with the subject. The Rules of 2013, in describing the same expression for Local Committees, treat a social worker with at least five years' experience in the field, or a person familiar with labour, service, civil or criminal law, as a person familiar with the issues relating to sexual harassment. Employers generally apply the same yardstick to the Internal Committee, which is why advocates are frequently nominated.
+The Act does not ask for the external member to be a woman. What it asks for is independence from the employer and real familiarity with the subject: membership of an NGO or association committed to the cause of women, or familiarity with the issues relating to sexual harassment.
+
+General legal qualifications are not enough on their own. Rule 4 of the 2013 Rules, which mentions persons familiar with labour, service, civil or criminal law, applies to Local Committees, not Internal Committees. In *Ruchika Singh Chhabra v. Air France India* (2018), the Delhi High Court rejected an employer's reliance on that Rule and held its committee invalid because nothing on record showed the external member's experience of sexual harassment matters or any NGO link. An employer should therefore keep on file what makes its external member familiar with these issues, such as past committee or inquiry work and POSH training conducted.
 
 A man can therefore serve as external member, provided the committee as a whole still has a woman Presiding Officer and women as at least half of its members. A four-member committee with a woman Presiding Officer and one more woman member meets that test with a male external member. Varun Bhutani accepts a nomination only after checking that the committee's composition will satisfy this requirement.
 
@@ -72,7 +74,7 @@ Failure to constitute the committee, or to comply with the Act, carries a fine o
 Yes. Section 4 of the Act does not require the external member to be a woman. The Presiding Officer must be a woman at a senior level, and at least half of the committee's members must be women, so a male external member is valid as long as the rest of the committee meets those two conditions.
 
 **Can an advocate be the external member?**
-Yes. A person familiar with the issues relating to sexual harassment can fill the seat, and a person familiar with labour, service, civil or criminal law is generally accepted as meeting that description.
+Yes, if the advocate is familiar with the issues relating to sexual harassment, for example through POSH advisory work, committee or inquiry experience, or training. Being an advocate is not by itself enough: the Delhi High Court has held that the Rule on labour, service, civil or criminal law covers Local Committees, not Internal Committees.
 
 **Can one person be external member for several companies?**
 Yes. The Act places no limit, provided the person is independent of each employer and has the time to attend inquiries within the statutory timelines.
