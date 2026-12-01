@@ -42,7 +42,7 @@ Readiness for the Digital Personal Data Protection Act, 2023 and the DPDP Rules,
 
 ### Labour codes and the gig workforce
 
-Compliance under the four Labour Codes, gig and platform-worker arrangements, contractor and employment documentation, POSH policies and HR policies for fast-growing teams.
+Compliance under the four Labour Codes, gig and platform-worker arrangements, contractor and employment documentation, [POSH policies and Internal Committees](/posh-external-member-internal-committee) and HR policies for fast-growing teams.
 
 ### Consumer protection and e-commerce
 
@@ -58,7 +58,7 @@ Road-safety SOPs for rider and delivery fleets, accident-escalation protocols, F
 
 ### ESG, EPR and workplace compliance
 
-Extended Producer Responsibility under the Plastic Waste Management Rules, CSR obligations, POSH policies and internal committees, and ethics and compliance frameworks.
+Extended Producer Responsibility under the Plastic Waste Management Rules, CSR obligations, and ethics and compliance frameworks. Under the POSH Act, 2013: policies, constitution of Internal Committees, serving as the committee's external member, employee awareness sessions and orientation for committee members. See [POSH external member and Internal Committee training](/posh-external-member-internal-committee).
 
 ### Intellectual property
 
