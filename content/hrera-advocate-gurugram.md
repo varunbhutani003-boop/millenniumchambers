@@ -69,6 +69,8 @@ Yes. Advocate Varun Bhutani is enrolled with the Bar Council of Delhi (Enrolment
 **Does the practice also handle builder-side matters?**
 Yes, for developers and landlords, including replies to complaints and review of agreements for compliance with the RERA Act. Conflict checks are run before any matter is taken.
 
+For residents and RWAs: [homebuyer and RWA rights in Gurugram](/homebuyer-rwa-rights-gurugram), covering maintenance charges, handover of common areas and conveyance deeds.
+
 Related: [replying to a legal notice in Gurugram](/reply-to-legal-notice-gurugram) | [debt recovery lawyer in Gurgaon](/debt-recovery-lawyer-gurgaon) | [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
 
 Contact: 325H, Sector 38, Gurugram, Haryana 122001 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in) | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.
