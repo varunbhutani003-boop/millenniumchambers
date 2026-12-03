@@ -1,5 +1,59 @@
 # Startup Insights
 
+## Startup Insights — 3 Dec 2026
+
+### Funding Roundup
+
+November closed at about US$857 Mn across 73 disclosed deals, a 26% rise over October. The rounds below were announced between 23 November and 1 December 2026.
+
+- Astrobase Space Technologies (Bengaluru; reusable medium-lift rockets on a LOX-methane engine) — US$75 Mn Series A led by Peak XV Partners, with a wholly owned subsidiary of the Abu Dhabi Investment Authority, Stargazer Fund and All In Capital; announced 1 Dec 2026.
+
+- Finnable (digital lending) — US$43.8 Mn Series C led by Bharat Value Fund, with Pratithi Investments, NK Squared, TVS Capital and MEMG Family Office; 26 Nov 2026.
+
+- AidenAI (enterprise AI workflows) — US$32 Mn Series A from A91 Partners; 24 Nov 2026.
+
+- Soket AI (Bengaluru; Indian foundation models) — US$27 Mn seed round led by the Government of India's IndiaAI Mission, combining compute support and cash with private investors, alongside the open release of its EKA-1 model; 1 Dec 2026.
+
+- Ambak (Gurugram; home-loan distribution marketplace linking buyers and loan distributors with banks and NBFCs) — US$15 Mn Series A led by Z47 and Quona Capital, with Peak XV (including Surge), AdvantEdge VC and DeVC; the company plans to add construction finance and business loans and enter five new cities by FY28; 1 Dec 2026.
+
+- Green Aero (aerial vehicles) — US$14 Mn Series A led by Crane Ventures, with 3one4 Capital, pi Ventures and Antler; 26 Nov 2026.
+
+- Matters.AI (enterprise AI) — US$12 Mn pre-Series A led by Tanglin Venture Partners, with IIFL, Piper Serica, Kalaari Capital and Endiya Partners; 23 Nov 2026.
+
+- Vegapay (fintech SaaS) — US$10 Mn Series A, a mix of primary and secondary, led by Vertex Ventures Southeast Asia and India and Prosus; 26 Nov 2026.
+
+- GIVA (jewellery D2C) — US$9.7 Mn in debt from BlackSoil; 26 Nov 2026.
+
+- Lawvek (legal AI) — US$550K pre-seed led by Neon Fund, with Inzas Ventures; 24 Nov 2026.
+
+### Regulatory Watch
+
+- RBI: Monetary Policy Committee decision due 4 December 2026. The MPC is meeting from 2 to 4 December. At its October meeting it raised the repo rate by 25 basis points to 5.50% and moved its stance to "calibrated tightening". Lenders reprice floating-rate loans, working-capital lines and venture debt off these decisions, so the outcome is worth checking before signing any new borrowing this month.
+
+- MCA: draft CSR amendments open for comment until 11 December 2026. Public Notice No. 05/05/2026-CSR-MCA (11 Nov 2026) proposes the Companies (Corporate Social Responsibility Policy) Second Amendment Rules, 2026 and a fully replaced Schedule VII, the list of activities that count as CSR. The draft also changes who may implement CSR projects and how implementing agencies update or surrender their CSR-1 registration. It is still a draft, not a final notification.
+
+### Founder Takeaway
+
+Two practical points this week. First, for impact and climate startups that are paid out of corporate CSR budgets, the draft Schedule VII will decide whether your programme still qualifies as CSR spend once the rules are final, so read it against your current contracts and, if it affects you, send comments before 11 December. Second, as Soket AI's round shows, government money now sits alongside private capital in Indian AI rounds. Public funding, compute credits and grants usually come with their own conditions on use, reporting and sometimes intellectual property, so check them against the shareholders' agreement and investor rights before signing, and keep the two sets of obligations consistent. Our [term sheet guide](/term-sheet-startups-india) covers the investor-rights side.
+
+### Sources
+
+- [Entrackr — Indian startup funding rebounds 26% to $857 Mn in November (1 Dec 2026)](https://entrackr.com/)
+
+- [Inc42 — From Finnable To M: Indian startups raised about $147 Mn this week (Nov 23–27)](https://inc42.com/buzz/from-finnable-to-m-indian-startups-raised-about-147-mn-this-week/)
+
+- [FinSMEs — Astrobase Space Technologies raises USD 75M in Series A (1 Dec 2026)](https://finsmes.com/2026/12/astrobase-space-technologies-raises-usd75m-in-series-a-funding.html)
+
+- [TechCrunch — India leads Soket's $27M round (1 Dec 2026)](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions)
+
+- [YourStory — Startup news and updates, daily roundup (1 Dec 2026)](https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-01-2026)
+
+- [BankBazaar — RBI monetary policy 2026 (October decision and next meeting dates)](https://www.bankbazaar.com/finance-tools/emi-calculator/monetary-policy.html)
+
+- [CorpLawUpdates — MCA CSR Rules draft amendments 2026, comments due 11 December](https://www.corplawupdates.in/updates/mca-csr-rules-draft-amendments-2026-schedule-vii)
+
+This update is general information, not legal advice.
+
 ## Startup Insights — 28 Nov 2026
 
 ### Regulatory Watch
