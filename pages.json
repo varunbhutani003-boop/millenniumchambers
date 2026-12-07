@@ -11,32 +11,42 @@
     "title": "Startup Lawyer in Gurgaon (Gurugram) | Advocate Varun Bhutani, Millennium Chambers",
     "description": "Startup lawyer in Gurgaon (Gurugram): Advocate Varun Bhutani, former Head of Legal at venture-backed companies, on founders' agreements, fundraising, contracts, DPDP, Labour Codes and trademarks.",
     "type": "page",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/startup-team-laptops.webp",
+    "image_alt": "Founders working together around laptops"
   },
   "debt-recovery-lawyer-gurgaon": {
     "title": "Debt Recovery Lawyer in Gurgaon (Gurugram) | NBFC, Cheque Bounce, SARFAESI & IBC",
     "description": "Debt recovery lawyer in Gurgaon (Gurugram): Advocate Varun Bhutani on recovering loans and unpaid invoices through legal notices, Section 138 NI Act, SARFAESI, IBC, arbitration and commercial suits.",
     "type": "page",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/rupee-notes.webp",
+    "image_alt": "Indian rupee banknotes"
   },
   "nbfc-fintech-lawyer-gurgaon": {
     "title": "NBFC & Fintech Lawyer in Gurgaon (Gurugram) | Lending Documents, RBI Compliance, Recovery",
     "description": "NBFC and fintech lawyer in Gurgaon (Gurugram): Advocate Varun Bhutani, formerly on Oxyzo's founding legal team, on loan documentation, RBI compliance, digital lending, debt fundraising and recovery.",
     "type": "page",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/mobile-payment.webp",
+    "image_alt": "Paying with a smartphone at a payment terminal"
   },
   "legal-retainer-outside-counsel-startups": {
     "title": "Legal Retainer for Startups: Outside Counsel in Gurgaon (Gurugram) | Millennium Chambers",
     "description": "Monthly legal retainer for startups and growing companies without an in-house lawyer: contracts, notices, compliance, employment, fundraising support and trademarks, from a former Head of Legal.",
     "type": "page",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/handshake.webp",
+    "image_alt": "Two people shaking hands across a desk"
   },
   "india-legal-counsel-foreign-companies": {
     "title": "India Legal Counsel for Foreign Companies & Law Firms | Recovery, Compliance, Licences",
     "description": "India-side legal counsel for foreign companies and law firms: recovering dues from Indian parties, enforcing foreign judgments and awards, FEMA and DPDP compliance, licences and India entry.",
     "type": "page",
     "nav": "Foreign Clients",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/handshake-table.webp",
+    "image_alt": "Business handshake over a wooden table"
   },
   "labour-codes-startups-india-guide": {
     "title": "India's Labour Codes: A Startup Guide (2025 Rollout) | Millennium Chambers",
@@ -50,38 +60,52 @@
     "title": "Startup Insights: Weekly Indian Funding & Regulatory Updates | Millennium Chambers",
     "description": "Weekly roundup of Indian startup funding rounds, SEBI, RBI, MCA and CERT-In regulatory changes, with a practical founder takeaway from a Gurugram startup lawyer.",
     "type": "article",
-    "nav": "Startup Insights"
+    "nav": "Startup Insights",
+    "image": "/assets/img/gurugram-sunset.webp",
+    "image_alt": "Gurugram skyline at sunset"
   },
   "startup-corporate-law-practice-areas-gurugram": {
     "title": "Practice Areas: Startup, Corporate, Debt Recovery & Regulatory Law in Gurugram | Millennium Chambers",
     "description": "Areas of practice at Millennium Chambers, Gurugram: startups and venture capital, contracts, debt recovery and insolvency, NBFC and fintech, DPDP Act, Labour Codes, consumer protection, trademarks and leasing.",
     "type": "page",
-    "nav": "Practice Areas"
+    "nav": "Practice Areas",
+    "image": "/assets/img/law-books.webp",
+    "image_alt": "Law books on a shelf"
   },
   "trademark-registration-startups-india": {
     "title": "Trademark Registration for Startups in India: Step-by-Step | Millennium Chambers",
     "description": "How Indian startups register a trademark: searching, choosing classes, filing Form TM-A, examination replies, opposition and renewal, with a practical founder checklist.",
-    "type": "article"
+    "type": "article",
+    "image": "/assets/img/brand-sketches.webp",
+    "image_alt": "Hand-drawn brand and layout sketches"
   },
   "esop-startups-india-legal-guide": {
     "title": "ESOPs for Startups in India: Legal Basics, Rule 12 & Tax | Millennium Chambers",
     "description": "ESOP law for Indian private companies: Section 62(1)(b) and Rule 12, vesting and exercise rules, DPIIT startup relaxations, taxation and a founder checklist.",
-    "type": "article"
+    "type": "article",
+    "image": "/assets/img/team-at-work.webp",
+    "image_alt": "A team working at laptops in an office"
   },
   "dpdp-act-compliance-startups-india": {
     "title": "DPDP Act Compliance for Startups in India: Timeline & Checklist | Millennium Chambers",
     "description": "DPDP Act 2023 and DPDP Rules 2025 for Indian startups: phased deadlines up to 13 May 2027, consent and notice duties, user rights, penalties up to Rs 250 crore and a checklist.",
-    "type": "article"
+    "type": "article",
+    "image": "/assets/img/padlock-keyboard.webp",
+    "image_alt": "A padlock resting on a keyboard, a symbol of data protection"
   },
   "founders-agreement-startups-india": {
     "title": "Founders' Agreement for Startups in India: What to Put in Writing | Millennium Chambers",
     "description": "What Indian co-founders should agree in writing: equity split and vesting, roles, IP assignment, non-compete limits, exits and disputes, and making terms binding via the AoA.",
-    "type": "article"
+    "type": "article",
+    "image": "/assets/img/signing-agreement.webp",
+    "image_alt": "Signing an agreement with a pen"
   },
   "term-sheet-startups-india": {
     "title": "Term Sheets for Startups in India: Key Clauses Explained | Millennium Chambers",
     "description": "The term sheet clauses Indian founders must understand: valuation and ESOP pool, liquidation preference, anti-dilution, board and consent rights, vesting and the Companies Act/FEMA steps.",
-    "type": "article"
+    "type": "article",
+    "image": "/assets/img/reviewing-documents.webp",
+    "image_alt": "Two people reviewing deal documents at a table"
   },
   "disclaimer": {
     "title": "Disclaimer | Millennium Chambers, Gurugram",
@@ -102,76 +126,102 @@
   "msme-delayed-payment-recovery-msmed-act": {
     "title": "MSME Payment Recovery Under the MSMED Act: 45-Day Rule & MSEFC | Millennium Chambers",
     "description": "How micro and small enterprises recover delayed payments under the MSMED Act: the 45-day rule, interest at three times the RBI bank rate, MSE Facilitation Council and the 75% deposit rule.",
-    "type": "article"
+    "type": "article",
+    "image": "/assets/img/rupee-coins-notes.webp",
+    "image_alt": "Rupee coins and banknotes"
   },
   "reply-to-legal-notice-gurugram": {
     "title": "How to Reply to a Legal Notice in Gurugram: Timelines & Checklist | Millennium Chambers",
     "description": "How businesses in Gurugram (Gurgaon) should handle a legal notice: when a notice is mandatory, Section 138 and Section 12A timelines, what a reply contains and the admission risk under the Limitation Act.",
     "type": "article",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/scales-of-justice.webp",
+    "image_alt": "Statue of justice holding the scales"
   },
   "business-registrations-licences-india": {
     "title": "Business Registrations & Licences in India: Udyam, GST, FSSAI, IEC | Millennium Chambers",
     "description": "Registrations and licences a small business or startup in India usually needs: Udyam, GST, shops and establishments, DPIIT recognition, FSSAI, IEC, trademark and sector licences, explained by a Gurugram advocate.",
     "type": "page",
     "nav": "Registrations & Licences",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/papers-and-pen.webp",
+    "image_alt": "Registration papers and a pen on a desk"
   },
   "licences-gurugram-startup-first-90-days": {
     "title": "Licences a Gurugram Startup Needs in Its First 90 Days | Millennium Chambers",
     "description": "A practical order of registrations for a new startup in Gurugram (Gurgaon): entity, Udyam, shops and establishments, trademark, GST, DPIIT recognition, sector licences and employer registrations.",
-    "type": "article"
+    "type": "article",
+    "image": "/assets/img/laptop-and-papers.webp",
+    "image_alt": "Laptop and paperwork on a wooden table"
   },
   "fssai-registration-licence-2026-turnover-limits": {
     "title": "FSSAI Registration & Licence: 2026 Turnover Limits Explained | Millennium Chambers",
     "description": "FSSAI's revised thresholds from 1 April 2026: registration up to Rs 1.5 crore turnover, State Licence up to Rs 50 crore, Central Licence above, and what small food businesses should check.",
-    "type": "article"
+    "type": "article",
+    "image": "/assets/img/spice-market.webp",
+    "image_alt": "A spice stall in a Delhi market"
   },
   "mca-filings-after-company-incorporation-india": {
     "title": "MCA Filings After Company Incorporation in India: What You Can File Yourself | Millennium Chambers",
     "description": "Post-incorporation and annual MCA filings for a private company: INC-20A, ADT-1, AOC-4, MGT-7A, DPT-3, MSME-1 and director KYC, and which forms a small company can file without a professional.",
-    "type": "article"
+    "type": "article",
+    "image": "/assets/img/desk-filings.webp",
+    "image_alt": "A laptop on a desk ready for online filings"
   },
   "hrera-advocate-gurugram": {
     "title": "HRERA Advocate in Gurugram | RERA Complaints, Refunds & Delayed Possession",
     "description": "RERA complaints before the Haryana Real Estate Regulatory Authority, Gurugram: refunds with interest, delay interest, defects and appeals, with Advocate Varun Bhutani, Sector 38.",
     "type": "page",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/gurgaon-city.webp",
+    "image_alt": "Traffic and tall buildings in Gurgaon"
   },
   "startup-lawyer-delhi": {
     "title": "Startup Lawyer for Delhi Companies | Advocate Varun Bhutani, Millennium Chambers",
     "description": "Startup lawyer for New Delhi companies: Advocate Varun Bhutani (Bar Council of Delhi) on founders' agreements, fundraising, contracts, DPDP, Labour Codes and recovery.",
     "type": "page",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/delhi-skyline.webp",
+    "image_alt": "Delhi skyline with the Lotus Temple in the distance"
   },
   "startup-lawyer-noida": {
     "title": "Startup Lawyer for Noida Companies | Advocate Varun Bhutani, Millennium Chambers",
     "description": "Startup lawyer for Noida and Greater Noida companies: contracts, fundraising, gig-worker and Labour Code compliance, consumer matters and leases, from YesMadam's former Head of Legal.",
     "type": "page",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/office-meeting.webp",
+    "image_alt": "A team meeting in a modern office"
   },
   "cheque-bounce-section-138-guide-businesses": {
     "title": "Cheque Bounce Under Section 138: Deadlines & Process for Businesses | Millennium Chambers",
     "description": "Section 138 cheque bounce for businesses owed money: the 30-day notice, 15-day payment window, where to file, interim compensation and mistakes to avoid.",
     "type": "article",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/cash-in-hand.webp",
+    "image_alt": "A hand holding rupee notes"
   },
   "non-compete-clause-india-section-27-startups": {
     "title": "Non-Compete Clauses in India: Section 27 Guide for Startups | Millennium Chambers",
     "description": "Are non-compete clauses enforceable in India? Section 27 of the Contract Act, restraints during and after employment, non-solicitation, confidentiality and founder covenants, for startups.",
     "type": "article",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/employees-at-desks.webp",
+    "image_alt": "Employees working at their computers"
   },
   "homebuyer-rwa-rights-gurugram": {
     "title": "Homebuyer & RWA Rights in Gurugram | Maintenance Charges, Handover, Conveyance Deed",
     "description": "A plain guide for Gurugram homebuyers and RWAs under the RERA Act and Haryana Apartment Ownership Act: maintenance charges, possession checklist, handover of common areas and conveyance deeds.",
     "type": "article",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/gurugram-night.webp",
+    "image_alt": "Gurugram towers at night"
   },
   "posh-external-member-internal-committee": {
     "title": "POSH External Member & Internal Committee Training | Advocate Varun Bhutani, Gurugram",
     "description": "The external member of a POSH Internal Committee: who qualifies under the 2013 Act, whether a man can serve, the role in inquiries, and POSH training by Advocate Varun Bhutani, Gurugram.",
     "type": "page",
-    "faq": true
+    "faq": true,
+    "image": "/assets/img/workplace-training.webp",
+    "image_alt": "A workplace training session"
   }
 }

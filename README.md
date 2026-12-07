@@ -10,3 +10,28 @@ Source for the Millennium Chambers website, served free by GitHub Pages from the
 4. Commit and push to `main`. GitHub Pages publishes in about a minute.
 
 `docs/assets/` holds the stylesheet, favicon and images. Photos are from Unsplash, free under the Unsplash License.
+
+## Photo credits (Unsplash License)
+
+- `startup-team-laptops.webp` (startup-lawyer-gurgaon-gurugram): Annie Spratt
+- `rupee-notes.webp` (debt-recovery-lawyer-gurgaon): rupixen
+- `mobile-payment.webp` (nbfc-fintech-lawyer-gurgaon): Jonas Leupe
+- `handshake.webp` (legal-retainer-outside-counsel-startups): Cytonn Photography
+- `handshake-table.webp` (india-legal-counsel-foreign-companies): Rock Staar
+- `brand-sketches.webp` (trademark-registration-startups-india): Hal Gatewood
+- `team-at-work.webp` (esop-startups-india-legal-guide): Cherrydeck
+- `padlock-keyboard.webp` (dpdp-act-compliance-startups-india): Towfiqu barbhuiya
+- `signing-agreement.webp` (founders-agreement-startups-india): Scott Graham
+- `reviewing-documents.webp` (term-sheet-startups-india): Olena Kholina
+- `rupee-coins-notes.webp` (msme-delayed-payment-recovery-msmed-act): rupixen
+- `scales-of-justice.webp` (reply-to-legal-notice-gurugram): Sasun Bughdaryan
+- `papers-and-pen.webp` (business-registrations-licences-india): 2H Media
+- `laptop-and-papers.webp` (licences-gurugram-startup-first-90-days): 2H Media
+- `spice-market.webp` (fssai-registration-licence-2026-turnover-limits): Caitlin James
+- `desk-filings.webp` (mca-filings-after-company-incorporation-india): 2H Media
+- `gurgaon-city.webp` (hrera-advocate-gurugram): Richard Khuptong
+- `delhi-skyline.webp` (startup-lawyer-delhi): Zoshua Colah
+- `office-meeting.webp` (startup-lawyer-noida): Smartworks Coworking
+- `cash-in-hand.webp` (cheque-bounce-section-138-guide-businesses): Dileesh Kumar
+- `employees-at-desks.webp` (non-compete-clause-india-section-27-startups): Israel Andrade
+- `workplace-training.webp` (posh-external-member-internal-committee): Smartworks Coworking

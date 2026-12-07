@@ -41,7 +41,9 @@ header.site{background:var(--night);position:sticky;top:0;z-index:20;box-shadow:
 .crumbs{font-size:14px;color:#b9b5ad}.crumbs a{color:#d9c39a}
 
 /* home hero */
-.hero{position:relative;color:#fff;padding:110px 0 120px;background:linear-gradient(100deg,rgba(15,16,18,.94) 0%,rgba(15,16,18,.78) 48%,rgba(15,16,18,.35) 100%),url(/assets/img/gurugram-night.webp) center/cover}
+.hero{position:relative;color:#fff;padding:110px 0 120px;overflow:hidden;isolation:isolate;background:#0f1012}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(/assets/img/gurugram-night.webp) center/cover;animation:mcZoom 26s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(15,16,18,.94) 0%,rgba(15,16,18,.78) 48%,rgba(15,16,18,.35) 100%)}
 .hero h1{color:#fff;max-width:760px}
 .hero .lead{font-size:20px;max-width:640px;color:#e6e2da}
 .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-size:13.5px;font-weight:600;margin:0}
@@ -101,7 +103,9 @@ details p{margin:10px 0 0;color:var(--ink-2)}
 figure{margin:6px 0 28px}
 figure.portrait{float:right;width:260px;margin:4px 0 20px 30px}
 figure.portrait img{border:1px solid var(--line);box-shadow:0 12px 28px rgba(0,0,0,.12)}
-figure.wide img{width:100%;border:1px solid var(--line)}
+figure.wide{overflow:hidden;border:1px solid var(--line);border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.10)}
+figure.wide img{display:block;width:100%;aspect-ratio:1400/620;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+figure.wide:hover img{transform:scale(1.03)}
 .related{border-top:1px solid var(--line);padding:30px 0 70px}
 .related h2{margin-top:0;font-size:26px}
 
@@ -135,7 +139,21 @@ footer li{margin:5px 0}
   footer .cols{grid-template-columns:1fr}
   .bci{font-size:13px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* motion */
+@keyframes mcZoom{from{transform:scale(1)}to{transform:scale(1.12) translate(-1.5%,-1%)}}
+@keyframes mcUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes mcLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hero .eyebrow,.hero h1,.hero .lead,.hero .cta{animation:mcUp .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.12s}.hero .lead{animation-delay:.26s}.hero .cta{animation-delay:.4s}
+.pagehead h1,.pagehead .lead{animation:mcUp .8s cubic-bezier(.2,.7,.2,1) both}
+.pagehead .lead{animation-delay:.15s}
+.pagehead h1::after{content:"";display:block;width:64px;height:3px;background:var(--gold);margin-top:14px;transform-origin:left;animation:mcLine .9s .35s cubic-bezier(.2,.7,.2,1) both}
+figure.wide img{animation:mcUp 1s .2s cubic-bezier(.2,.7,.2,1) both}
+.js-rv .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.js-rv .rv.in{opacity:1;transform:none}
+.btn{transition:background .2s,border-color .2s,transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js-rv .rv{opacity:1;transform:none}}
 @media (max-width:420px){.brand{font-size:17px}.mark{width:32px;height:32px;font-size:13px}}
 .content-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start}
 .side{position:sticky;top:90px;display:grid;gap:18px}

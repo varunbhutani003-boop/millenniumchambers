@@ -17,7 +17,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <meta property="og:description" content="Startup lawyer for Noida and Greater Noida companies: contracts, fundraising, gig-worker and Labour Code compliance, consumer matters and leases, from YesMadam&#x27;s former Head of Legal.">
 <meta property="og:url" content="https://www.millenniumchambers.in/startup-lawyer-noida/">
 <meta property="og:locale" content="en_IN">
-<meta property="og:image" content="https://www.millenniumchambers.in/assets/img/og-default.jpg">
+<meta property="og:image" content="https://www.millenniumchambers.in/assets/img/office-meeting.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c1d1f">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -28,7 +28,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -244,7 +244,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <div class="wrap content-grid">
 <article class="prose">
 
-
+<figure class="wide"><img src="/assets/img/office-meeting.webp" alt="A team meeting in a modern office" loading="eager" referrerpolicy="no-referrer"></figure>
 <h2 id="legal-counsel-for-startups-and-growing-companies-in-noida-and-greater-noida">Legal counsel for startups and growing companies in Noida and Greater Noida</h2>
 <p>Millennium Chambers advises founders and companies in Noida and Greater Noida from its office at 325H, Sector 38, Gurugram. Advocate Varun Bhutani knows the Noida startup ecosystem from the inside: he was Head of Legal at YesMadam, a Noida-headquartered home-services platform, and earlier worked with Zypp Electric, Ecom Express and OfBusiness/Oxyzo. He is enrolled with the Bar Council of Delhi (Enrolment No. D/9450/2018).</p>
 <h3 id="what-noida-founders-usually-need">What Noida founders usually need</h3>
@@ -372,6 +372,13 @@ btn.disabled=true;btn.textContent='Sending...';
 fetch('https://formsubmit.co/ajax/'+t.value,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:sub,name:n,contact:c,message:m,page:location.href,_template:'table',_captcha:'false'})})
 .then(function(r){return r.json();}).then(function(d){if(d&&(d.success===true||d.success==='true')){st.textContent='Thank you. Your message has been sent and we will reply shortly.';e.target.reset();btn.textContent='Sent';}else{fallback();btn.disabled=false;btn.textContent='Send';}})
 .catch(function(){fallback();btn.disabled=false;btn.textContent='Send';});return false;}
+</script>
+<script>
+(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var els=document.querySelectorAll('.band h2,.band .sub,.areas li,.cards li,.videos li,.prose h2,.prose table,.prose figure:not(.wide),.related,details');
+if(!els.length)return;document.documentElement.classList.add('js-rv');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+var g={};els.forEach(function(el){var p=el.parentElement,k=p?([].indexOf.call(p.children,el)%6):0;el.classList.add('rv');el.style.transitionDelay=(k*70)+'ms';var r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('in');else io.observe(el);});})();
 </script>
 </body>
 </html>

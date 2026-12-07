@@ -111,7 +111,7 @@ def person_schema():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "3"
+CSS_VER = "4"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, lead=None, crumbs=True, kind="page"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
@@ -275,6 +275,13 @@ btn.disabled=true;btn.textContent='Sending...';
 fetch('https://formsubmit.co/ajax/'+t.value,{{method:'POST',headers:{{'Content-Type':'application/json','Accept':'application/json'}},body:JSON.stringify({{_subject:sub,name:n,contact:c,message:m,page:location.href,_template:'table',_captcha:'false'}})}})
 .then(function(r){{return r.json();}}).then(function(d){{if(d&&(d.success===true||d.success==='true')){{st.textContent='Thank you. Your message has been sent and we will reply shortly.';e.target.reset();btn.textContent='Sent';}}else{{fallback();btn.disabled=false;btn.textContent='Send';}}}})
 .catch(function(){{fallback();btn.disabled=false;btn.textContent='Send';}});return false;}}
+</script>
+<script>
+(function(){{if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var els=document.querySelectorAll('.band h2,.band .sub,.areas li,.cards li,.videos li,.prose h2,.prose table,.prose figure:not(.wide),.related,details');
+if(!els.length)return;document.documentElement.classList.add('js-rv');
+var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add('in');io.unobserve(e.target);}}}});}},{{rootMargin:'0px 0px -8% 0px'}});
+var g={{}};els.forEach(function(el){{var p=el.parentElement,k=p?([].indexOf.call(p.children,el)%6):0;el.classList.add('rv');el.style.transitionDelay=(k*70)+'ms';var r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('in');else io.observe(el);}});}})();
 </script>
 </body>
 </html>

@@ -17,7 +17,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <meta property="og:description" content="India-side legal counsel for foreign companies and law firms: recovering dues from Indian parties, enforcing foreign judgments and awards, FEMA and DPDP compliance, licences and India entry.">
 <meta property="og:url" content="https://www.millenniumchambers.in/india-legal-counsel-foreign-companies/">
 <meta property="og:locale" content="en_IN">
-<meta property="og:image" content="https://www.millenniumchambers.in/assets/img/og-default.jpg">
+<meta property="og:image" content="https://www.millenniumchambers.in/assets/img/handshake-table.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c1d1f">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -28,7 +28,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -260,7 +260,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <div class="wrap content-grid">
 <article class="prose">
 
-
+<figure class="wide"><img src="/assets/img/handshake-table.webp" alt="Business handshake over a wooden table" loading="eager" referrerpolicy="no-referrer"></figure>
 <h2 id="recovery-compliance-licences-and-india-side-legal-support-for-businesses-outside-india">Recovery, compliance, licences and India-side legal support for businesses outside India</h2>
 <p>Millennium Chambers, the practice of Advocate Varun Bhutani at 325H, Sector 38, Gurugram (Gurgaon), works with companies, investors and law firms based outside India that have a matter in India: money owed by an Indian buyer, a product or service being sold to Indian customers, an Indian entity or office to set up, or a contract with an Indian counterparty. Varun has spent close to eight years inside Indian companies, most recently as Head of Legal, and before that on the founding legal team of an NBFC where he ran recovery portfolios across courts and tribunals. The same work is now done for clients abroad who need someone on the ground in India.</p>
 <p>Advice on Indian law and appearance before Indian courts and tribunals is reserved to advocates enrolled in India. This practice acts as India-side counsel and works alongside the client's own lawyers in their home country.</p>
@@ -471,6 +471,13 @@ btn.disabled=true;btn.textContent='Sending...';
 fetch('https://formsubmit.co/ajax/'+t.value,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:sub,name:n,contact:c,message:m,page:location.href,_template:'table',_captcha:'false'})})
 .then(function(r){return r.json();}).then(function(d){if(d&&(d.success===true||d.success==='true')){st.textContent='Thank you. Your message has been sent and we will reply shortly.';e.target.reset();btn.textContent='Sent';}else{fallback();btn.disabled=false;btn.textContent='Send';}})
 .catch(function(){fallback();btn.disabled=false;btn.textContent='Send';});return false;}
+</script>
+<script>
+(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var els=document.querySelectorAll('.band h2,.band .sub,.areas li,.cards li,.videos li,.prose h2,.prose table,.prose figure:not(.wide),.related,details');
+if(!els.length)return;document.documentElement.classList.add('js-rv');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+var g={};els.forEach(function(el){var p=el.parentElement,k=p?([].indexOf.call(p.children,el)%6):0;el.classList.add('rv');el.style.transitionDelay=(k*70)+'ms';var r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('in');else io.observe(el);});})();
 </script>
 </body>
 </html>
