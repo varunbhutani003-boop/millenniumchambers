@@ -44,6 +44,8 @@ No. Advisory and contract work is done remotely for companies across India. Cour
 
 ### Related pages
 
+[Fractional / outsourced general counsel in Gurugram](/fractional-general-counsel-gurugram)
+
 [Startup lawyer in Gurgaon (Gurugram)](/startup-lawyer-gurgaon-gurugram)
 
 [NBFC and fintech lawyer in Gurgaon](/nbfc-fintech-lawyer-gurgaon)

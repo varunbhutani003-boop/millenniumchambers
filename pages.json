@@ -39,6 +39,14 @@
     "image": "/assets/img/handshake.webp",
     "image_alt": "Two people shaking hands across a desk"
   },
+  "fractional-general-counsel-gurugram": {
+    "title": "Fractional / Outsourced General Counsel in Gurugram (Gurgaon) | Millennium Chambers",
+    "description": "What a fractional or outsourced general counsel does for Indian startups and growing companies, how it differs from a retainer or law firm, and models of engagement in Gurugram and Delhi NCR.",
+    "type": "page",
+    "faq": true,
+    "image": "/assets/img/office-meeting.webp",
+    "image_alt": "Team meeting in an office"
+  },
   "india-legal-counsel-foreign-companies": {
     "title": "India Legal Counsel for Foreign Companies & Law Firms | Recovery, Compliance, Licences",
     "description": "India-side legal counsel for foreign companies and law firms: recovering dues from Indian parties, enforcing foreign judgments and awards, FEMA and DPDP compliance, licences and India entry.",
