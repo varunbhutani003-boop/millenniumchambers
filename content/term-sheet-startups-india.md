@@ -50,7 +50,7 @@ Under the Companies Act, 2013, a private company issuing shares to an investor u
 
 - Companies Act and FEMA steps planned: special resolution, valuation report, Form PAS-4 and, for foreign investment, FIRMS reporting
 
-Related guides: [Founders' agreements for startups in India](/founders-agreement-startups-india) · [ESOPs for startups in India](/esop-startups-india-legal-guide) · [DPDP Act compliance for startups](/dpdp-act-compliance-startups-india) · [Practice areas](/startup-corporate-law-practice-areas-gurugram) · [Millennium Chambers home](/home)
+Related guides: [Founders' agreements for startups in India](/founders-agreement-startups-india) · [ESOPs for startups in India](/esop-startups-india-legal-guide) · [DPDP Act compliance for startups](/dpdp-act-compliance-startups-india) · [Practice areas](/startup-corporate-law-practice-areas-gurugram) · [Millennium Chambers home](/)
 
 Written by Advocate Varun Bhutani, Managing Advocate, Millennium Chambers, Gurugram.
 

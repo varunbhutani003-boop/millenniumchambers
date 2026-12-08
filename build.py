@@ -531,7 +531,7 @@ def build_extras(pages, titles):
     os.makedirs(os.path.join(OUT, "home"), exist_ok=True)
     open(os.path.join(OUT, "home", "index.html"), "w").write(
         f'<!doctype html><meta charset="utf-8"><title>Millennium Chambers</title><link rel="canonical" href="{DOMAIN}/">'
-        f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/"><a href="/">Continue to Millennium Chambers</a>')
+        f'<meta http-equiv="refresh" content="0; url={DOMAIN}/"><script>location.replace("/")</script><a href="/">Continue to Millennium Chambers</a>')
     nf = page("404", "Page not found | Millennium Chambers", "This page could not be found.",
               '<div class="wrap prose"><p>The page you were looking for has moved or does not exist. '
               'Try the <a href="/">home page</a>, our <a href="/#guides">guides for founders</a> or '
