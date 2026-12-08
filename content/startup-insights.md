@@ -1,5 +1,59 @@
 # Startup Insights
 
+## Startup Insights — 8 Dec 2026
+
+### Funding Roundup
+
+Indian startups raised about US$219 Mn across 18 deals between 30 November and 4 December 2026, up 49% on the week before, and seed and pre-seed rounds recovered sharply to about US$33 Mn. Rounds already covered in our 3 December update (Astrobase, Soket AI, Ambak) are not repeated.
+
+- FarMart (agritech; farm-to-market supply linkage) — US$35 Mn Series C led by Impact Fund Denmark, Orios Capital and BIDC; 3 Dec 2026.
+
+- Ixana (semiconductors) — US$16 Mn led by 10x Founders Fund; 1 Dec 2026.
+
+- Ripik.ai (industrial AI applications) — US$14 Mn Series B led by Gaja Capital; 30 Nov 2026.
+
+- Magic Inc (AI applications) — US$11 Mn led by Peak XV Partners; 4 Dec 2026.
+
+- Secret Alchemist (D2C fragrance and personal care) — US$6 Mn in a mix of primary and secondary shares, led by Unilever Ventures and DSG Consumer Partners; 2 Dec 2026.
+
+- Baaz (EV charging and battery swapping) — US$5 Mn Series B led by BIG Capital; 2 Dec 2026.
+
+- Isomorph (responsible AI) — US$3.5 Mn seed round led by RTP Global; 3 Dec 2026.
+
+- NeuralGarage (AI video) — US$3 Mn Series A led by Navam Capital and Exfinity Ventures; 1 Dec 2026.
+
+Deals and listings to watch: ITC is reported to be in advanced talks to acquire tea brand Vahdam India at a valuation of about ₹1,200 Cr; InCred Holdings' IPO is open from 9 to 11 December at ₹123–130 a share; Razorpay has filed an updated draft prospectus for a fresh issue of up to ₹2,700 Cr. On the fund side, Azim Premji has committed US$1.5 Bn to Premji Invest's fifth fund (AI, semiconductors, hardware, robotics), and Capria Ventures has a ₹120 Cr commitment from SIDBI under the Startup India Fund of Funds 2.0.
+
+### Regulatory Watch
+
+- RBI raises the repo rate by 50 basis points to 6.00% (4 December 2026). The Monetary Policy Committee voted 5 to 1 for the hike (one member preferred 25 basis points) and kept its "calibrated tightening" stance. The Standing Deposit Facility rate moves to 5.75%, and the Marginal Standing Facility rate and Bank Rate to 6.25%. This is the second hike in a row after October's 25 basis points. The next meeting is scheduled for 3 to 5 February 2027.
+
+- RBI measures announced with the policy. NRIs and OCIs may now invest in all corporate debt securities eligible for foreign portfolio investors with no investment limits; a single access route replaces the general route and the voluntary retention route for fresh FPI investment in eligible corporate debt; FDI reporting records filed with RBI since June 2000 are to be available electronically from 1 January 2027; and the account aggregator framework is to extend to joint deposit accounts and accounts of legal entities.
+
+- RBI draft on wilful defaulters — comments due 28 December 2026. Under the draft Reserve Bank of India (Commercial Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026 (Press Release 2026-2027/1629, 2 December 2026), the threshold for classifying and reporting a wilful defaulter would rise from ₹25 lakh, unchanged since 1999, to ₹50 lakh for defaults on or after 1 April 2027, and the present two-committee identification and review process would be replaced by a single competent authority. It applies to commercial banks and is still a draft; the existing Directions continue until final Directions are issued.
+
+### Founder Takeaway
+
+Two rate hikes in two months mean the cost of floating-rate borrowing is rising. If your company has venture debt, working-capital lines or term loans linked to the repo rate or a bank's external benchmark, check the reset clause and the date on which the new rate applies, and build the higher interest cost into your runway. Before signing new debt this quarter, look closely at prepayment charges, so that you can refinance cheaply if rates later fall. For founders who have given personal guarantees on business loans, the wilful defaulter draft is worth reading: the higher threshold would take smaller accounts out of the classification from April 2027, but the conditions that make a default "wilful", such as diverting funds or not paying despite having the capacity to pay, are not being diluted. Our [NBFC and fintech page](/nbfc-fintech-lawyer-gurgaon) and [debt recovery page](/debt-recovery-lawyer-gurgaon) cover loan documentation and defaults in more detail.
+
+### Sources
+
+- [RBI — Monetary Policy Statement 2026-27, Resolution of the MPC, 2 to 4 December 2026](https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116)
+
+- [Business Standard — RBI hikes repo rate by 50 bps to 6%, retains calibrated tightening stance (4 Dec 2026)](https://www.business-standard.com/s/2gBUiTS)
+
+- [Moneylife — RBI raises repo rate by 50bps to 6% (4 Dec 2026), additional measures](https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html)
+
+- [CorpLawUpdates — RBI draft wilful defaulter directions 2026](https://www.corplawupdates.in/updates/rbi-draft-wilful-defaulter-directions-2026)
+
+- [Vinod Kothari — RBI proposes doubling wilful default threshold (Dec 2026)](https://vinodkothari.com/2026/12/rbi-proposes-doubling-wilful-default-threshold-moves-away-from-two-stage-identification/)
+
+- [Inc42 — From Astrobase to Secret Alchemist: Indian startups raised about $219 Mn this week (30 Nov to 4 Dec 2026)](https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/)
+
+- [YourStory — Weekly funding roundup, 28 Nov to 4 Dec 2026](https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise)
+
+This update is general information, not legal advice.
+
 ## Startup Insights — 3 Dec 2026
 
 ### Funding Roundup
