@@ -113,7 +113,7 @@ def person_schema():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "4"
+CSS_VER = "5"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, lead=None, crumbs=True, kind="page"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
@@ -475,6 +475,19 @@ def build_home():
     <div>
       <h2>Explainers</h2>
       <ul class="videos">{vid_html}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="band media-band" aria-labelledby="md">
+  <div class="wrap two">
+    <figure class="media-photo"><img src="/assets/img/et-legalworld-interview-1.webp" alt="Advocate Varun Bhutani in an interview with ET LegalWorld" loading="lazy" width="750" height="1000"></figure>
+    <div>
+      <h2 id="md">In the media</h2>
+      <p>Advocate Varun Bhutani was interviewed on camera by <strong>ET LegalWorld</strong>, The Economic Times' platform for the legal community, on startup law and in-house legal practice.</p>
+      <p>He has also been interviewed by SuperLawyer, featured by Bar &amp; Bench and the HR Association of India, and has appeared on Salaam Namaste 90.4 FM and the Creator IRL Podcast.</p>
+      <p><a class="more" href="https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani" rel="noopener">Read the SuperLawyer interview</a></p>
+      <p><a class="more" href="/varun-bhutani-advocate-gurugram#media-and-public-engagements">More photos and engagements</a></p>
     </div>
   </div>
 </section>

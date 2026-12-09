@@ -50,6 +50,15 @@ Varun is registered as an Enabler on BHASKAR (Bharat Startup Knowledge Access Re
 
 ### Media and public engagements
 
+Interviewed on camera by ET LegalWorld, The Economic Times' platform for the legal community, on startup law and in-house legal practice.
+
+<div class="gallery">
+<figure><img src="/assets/img/et-legalworld-interview-1.webp" alt="Advocate Varun Bhutani speaking in an interview with ET LegalWorld" loading="lazy" width="750" height="1000"></figure>
+<figure><img src="/assets/img/et-legalworld-interview-2.webp" alt="Varun Bhutani being interviewed on camera by ET LegalWorld" loading="lazy" width="750" height="1000"></figure>
+<figure><img src="/assets/img/et-legalworld-interview-3.webp" alt="Varun Bhutani in conversation with ET LegalWorld" loading="lazy" width="763" height="1000"></figure>
+<figure><img src="/assets/img/et-legalworld-interview-4.webp" alt="Varun Bhutani answering questions from ET LegalWorld" loading="lazy" width="750" height="1000"></figure>
+</div>
+
 Interviewed by SuperLawyer (LawSikho) in "When Courtroom Strategy Meets Startup Innovation — The Journey of a Legal Leader"; featured by Bar & Bench and the HR Association of India; keynote on startup legal fundamentals at IMS Design & Innovation Academy, Noida; moot court judge at Maharishi Law School, MUIT; guest on Salaam Namaste 90.4 FM and the Creator IRL Podcast; guest lecturer at NCR law schools.
 
 ### Frequently asked questions about Varun Bhutani
