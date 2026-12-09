@@ -231,5 +231,45 @@
     "faq": true,
     "image": "/assets/img/workplace-training.webp",
     "image_alt": "A workplace training session"
+  },
+  "company-registration-gurgaon": {
+    "title": "Company Registration in Gurgaon (Gurugram): Pvt Ltd, LLP, OPC | Millennium Chambers",
+    "description": "Company registration in Gurgaon (Gurugram): private limited, LLP or OPC, SPICe+ steps, RoC Haryana since February 2026, fees, documents and founder documents to sign at incorporation.",
+    "type": "page",
+    "faq": true,
+    "image": "/assets/img/papers-and-pen.webp",
+    "image_alt": "Registration papers and a pen on a desk"
+  },
+  "trademark-registration-gurgaon": {
+    "title": "Trademark Registration in Gurgaon (Gurugram): Search, TM-A Filing, Objections | Millennium Chambers",
+    "description": "Trademark registration in Gurgaon (Gurugram): search, classes, Form TM-A fees of Rs 4,500 or Rs 9,000 per class, examination replies, opposition and renewal, by Advocate Varun Bhutani.",
+    "type": "page",
+    "faq": true,
+    "image": "/assets/img/brand-sketches.webp",
+    "image_alt": "Hand-drawn brand and layout sketches"
+  },
+  "employment-labour-lawyer-gurgaon": {
+    "title": "Employment & Labour Lawyer in Gurgaon (Gurugram) | Labour Codes, Terminations, POSH",
+    "description": "Employment and labour lawyer in Gurgaon (Gurugram): appointment letters and policies under the Labour Codes, terminations and full and final settlement, POSH, gig workforce and employee disputes.",
+    "type": "page",
+    "faq": true,
+    "image": "/assets/img/employees-at-desks.webp",
+    "image_alt": "Employees working at their computers"
+  },
+  "contract-drafting-lawyer-gurgaon": {
+    "title": "Contract Drafting & Review Lawyer in Gurgaon (Gurugram) | Millennium Chambers",
+    "description": "Contract drafting and review in Gurgaon (Gurugram): vendor, SaaS, NDA, franchise, shareholder, employment and lease agreements, what a review checks, stamp duty and e-signing.",
+    "type": "page",
+    "faq": true,
+    "image": "/assets/img/signing-agreement.webp",
+    "image_alt": "Signing an agreement with a pen"
+  },
+  "consumer-court-gurgaon-complaint": {
+    "title": "Consumer Court Gurgaon: Filing a Complaint Online on e-Jagriti | Millennium Chambers",
+    "description": "Consumer court in Gurgaon (Gurugram): the District Consumer Commission, pecuniary limits, filing online on e-Jagriti, fees, the two-year limit, and replies for businesses.",
+    "type": "page",
+    "faq": true,
+    "image": "/assets/img/scales-of-justice.webp",
+    "image_alt": "Statue of justice holding the scales"
   }
 }

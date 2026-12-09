@@ -227,6 +227,11 @@ try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()
         <li><a href="/nbfc-fintech-lawyer-gurgaon">NBFC &amp; fintech lawyer in Gurgaon</a></li>
         <li><a href="/legal-retainer-outside-counsel-startups">Legal retainer for startups</a></li>
         <li><a href="/hrera-advocate-gurugram">HRERA advocate in Gurugram</a></li>
+        <li><a href="/company-registration-gurgaon">Company registration in Gurgaon</a></li>
+        <li><a href="/trademark-registration-gurgaon">Trademark registration in Gurgaon</a></li>
+        <li><a href="/employment-labour-lawyer-gurgaon">Employment &amp; labour lawyer</a></li>
+        <li><a href="/contract-drafting-lawyer-gurgaon">Contract drafting &amp; review</a></li>
+        <li><a href="/consumer-court-gurgaon-complaint">Consumer court, Gurgaon</a></li>
         <li><a href="/startup-lawyer-delhi">Startup lawyer, Delhi</a> · <a href="/startup-lawyer-noida">Noida</a></li>
         <li><a href="/business-registrations-licences-india">Registrations &amp; licences</a></li>
         <li><a href="/startup-insights">Startup Insights</a></li>
@@ -440,6 +445,9 @@ def build_home():
     <p><a class="more" href="/reply-to-legal-notice-gurugram">Received a legal notice in Gurugram? How a reply works</a></p>
     <p><a class="more" href="/cheque-bounce-section-138-guide-businesses">Customer's cheque bounced? Section 138 deadlines and process</a></p>
     <p><a class="more" href="/hrera-advocate-gurugram">Builder delayed possession? RERA complaints before HRERA Gurugram</a></p>
+    <p><a class="more" href="/company-registration-gurgaon">Company registration in Gurgaon: private limited, LLP and OPC</a> · <a class="more" href="/trademark-registration-gurgaon">Trademark registration in Gurgaon</a></p>
+    <p><a class="more" href="/employment-labour-lawyer-gurgaon">Employment and labour lawyer in Gurgaon</a> · <a class="more" href="/contract-drafting-lawyer-gurgaon">Contract drafting and review</a></p>
+    <p><a class="more" href="/consumer-court-gurgaon-complaint">Consumer court in Gurgaon: filing a complaint online</a></p>
     <p><a class="more" href="/startup-lawyer-delhi">Based in Delhi? Startup lawyer for Delhi companies</a> · <a class="more" href="/startup-lawyer-noida">Based in Noida? Startup lawyer for Noida companies</a></p>
     <p><a class="more" href="/legal-retainer-outside-counsel-startups">Legal retainer: an outside legal team for companies without an in-house lawyer</a></p>
   </div>
