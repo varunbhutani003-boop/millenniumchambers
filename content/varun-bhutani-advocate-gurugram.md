@@ -58,6 +58,13 @@ Varun regularly visits law schools in Delhi NCR as a guest speaker and moot cour
 <figure><img src="/assets/img/muit-guest-lecture-2.webp" alt="Varun Bhutani felicitated by Maharishi Law School faculty at the 5th Maharishi Mahesh Yogi Intra Moot Court Competition 2026" loading="lazy" width="1400" height="1050"><figcaption>Felicitated at the 5th Maharishi Mahesh Yogi Intra Moot Court Competition 2026</figcaption></figure>
 </div>
 
+### Recognitions and meetings
+
+<div class="gallery duo">
+<figure><img src="/assets/img/felicitation-gurugram-police-commissioner.webp" alt="Advocate Varun Bhutani being felicitated by Shri Vikas Kumar Arora, IPS, Commissioner of Police, Gurugram" loading="lazy" width="750" height="1000"><figcaption>Felicitated by Shri Vikas Kumar Arora, IPS, Commissioner of Police, Gurugram</figcaption></figure>
+<figure><img src="/assets/img/with-former-union-minister-rk-singh.webp" alt="Varun Bhutani with Shri R.K. Singh, former Union Minister" loading="lazy" width="925" height="1000"><figcaption>With Shri R.K. Singh, former Union Minister</figcaption></figure>
+</div>
+
 ### Media and public engagements
 
 Interviewed on camera by ET LegalWorld, The Economic Times' platform for the legal community, on startup law and in-house legal practice.
