@@ -62,6 +62,7 @@ Varun regularly visits law schools in Delhi NCR as a guest speaker and moot cour
 
 <div class="gallery duo">
 <figure><img src="/assets/img/felicitation-gurugram-police-commissioner.webp" alt="Advocate Varun Bhutani being felicitated by Shri Vikas Kumar Arora, IPS, Commissioner of Police, Gurugram" loading="lazy" width="750" height="1000"><figcaption>Felicitated by Shri Vikas Kumar Arora, IPS, Commissioner of Police, Gurugram</figcaption></figure>
+<figure><img src="/assets/img/with-attorney-general-r-venkataramani.webp" alt="Advocate Varun Bhutani with Shri R. Venkataramani, Attorney-General for India" loading="lazy" width="748" height="1000"><figcaption>With Shri R. Venkataramani, Attorney-General for India</figcaption></figure>
 <figure><img src="/assets/img/with-justice-shiva-kirti-singh.webp" alt="Varun Bhutani with Justice Shiva Kirti Singh, former Judge of the Supreme Court of India" loading="lazy" width="801" height="1000"><figcaption>With Justice Shiva Kirti Singh, former Judge of the Supreme Court of India and former Chairperson, TDSAT</figcaption></figure>
 <figure><img src="/assets/img/with-former-union-minister-rk-singh.webp" alt="Varun Bhutani with Shri R.K. Singh, former Union Minister" loading="lazy" width="925" height="1000"><figcaption>With Shri R.K. Singh, former Union Minister</figcaption></figure>
 </div>

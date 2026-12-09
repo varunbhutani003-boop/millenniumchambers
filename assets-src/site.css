@@ -209,7 +209,7 @@ figure.wide img{animation:mcUp 1s .2s cubic-bezier(.2,.7,.2,1) both}
 .gallery.talks{grid-template-columns:1fr 1fr 1.33fr;align-items:start}
 .gallery.talks img{aspect-ratio:auto;height:100%}
 .gallery figcaption{font-size:.85rem;line-height:1.4;padding:8px 10px;color:var(--muted,#555)}
-.gallery.duo{grid-template-columns:repeat(3,1fr);align-items:start}
+.gallery.duo{grid-template-columns:repeat(2,1fr);align-items:start}
 .gallery.duo img{aspect-ratio:auto}
 @media (max-width:700px){.gallery.talks,.gallery.duo{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr);gap:10px}.media-photo{max-width:100%}}
 
