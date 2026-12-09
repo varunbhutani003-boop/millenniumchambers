@@ -48,6 +48,16 @@ LL.M. in Corporate Law, MUIT University, Noida (2020). B.A. LL.B., Ramaiah Colle
 
 Varun is registered as an Enabler on BHASKAR (Bharat Startup Knowledge Access Registry), the Startup India network of the Department for Promotion of Industry and Internal Trade (DPIIT) that connects founders, mentors, enablers and investors, under BHASKAR ID IN-1126-9572LF. Enablers are professionals who provide consultancy and advisory services to startups across growth stages. Through it he offers guidance to founders on getting legally ready to raise funds, protecting their brand, complying with the DPDP Act and the Labour Codes, and recovering unpaid dues. He also mentors student founders and lectures at NCR law schools. View his [Startup India BHASKAR profile](https://www.startupindia.gov.in/bhaskar/profile?bhaskarid=IN-1126-9572LF).
 
+### Guest lectures: guiding young minds
+
+Varun regularly visits law schools in Delhi NCR as a guest speaker and moot court judge, sharing with students what legal practice inside fast-growing startups actually looks like: drafting contracts that hold up, handling notices and disputes, regulatory compliance, and how young lawyers can build careers in corporate and startup law. At Maharishi Law School, Maharishi University of Information Technology (MUIT), Noida, his own LL.M. alma mater, he judged the moot court rounds alongside senior law faculty, addressed participants and was felicitated at the 5th Maharishi Mahesh Yogi Intra Moot Court Competition 2026.
+
+<div class="gallery talks">
+<figure><img src="/assets/img/muit-guest-lecture-1.webp" alt="Advocate Varun Bhutani addressing law students at Maharishi Law School, MUIT Noida" loading="lazy" width="1000" height="1000"><figcaption>Addressing students at Maharishi Law School, MUIT, Noida</figcaption></figure>
+<figure><img src="/assets/img/muit-moot-court-judge.webp" alt="Varun Bhutani on the bench as a judge at the moot court competition at Maharishi Law School, MUIT Noida" loading="lazy" width="1000" height="1000"><figcaption>On the bench as a moot court judge, alongside senior law faculty</figcaption></figure>
+<figure><img src="/assets/img/muit-guest-lecture-2.webp" alt="Varun Bhutani felicitated by Maharishi Law School faculty at the 5th Maharishi Mahesh Yogi Intra Moot Court Competition 2026" loading="lazy" width="1400" height="1050"><figcaption>Felicitated at the 5th Maharishi Mahesh Yogi Intra Moot Court Competition 2026</figcaption></figure>
+</div>
+
 ### Media and public engagements
 
 Interviewed on camera by ET LegalWorld, The Economic Times' platform for the legal community, on startup law and in-house legal practice.
