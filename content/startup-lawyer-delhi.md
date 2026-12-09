@@ -2,7 +2,7 @@
 
 ## Legal counsel for startups and growing companies in New Delhi
 
-Millennium Chambers works with founders and companies across New Delhi from its office at 325H, Sector 38, Gurugram, about forty minutes from central Delhi. Advocate Varun Bhutani is enrolled with the Bar Council of Delhi (Enrolment No. D/9450/2018) and began his practice in litigation before the Delhi High Court, before spending nearly seven years as an in-house lawyer at venture-backed companies, most recently as Head of Legal at YesMadam.
+Millennium Chambers works with founders and companies across New Delhi from its office at 325H, Sector 38, Gurugram, about forty minutes from central Delhi. Advocate Varun Bhutani is enrolled with the Bar Council of Delhi (Enrolment No. D/9450/2018) and has almost a decade of practice: he began in litigation before the Delhi High Court and has spent most of the years since as an in-house lawyer at venture-backed companies, most recently as Head of Legal at YesMadam.
 
 For a Delhi startup, most legal work does not need a lawyer in the same building. Contracts, fundraising documents and compliance are handled remotely, with meetings in Delhi when a negotiation or board discussion calls for one.
 

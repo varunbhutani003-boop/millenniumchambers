@@ -2,7 +2,7 @@
 
 ## A startup lawyer in Gurgaon who has worked inside startups
 
-Millennium Chambers is the practice of Advocate Varun Bhutani at 325H, Sector 38, Gurugram (Gurgaon), Haryana. Before starting the practice he spent about seven years as an in-house lawyer at venture-backed companies, including as Head of Legal at YesMadam and Zypp Electric and as part of the founding legal team of Oxyzo, the NBFC arm of OfBusiness. The work here is the work a founder would otherwise hand to an in-house counsel: contracts, fundraising documents, compliance and disputes, handled by someone who has sat on the company's side of the table.
+Millennium Chambers is the practice of Advocate Varun Bhutani at 325H, Sector 38, Gurugram (Gurgaon), Haryana. He brings almost a decade of practice, most of it as an in-house lawyer at venture-backed companies, including as Head of Legal at YesMadam and Zypp Electric and as part of the founding legal team of Oxyzo, the NBFC arm of OfBusiness. The work here is the work a founder would otherwise hand to an in-house counsel: contracts, fundraising documents, compliance and disputes, handled by someone who has sat on the company's side of the table.
 
 ### What founders in Gurgaon usually come for
 
