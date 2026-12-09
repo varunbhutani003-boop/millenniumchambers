@@ -28,7 +28,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/site.css?v=8">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -118,7 +118,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
    "publisher": {
     "@id": "https://www.millenniumchambers.in/#firm"
    },
-   "dateModified": "2026-12-09",
+   "dateModified": "2026-12-10",
    "inLanguage": "en-IN",
    "mainEntityOfPage": "https://www.millenniumchambers.in/term-sheet-startups-india/",
    "image": "https://www.millenniumchambers.in/assets/img/reviewing-documents.webp"
@@ -224,7 +224,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <main id="main">
 <div class="wrap content-grid">
 <article class="prose">
-<p class="byline">By <a href="/varun-bhutani-advocate-gurugram/">Varun Bhutani, Advocate</a> · Millennium Chambers, Gurugram · Updated <time datetime="2026-12-09">9 December 2026</time></p>
+<p class="byline">By <a href="/varun-bhutani-advocate-gurugram/">Varun Bhutani, Advocate</a> · Millennium Chambers, Gurugram · Updated <time datetime="2026-12-10">10 December 2026</time></p>
 <figure class="wide"><img src="/assets/img/reviewing-documents.webp" alt="Two people reviewing deal documents at a table" loading="eager" referrerpolicy="no-referrer"></figure>
 <h2 id="term-sheets-in-india-the-clauses-founders-should-understand">Term sheets in India: the clauses founders should understand</h2>
 <p>A term sheet sets out the main commercial terms on which an investor proposes to invest in a startup. It is usually short, and most of its terms are expressly non-binding: they are later written into a share subscription agreement (SSA), a shareholders' agreement (SHA) and the company's amended Articles of Association. This note by <a href="/varun-bhutani-advocate-gurugram/">Advocate Varun Bhutani</a> of Millennium Chambers, Gurugram, explains the clauses Indian founders most often negotiate. It is general information only, not legal advice.</p>
@@ -355,7 +355,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
   </form>
 </div>
 <script>
-function mcGate(o){var g=document.getElementById('gate');if(o){try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
+function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});

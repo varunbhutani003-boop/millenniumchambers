@@ -28,7 +28,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/site.css?v=8">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -118,7 +118,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
    "publisher": {
     "@id": "https://www.millenniumchambers.in/#firm"
    },
-   "dateModified": "2026-12-09",
+   "dateModified": "2026-12-10",
    "inLanguage": "en-IN",
    "mainEntityOfPage": "https://www.millenniumchambers.in/reply-to-legal-notice-gurugram/",
    "image": "https://www.millenniumchambers.in/assets/img/scales-of-justice.webp"
@@ -261,7 +261,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <main id="main">
 <div class="wrap content-grid">
 <article class="prose">
-<p class="byline">By <a href="/varun-bhutani-advocate-gurugram/">Varun Bhutani, Advocate</a> · Millennium Chambers, Gurugram · Updated <time datetime="2026-12-09">9 December 2026</time></p>
+<p class="byline">By <a href="/varun-bhutani-advocate-gurugram/">Varun Bhutani, Advocate</a> · Millennium Chambers, Gurugram · Updated <time datetime="2026-12-10">10 December 2026</time></p>
 <figure class="wide"><img src="/assets/img/scales-of-justice.webp" alt="Statue of justice holding the scales" loading="eager" referrerpolicy="no-referrer"></figure>
 <h2 id="received-a-legal-notice-what-it-is-and-what-happens-next">Received a legal notice? What it is and what happens next</h2>
 <p>A legal notice is a formal letter, usually sent by an advocate on behalf of a client, that sets out a claim and asks the recipient to do something by a deadline: pay an amount, perform a contract, stop an activity or withdraw a statement. For startups and small businesses in Gurugram (Gurgaon), the most common notices concern unpaid invoices, dishonoured cheques, employee and vendor disputes, consumer complaints, trademark use and lease defaults. This guide explains how a reply works and the points to check before sending one. It is general information only, not legal advice on any particular notice.</p>
@@ -395,7 +395,7 @@ Replies are commonly sent through an advocate, but a party may also reply on its
   </form>
 </div>
 <script>
-function mcGate(o){var g=document.getElementById('gate');if(o){try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
+function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});

@@ -113,7 +113,7 @@ def person_schema():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "7"
+CSS_VER = "8"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, lead=None, crumbs=True, kind="page"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
@@ -261,7 +261,7 @@ try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()
   </form>
 </div>
 <script>
-function mcGate(o){{var g=document.getElementById('gate');if(o){{try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}}catch(e){{}}document.documentElement.classList.remove('agreed');}}}}
+function mcGate(o){{var g=document.getElementById('gate');if(o){{g.classList.add('gate-settings');try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}}catch(e){{}}document.documentElement.classList.remove('agreed');}}}}
 function mcAgree(){{var s=document.getElementById('gate-stats').checked;try{{localStorage.setItem("mc_agree",JSON.stringify({{t:Date.now(),stats:s}}));}}catch(e){{}}gtag('consent','update',{{analytics_storage:s?'granted':'denied'}});document.documentElement.classList.add('agreed');}}
 function mcHelp(o){{var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}}
 document.addEventListener('change',function(e){{if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;}});

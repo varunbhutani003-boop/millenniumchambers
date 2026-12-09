@@ -28,7 +28,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/site.css?v=8">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -189,7 +189,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 </tr>
 <tr>
 <td>Visit statistics (pages viewed, approximate region, device and browser type)</td>
-<td>Google Analytics, only if you allow analytics cookies</td>
+<td>Google Analytics, only if you turn on analytics cookies</td>
 <td>To understand which pages are useful</td>
 </tr>
 <tr>
@@ -203,7 +203,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <h3 id="consent">Consent</h3>
 <p>We process the personal data you send us on the basis of your consent, which you give by ticking the consent box on the form or by writing to us, and for the purpose stated above. You may withdraw consent at any time by writing to <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a>. Withdrawal does not affect processing already carried out, and we may still keep data where the law requires it.</p>
 <h3 id="cookies">Cookies</h3>
-<p>This website uses no advertising or tracking cookies. If, and only if, you tick "Allow analytics cookies" in the notice shown on your first visit, Google Analytics sets the cookies <code>_ga</code> and <code>_ga_&lt;ID&gt;</code> (stored for up to two years) to count visits. If you do not tick it, these cookies are not set, and Google receives only cookieless signals with no identifier. Your choice is stored in your browser for 30 days, and you can change it at any time through "Cookie settings" at the foot of every page. The site also stores a small record in your browser that you have accepted the disclaimer.</p>
+<p>This website uses no advertising or tracking cookies. If, and only if, you turn on "Allow analytics cookies" through "Cookie settings" at the foot of any page, Google Analytics sets the cookies <code>_ga</code> and <code>_ga_&lt;ID&gt;</code> (stored for up to two years) to count visits. If you do not turn it on, these cookies are not set, and Google receives only cookieless signals with no identifier. Your choice is stored in your browser for 30 days, and you can change it at any time through "Cookie settings" at the foot of every page. The site also stores a small record in your browser that you have accepted the disclaimer.</p>
 <h3 id="who-we-share-data-with">Who we share data with</h3>
 <p>We do not sell, rent or trade personal data, and we do not use it for marketing. We share it only with service providers who help us run this website and our email, for the purposes above:</p>
 <ul>
@@ -319,7 +319,7 @@ Email: <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a
   </form>
 </div>
 <script>
-function mcGate(o){var g=document.getElementById('gate');if(o){try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
+function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});

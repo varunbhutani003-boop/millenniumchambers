@@ -13,7 +13,7 @@ You can browse this website without giving us any personal data. We collect only
 | Name, email address or phone number, and the text of your question | The "Need help?" form, or an email or WhatsApp message you send us | To reply to your query and carry out a conflict check before any engagement |
 | CV and covering note | Internship or job applications sent to our email | To assess your application |
 | Billing contact details | Invoice-related emails | To issue and follow up invoices |
-| Visit statistics (pages viewed, approximate region, device and browser type) | Google Analytics, only if you allow analytics cookies | To understand which pages are useful |
+| Visit statistics (pages viewed, approximate region, device and browser type) | Google Analytics, only if you turn on analytics cookies | To understand which pages are useful |
 | IP address and browser type in server logs | Our website host, GitHub Pages | Security and keeping the site running |
 
 We do not ask for, and ask you not to send, confidential case details, identity documents or financial account information through this website.
@@ -24,7 +24,7 @@ We process the personal data you send us on the basis of your consent, which you
 
 ### Cookies
 
-This website uses no advertising or tracking cookies. If, and only if, you tick "Allow analytics cookies" in the notice shown on your first visit, Google Analytics sets the cookies `_ga` and `_ga_<ID>` (stored for up to two years) to count visits. If you do not tick it, these cookies are not set, and Google receives only cookieless signals with no identifier. Your choice is stored in your browser for 30 days, and you can change it at any time through "Cookie settings" at the foot of every page. The site also stores a small record in your browser that you have accepted the disclaimer.
+This website uses no advertising or tracking cookies. If, and only if, you turn on "Allow analytics cookies" through "Cookie settings" at the foot of any page, Google Analytics sets the cookies `_ga` and `_ga_<ID>` (stored for up to two years) to count visits. If you do not turn it on, these cookies are not set, and Google receives only cookieless signals with no identifier. Your choice is stored in your browser for 30 days, and you can change it at any time through "Cookie settings" at the foot of every page. The site also stores a small record in your browser that you have accepted the disclaimer.
 
 ### Who we share data with
 
