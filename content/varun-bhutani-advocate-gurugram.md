@@ -80,6 +80,14 @@ He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A.
 
 - Startup India (BHASKAR, DPIIT): [BHASKAR ID IN-1126-9572LF](https://www.startupindia.gov.in/bhaskar/profile?bhaskarid=IN-1126-9572LF)
 
+- eCourtsIndia advocate directory (verified profile): [Varun Bhutani, Millennium Chambers](https://ecourtsindia.com/advocate/varun-bhutani-3233)
+
+- Justia Lawyer Directory: [Varun Bhutani, Gurugram](https://lawyers.justia.com/lawyer/varun-bhutani-2508542)
+
+- LawRato: [Advocate Varun Bhutani](https://lawrato.com/advocate-varun-bhutani)
+
+- Sessionize speaker profile: [sessionize.com/varunbhutani](https://sessionize.com/varunbhutani)
+
 - YouTube: [Varun Bhutani, startup law explainers](https://www.youtube.com/channel/UCVBdxZHlyKdf56U1v1CvBcQ)
 
 - Millennium Chambers on LinkedIn: [linkedin.com/company/millennium-chambers-gurugram](https://www.linkedin.com/company/millennium-chambers-gurugram)
