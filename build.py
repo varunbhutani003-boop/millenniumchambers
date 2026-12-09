@@ -113,7 +113,7 @@ def person_schema():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "6"
+CSS_VER = "7"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, lead=None, crumbs=True, kind="page"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
@@ -317,7 +317,9 @@ def build_inner(slug, meta):
     if img:
         cls = "portrait" if meta.get("type") == "person" else "wide"
         figure = (f'<figure class="{cls}"><img src="{esc(img)}" alt="{esc(meta.get("image_alt", h1))}" '
-                  f'loading="eager" referrerpolicy="no-referrer"></figure>')
+                  f'loading="eager" referrerpolicy="no-referrer">'
+                  + (f'<span class="photo-tag">{esc(meta["image_tag"])}</span>' if meta.get("image_tag") else "")
+                  + '</figure>')
     article = render_md(body_md)
     extra = []
     kind = meta.get("type", "page")
@@ -416,11 +418,14 @@ def build_home():
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
     body = f"""
 <section class="hero">
-  <div class="wrap">
+  <div class="wrap hero-grid">
+   <div>
     <p class="eyebrow">Legal counsel for India's startups · Gurugram · New Delhi · Noida</p>
     <h1>Advocate &amp; startup lawyer in Gurugram (Gurgaon)</h1>
     <p class="lead">Millennium Chambers is the practice of Advocate Varun Bhutani in Sector 38, Gurugram (Gurgaon), advising founders and growing companies on corporate, commercial and regulatory matters, from incorporation and fundraising to contracts, compliance and disputes.</p>
     <p class="cta"><a class="btn" href="/startup-corporate-law-practice-areas-gurugram">Practice areas</a> <a class="btn ghost" href="#guides">Guides for founders</a></p>
+   </div>
+   <figure class="hero-photo"><a href="/varun-bhutani-advocate-gurugram"><img src="/assets/img/varun-bhutani-et-legalworld.webp" alt="Advocate Varun Bhutani in an interview with ET LegalWorld" width="900" height="1200" loading="eager"><span class="photo-tag">As featured on ET LegalWorld</span></a></figure>
   </div>
 </section>
 
@@ -471,7 +476,7 @@ def build_home():
 
 <section class="band media-band" aria-labelledby="md">
   <div class="wrap two">
-    <figure class="media-photo"><img src="/assets/img/et-legalworld-interview-1.webp" alt="Advocate Varun Bhutani in an interview with ET LegalWorld" loading="lazy" width="750" height="1000"></figure>
+    <figure class="media-photo"><img src="/assets/img/et-legalworld-interview-2.webp" alt="Advocate Varun Bhutani in an interview with ET LegalWorld" loading="lazy" width="750" height="1000"></figure>
     <div>
       <h2 id="md">In the media</h2>
       <p>Advocate Varun Bhutani was interviewed on camera by <strong>ET LegalWorld</strong>, The Economic Times' platform for the legal community, on startup law and in-house legal practice.</p>
