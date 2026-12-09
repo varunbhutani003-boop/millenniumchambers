@@ -34,6 +34,8 @@ Advice on Indian law and appearance before Indian courts and tribunals is reserv
 
 More on the domestic routes: [debt recovery lawyer in Gurgaon](/debt-recovery-lawyer-gurgaon).
 
+Creditors abroad can also send Indian claims to this practice through [Debitura](https://www.debitura.com/), an international debt collection platform on which Millennium Chambers is listed as a legal partner for India.
+
 ### Compliance for businesses dealing with India
 
 - **Foreign investment and exchange control.** The FEMA rules on foreign direct investment: sectoral caps, the automatic and government-approval routes, pricing and reporting of share issues and transfers, and the revised 2026 rules for investors connected with countries sharing a land border with India.
