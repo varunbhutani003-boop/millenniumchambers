@@ -424,7 +424,7 @@ def build_inner(slug, meta):
     return h1
 
 def build_home():
-    title = "Advocate & Startup Lawyer in Gurugram | Millennium Chambers"
+    title = "Lawyer & Advocate in Gurugram (Gurgaon) | Millennium Chambers"
     desc = ("Advocate Varun Bhutani's practice in Sector 38, Gurugram: startup, corporate, contracts, DPDP, Labour Codes, "
             "debt recovery and RERA matters.")
     areas = [
