@@ -242,7 +242,7 @@
     "image_alt": "Registration papers and a pen on a desk"
   },
   "trademark-registration-gurgaon": {
-    "title": "Trademark Registration in Gurgaon (Gurugram): Search, TM-A Filing, Objections | Millennium Chambers",
+    "title": "Trademark Lawyer in Gurgaon (Gurugram) | Registration, Objections & Opposition | Millennium Chambers",
     "description": "Trademark registration in Gurgaon (Gurugram): search, classes, Form TM-A fees of Rs 4,500 or Rs 9,000 per class, examination replies, opposition and renewal, by Advocate Varun Bhutani.",
     "type": "page",
     "faq": true,
@@ -250,7 +250,7 @@
     "image_alt": "Hand-drawn brand and layout sketches"
   },
   "employment-labour-lawyer-gurgaon": {
-    "title": "Employment & Labour Lawyer in Gurgaon (Gurugram) | Labour Codes, Terminations, POSH",
+    "title": "Labour Lawyer in Gurgaon (Gurugram) for Employers | Labour Codes, Terminations, POSH",
     "description": "Employment and labour lawyer in Gurgaon (Gurugram): appointment letters and policies under the Labour Codes, terminations and full and final settlement, POSH, gig workforce and employee disputes.",
     "type": "page",
     "faq": true,
@@ -272,5 +272,73 @@
     "faq": true,
     "image": "/assets/img/scales-of-justice.webp",
     "image_alt": "Statue of justice holding the scales"
+  },
+  "msme-delayed-payment-lawyer-gurgaon": {
+    "title": "MSME Delayed Payment Lawyer in Gurgaon (Gurugram) | MSEFC & Samadhaan Claims",
+    "description": "MSME delayed payment lawyer in Gurgaon (Gurugram): Advocate Varun Bhutani on recovering unpaid invoices under the MSMED Act, the 45-day rule, compound interest and MSE Facilitation Council claims.",
+    "type": "page",
+    "faq": true,
+    "image": "/assets/img/rupee-coins-notes.webp",
+    "image_alt": "Rupee coins and banknotes"
+  },
+  "cheque-bounce-lawyer-gurgaon": {
+    "title": "Cheque Bounce Lawyer in Gurgaon (Gurugram) | Section 138 NI Act Notice & Complaint",
+    "description": "Cheque bounce lawyer in Gurgaon (Gurugram): Section 138 NI Act timelines, demand notice, where to file, interim compensation and defence, by Advocate Varun Bhutani, Sector 38.",
+    "type": "page",
+    "faq": true,
+    "image": "/assets/img/cash-in-hand.webp",
+    "image_alt": "Cash in hand"
+  },
+  "dpdp-lawyer-gurugram": {
+    "title": "DPDP Lawyer in Gurugram (Gurgaon) | Data Protection Compliance for Startups",
+    "description": "DPDP lawyer in Gurugram (Gurgaon): Digital Personal Data Protection Act and Rules compliance for startups and companies: data mapping, notices, consent, breach response and vendor contracts.",
+    "type": "page",
+    "faq": true,
+    "image": "/assets/img/padlock-keyboard.webp",
+    "image_alt": "Padlock on a laptop keyboard"
+  },
+  "corporate-lawyer-gurgaon": {
+    "title": "Corporate Lawyer in Gurgaon (Gurugram) | Company Law, Funding, Contracts | Millennium Chambers",
+    "description": "Corporate lawyer in Gurgaon (Gurugram): Advocate Varun Bhutani on incorporation, shareholders' agreements, fundraising, ESOPs, contracts, compliance and outside general counsel for companies.",
+    "type": "page",
+    "faq": true,
+    "image": "/assets/img/office-meeting.webp",
+    "image_alt": "Meeting in an office"
+  },
+  "paisa-vasooli-vakil-gurgaon": {
+    "title": "गुड़गांव में पैसा वसूली के वकील | बकाया भुगतान, लोन, इनवॉइस | Millennium Chambers",
+    "description": "गुड़गांव (गुरुग्राम) में पैसा वसूली: लीगल नोटिस, चेक बाउंस, MSME दावे, समरी सूट और आर्बिट्रेशन। एडवोकेट वरुण भुटानी, सेक्टर 38, गुरुग्राम।",
+    "type": "page",
+    "faq": true,
+    "lang": "hi",
+    "image": "/assets/img/rupee-notes.webp",
+    "image_alt": "भारतीय रुपये के नोट"
+  },
+  "cheque-bounce-vakil-gurgaon": {
+    "title": "गुड़गांव में चेक बाउंस के वकील | धारा 138 नोटिस और केस | Millennium Chambers",
+    "description": "गुड़गांव (गुरुग्राम) में चेक बाउंस केस: धारा 138 की समय-सीमा, नोटिस, केस कहाँ दायर हो, सज़ा और समझौता। एडवोकेट वरुण भुटानी, सेक्टर 38।",
+    "type": "page",
+    "faq": true,
+    "lang": "hi",
+    "image": "/assets/img/cash-in-hand.webp",
+    "image_alt": "हाथ में नकद रुपये"
+  },
+  "legal-notice-jawab-vakil-gurgaon": {
+    "title": "गुड़गांव में लीगल नोटिस का जवाब | वकील से कब और कैसे | Millennium Chambers",
+    "description": "लीगल नोटिस मिलने पर क्या करें: समय-सीमा, जवाब में क्या लिखें और क्या नहीं। एडवोकेट वरुण भुटानी, सेक्टर 38, गुरुग्राम (गुड़गांव)।",
+    "type": "page",
+    "faq": true,
+    "lang": "hi",
+    "image": "/assets/img/scales-of-justice.webp",
+    "image_alt": "न्याय का तराज़ू"
+  },
+  "rera-shikayat-vakil-gurugram": {
+    "title": "गुरुग्राम में RERA शिकायत के वकील | पज़ेशन में देरी, रिफ़ंड, ब्याज | Millennium Chambers",
+    "description": "HRERA गुरुग्राम में शिकायत: बिल्डर से पज़ेशन में देरी, रिफ़ंड और ब्याज, प्रक्रिया और अपील। एडवोकेट वरुण भुटानी, हरियाणा RERA पोर्टल पर पंजीकृत।",
+    "type": "page",
+    "faq": true,
+    "lang": "hi",
+    "image": "/assets/img/gurgaon-city.webp",
+    "image_alt": "गुरुग्राम शहर"
   }
 }

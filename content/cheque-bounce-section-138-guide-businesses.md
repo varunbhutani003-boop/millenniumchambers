@@ -69,3 +69,5 @@ The MSMED Act gives a separate route against buyers who pay late, through the MS
 Related: [debt recovery lawyer in Gurgaon](/debt-recovery-lawyer-gurgaon) | [replying to a legal notice](/reply-to-legal-notice-gurugram) | [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
 
 Written by [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram), Managing Advocate, Millennium Chambers, Gurugram.
+
+In Gurugram? See [cheque bounce lawyer in Gurgaon](/cheque-bounce-lawyer-gurgaon) | हिंदी में: [चेक बाउंस के वकील](/cheque-bounce-vakil-gurgaon)

@@ -115,7 +115,7 @@ def esc(s):
 
 CSS_VER = "8"
 
-def page(slug, title, description, body, h1, *, schema_extra=None, image=None, lead=None, crumbs=True, kind="page"):
+def page(slug, title, description, body, h1, *, schema_extra=None, image=None, lead=None, crumbs=True, kind="page", lang="en"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
     graph = [org_schema()]
     if schema_extra:
@@ -140,7 +140,7 @@ def page(slug, title, description, body, h1, *, schema_extra=None, image=None, l
   </div>
 </header>"""
     return f"""<!doctype html>
-<html lang="en-IN">
+<html lang="{'hi-IN' if lang == 'hi' else 'en-IN'}">
 <head>
 <meta charset="utf-8">
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}
@@ -157,7 +157,7 @@ try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{url}">
-<meta property="og:locale" content="en_IN">
+<meta property="og:locale" content="{'hi_IN' if lang == 'hi' else 'en_IN'}">
 {f'<meta property="og:image" content="{esc(og_img)}">' if og_img else ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c1d1f">
@@ -217,7 +217,11 @@ try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()
         <li><a href="/varun-bhutani-advocate-gurugram">Advocate Varun Bhutani</a></li>
         <li><a href="/startup-corporate-law-practice-areas-gurugram">Practice areas</a></li>
         <li><a href="/startup-lawyer-gurgaon-gurugram">Startup lawyer in Gurgaon</a></li>
+        <li><a href="/corporate-lawyer-gurgaon">Corporate lawyer in Gurgaon</a></li>
         <li><a href="/debt-recovery-lawyer-gurgaon">Debt recovery lawyer in Gurgaon</a></li>
+        <li><a href="/msme-delayed-payment-lawyer-gurgaon">MSME delayed payment lawyer</a></li>
+        <li><a href="/cheque-bounce-lawyer-gurgaon">Cheque bounce lawyer in Gurgaon</a></li>
+        <li><a href="/dpdp-lawyer-gurugram">DPDP lawyer in Gurugram</a></li>
         <li><a href="/nbfc-fintech-lawyer-gurgaon">NBFC &amp; fintech lawyer in Gurgaon</a></li>
         <li><a href="/legal-retainer-outside-counsel-startups">Legal retainer for startups</a></li>
         <li><a href="/hrera-advocate-gurugram">HRERA advocate in Gurugram</a></li>
@@ -229,6 +233,7 @@ try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()
         <li><a href="/startup-lawyer-delhi">Startup lawyer, Delhi</a> · <a href="/startup-lawyer-noida">Noida</a></li>
         <li><a href="/business-registrations-licences-india">Registrations &amp; licences</a></li>
         <li><a href="/startup-insights">Startup Insights</a></li>
+        <li lang="hi">हिंदी में: <a href="/paisa-vasooli-vakil-gurgaon">पैसा वसूली</a> · <a href="/cheque-bounce-vakil-gurgaon">चेक बाउंस</a> · <a href="/legal-notice-jawab-vakil-gurgaon">लीगल नोटिस का जवाब</a> · <a href="/rera-shikayat-vakil-gurugram">RERA शिकायत</a></li>
         <li><a href="{FIRM['linkedin_firm']}">LinkedIn</a> · <a href="{FIRM['youtube']}">YouTube</a></li>
         <li><a href="/disclaimer">Disclaimer</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms-of-use">Terms</a> · <button type="button" class="linkbtn" onclick="mcGate(true)">Cookie settings</button></li>
       </ul>
@@ -376,7 +381,7 @@ def build_inner(slug, meta):
 </aside>
 </div>
 {f'<div class="wrap">{related}</div>' if related else ''}"""
-    html_out = page(slug, meta["title"], meta["description"], body, h1, schema_extra=extra, image=img_abs, kind=kind)
+    html_out = page(slug, meta["title"], meta["description"], body, h1, schema_extra=extra, image=img_abs, kind=kind, lang=meta.get("lang", "en"))
     write(slug, html_out)
     return h1
 

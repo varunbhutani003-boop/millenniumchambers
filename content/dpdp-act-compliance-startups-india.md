@@ -53,3 +53,5 @@ The Schedule to the Act provides for penalties of up to ₹250 crore for failing
 Related guides: [Practice areas](/startup-corporate-law-practice-areas-gurugram) · [Labour Codes for startups](/labour-codes-startups-india-guide) · [ESOPs for startups](/esop-startups-india-legal-guide) · [Trademark registration](/trademark-registration-startups-india) · [Startup Insights](/startup-insights). Written by[Varun Bhutani, Advocate, Gurugram](/varun-bhutani-advocate-gurugram).
 
 This page is for general information only. It is not legal advice, a solicitation or an advertisement, in line with the Bar Council of India Rules.
+
+Based in Gurugram or Delhi NCR? See [DPDP lawyer in Gurugram](/dpdp-lawyer-gurugram).

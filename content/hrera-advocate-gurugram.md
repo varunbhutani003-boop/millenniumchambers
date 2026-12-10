@@ -73,4 +73,6 @@ For residents and RWAs: [homebuyer and RWA rights in Gurugram](/homebuyer-rwa-ri
 
 Related: [replying to a legal notice in Gurugram](/reply-to-legal-notice-gurugram) | [debt recovery lawyer in Gurgaon](/debt-recovery-lawyer-gurgaon) | [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
 
+हिंदी में पढ़ें: [गुरुग्राम में RERA शिकायत के वकील](/rera-shikayat-vakil-gurugram)
+
 Contact: 325H, Sector 38, Gurugram, Haryana 122001 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in) | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.

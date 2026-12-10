@@ -50,3 +50,5 @@ In *Silpi Industries v. Kerala SRTC* (2021) the Supreme Court said a supplier mu
 ### Related guides
 
 [Founders' agreements for startups](/founders-agreement-startups-india) · [Term sheets for startups](/term-sheet-startups-india) · [Practice areas](/startup-corporate-law-practice-areas-gurugram) · Written by [Varun Bhutani, Advocate, Gurugram](/varun-bhutani-advocate-gurugram)
+
+Need help with a claim in Gurugram? See [MSME delayed payment lawyer in Gurgaon](/msme-delayed-payment-lawyer-gurgaon).
