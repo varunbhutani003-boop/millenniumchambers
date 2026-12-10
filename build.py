@@ -13,6 +13,29 @@ DOMAIN = "https://www.millenniumchambers.in"
 TODAY = datetime.date.today().isoformat()
 # BASE is "" on the live domain; set BASE=/millenniumchambers to preview at <user>.github.io/millenniumchambers/
 BASE = os.environ.get("BASE", "").rstrip("/")
+# IndexNow key (public by design): served at /<key>.txt so Bing, Yandex and others accept URL pings.
+INDEXNOW_KEY = "7c3f9a1e5b2d4086a9e1c4b7d2f05e38"
+LASTMOD_FILE = os.path.join(OUT, "lastmod.json")
+try:
+    LASTMOD = json.load(open(LASTMOD_FILE))
+except Exception:
+    LASTMOD = {}
+LASTMOD_NEW = {}
+PAGES = {}
+
+
+def page_date(slug, meta=None):
+    """Real last-modified date of a page: changes only when its content or metadata changes."""
+    import hashlib
+    src = ""
+    p = os.path.join(ROOT, "content", (slug or "index") + ".md")
+    if os.path.exists(p):
+        src = open(p).read()
+    h = hashlib.sha1(src.encode()).hexdigest()[:12]
+    old = LASTMOD.get(slug or "/")
+    date = old["date"] if old and old.get("hash") == h else TODAY
+    LASTMOD_NEW[slug or "/"] = {"hash": h, "date": date}
+    return date
 
 def rebase(h):
     if not BASE:
@@ -326,12 +349,13 @@ def build_inner(slug, meta):
                   + (f'<span class="photo-tag">{esc(meta["image_tag"])}</span>' if meta.get("image_tag") else "")
                   + '</figure>')
     article = render_md(body_md)
+    pdate = page_date(slug, meta)
     extra = []
     kind = meta.get("type", "page")
     if kind == "article":
         extra.append({"@type": "Article", "headline": h1, "description": meta["description"],
                       "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
-                      "publisher": {"@id": DOMAIN + "/#firm"}, "dateModified": TODAY, "inLanguage": "en-IN",
+                      "publisher": {"@id": DOMAIN + "/#firm"}, "dateModified": pdate, "inLanguage": "en-IN",
                       "mainEntityOfPage": DOMAIN + "/" + slug, **({"image": img_abs} if img else {})})
         extra.append(person_schema())
     if kind == "person":
@@ -351,13 +375,20 @@ def build_inner(slug, meta):
     byline = ""
     if kind == "article":
         byline = (f'<p class="byline">By <a href="/varun-bhutani-advocate-gurugram">Varun Bhutani, Advocate</a> · '
-                  f'Millennium Chambers, Gurugram · Updated <time datetime="{TODAY}">'
-                  f'{datetime.date.today().strftime("%-d %B %Y")}</time></p>')
+                  f'Millennium Chambers, Gurugram · Updated <time datetime="{pdate}">'
+                  f'{datetime.date.fromisoformat(pdate).strftime("%-d %B %Y")}</time></p>')
     related = ""
     if kind == "article":
         items = "".join(f'<li><a href="/{s}"><strong>{esc(t)}</strong><span>{esc(d)}</span></a></li>'
                         for s, t, d in GUIDES if s != slug)
         related = f'<aside class="related" aria-labelledby="rel"><h2 id="rel">More guides for founders</h2><ul class="cards">{items}</ul></aside>'
+    rel = meta.get("related") or []
+    if rel:
+        hi = meta.get("lang") == "hi"
+        head = "संबंधित पेज" if hi else "Related pages"
+        article += (f'<section class="see-also" aria-label="{head}"><h2>{head}</h2><ul>'
+                    + "".join(f'<li><a href="/{r}">{esc(PAGES[r]["nav"] if PAGES[r].get("nav") else PAGES[r]["title"].split(" | ")[0])}</a></li>' for r in rel)
+                    + '</ul></section>')
     note = ('<p class="note">This page is general information only, not legal advice, and is not a solicitation '
             'or advertisement under the Bar Council of India Rules.</p>') if kind in ("article", "person") else ""
     body = f"""<div class="wrap content-grid">
@@ -382,11 +413,18 @@ def build_inner(slug, meta):
 </div>
 {f'<div class="wrap">{related}</div>' if related else ''}"""
     html_out = page(slug, meta["title"], meta["description"], body, h1, schema_extra=extra, image=img_abs, kind=kind, lang=meta.get("lang", "en"))
+    alt = meta.get("alt_lang")
+    if alt:
+        me = "hi-IN" if meta.get("lang") == "hi" else "en-IN"
+        other = "en-IN" if me == "hi-IN" else "hi-IN"
+        links = (f'<link rel="alternate" hreflang="{me}" href="{DOMAIN}/{slug}">\n'
+                 f'<link rel="alternate" hreflang="{other}" href="{DOMAIN}/{alt}">\n')
+        html_out = html_out.replace("</head>", links + "</head>", 1)
     write(slug, html_out)
     return h1
 
 def build_home():
-    title = "Millennium Chambers | Advocate & Startup Lawyer in Gurugram (Gurgaon)"
+    title = "Advocate & Startup Lawyer in Gurugram | Millennium Chambers"
     desc = ("Advocate Varun Bhutani's practice in Sector 38, Gurugram: startup, corporate, contracts, DPDP, Labour Codes, "
             "debt recovery and RERA matters.")
     areas = [
@@ -536,7 +574,8 @@ def build_extras(pages, titles):
     urls = [("", "1.0")] + [(s, "0.8" if m.get("type") in ("article", "person") else "0.5") for s, m in pages.items()]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for s, pr in urls:
-        sm.append(f"  <url><loc>{DOMAIN}/{s}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority></url>")
+        d = LASTMOD_NEW.get(s or "/", {}).get("date") or page_date(s, pages.get(s) if s else None)
+        sm.append(f"  <url><loc>{DOMAIN}/{s}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>")
     sm.append("</urlset>")
     open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
@@ -550,6 +589,8 @@ def build_extras(pages, titles):
     lines += ["", "## Contact", "", f"- General enquiries: {FIRM['email']}", f"- Partnerships: {FIRM['partner']}", f"- Internships: {FIRM['internships']}", f"- Billing and invoices: {FIRM['invoice']}", f"- WhatsApp: {FIRM['phone']}"]
     open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines) + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
+    open(os.path.join(OUT, INDEXNOW_KEY + ".txt"), "w").write(INDEXNOW_KEY)
+    json.dump(LASTMOD_NEW, open(LASTMOD_FILE, "w"), indent=1, sort_keys=True)
     # /home on the old Google Site -> redirect to /
     os.makedirs(os.path.join(OUT, "home"), exist_ok=True)
     open(os.path.join(OUT, "home", "index.html"), "w").write(
@@ -572,8 +613,9 @@ def build_extras(pages, titles):
 
 def main():
     pages = json.load(open(os.path.join(ROOT, "pages.json")))
+    PAGES.update(pages)
     for item in os.listdir(OUT):
-        if item in ("assets", "CNAME", "favicon.ico", "BingSiteAuth.xml"):
+        if item in ("assets", "CNAME", "favicon.ico", "BingSiteAuth.xml", "lastmod.json") or item.startswith("google"):
             continue
         p = os.path.join(OUT, item)
         shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
