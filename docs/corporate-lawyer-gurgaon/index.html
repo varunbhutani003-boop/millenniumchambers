@@ -242,7 +242,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <figure class="wide"><img src="/assets/img/office-meeting.webp" alt="Meeting in an office" loading="eager" referrerpolicy="no-referrer"></figure>
 <h2 id="company-law-transactions-and-ongoing-legal-support-for-businesses">Company law, transactions and ongoing legal support for businesses</h2>
 <p>Millennium Chambers, the practice of Advocate Varun Bhutani at 325H, Sector 38, Gurugram, advises private companies, startups and their founders and investors on corporate and commercial law. Varun has spent almost a decade in-house at Indian startups, including as Head of Legal, and has worked with more than 50 startups on incorporation, funding, contracts, compliance and disputes. The practice works alongside a company secretary and a chartered accountant, so filings, tax and legal advice are handled together.</p>
-<h3 id="what-the-corporate-practice-covers">What the corporate practice covers</h3>
+<details class="fold"><summary><h3 id="what-the-corporate-practice-covers">What the corporate practice covers</h3></summary><div class="fold-body">
 <ul>
 <li><strong>Setting up:</strong> choosing between a private limited company, LLP or partnership; incorporation; founders' and shareholders' agreements. See <a href="/company-registration-gurgaon/">company registration in Gurgaon</a>.</li>
 <li><strong>Fundraising:</strong> term sheets, share subscription and shareholders' agreements, convertible notes and CCPS, investor due diligence, and the FEMA filings that follow foreign investment.</li>
@@ -253,19 +253,19 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <li><strong>Restructuring and exits:</strong> share transfers, buybacks, founder exits, slump sales and closures.</li>
 <li><strong>Disputes:</strong> shareholder and founder disputes, recovery of dues, arbitration, and replies to notices from customers, vendors and regulators.</li>
 </ul>
-<h3 id="outside-general-counsel">Outside general counsel</h3>
+</div></details><details class="fold"><summary><h3 id="outside-general-counsel">Outside general counsel</h3></summary><div class="fold-body">
 <p>Many growing companies do not yet need a full in-house legal team but have legal work every week. Millennium Chambers acts as outside general counsel on a monthly retainer, reviewing contracts, answering questions from founders and teams, and keeping a compliance calendar. See <a href="/legal-retainer-outside-counsel-startups/">legal retainer and outside counsel for startups</a> and <a href="/fractional-general-counsel-gurugram/">fractional general counsel in Gurugram</a>.</p>
-<h3 id="questions-businesses-ask">Questions businesses ask</h3>
+</div></details><details class="fold"><summary><h3 id="questions-businesses-ask">Questions businesses ask</h3></summary><div class="fold-body">
 <p><strong>Does a private limited company need a lawyer for incorporation?</strong>
 Not legally: incorporation is filed on the MCA portal and can be done by a professional or by the founders. A lawyer is most useful for what sits around it: the founders' agreement, the articles of association, IP assignment and the first employment and customer contracts.</p>
 <p><strong>What does a shareholders' agreement need to cover?</strong>
 Board composition, reserved matters needing investor consent, transfer restrictions such as right of first refusal and tag-along and drag-along rights, anti-dilution, information rights, and exits. These terms must also be carried into the articles of association to bind the company.</p>
 <p><strong>Can you work with companies outside Gurugram?</strong>
 Yes. Advisory and documentation work is done for companies across India and for foreign companies entering India. See <a href="/startup-lawyer-delhi/">startup lawyer for Delhi companies</a> and <a href="/startup-lawyer-noida/">for Noida companies</a>.</p>
-<h3 id="related-pages">Related pages</h3>
+</div></details><details class="fold"><summary><h3 id="related-pages">Related pages</h3></summary><div class="fold-body">
 <p><a href="/startup-lawyer-gurgaon-gurugram/">Startup lawyer in Gurgaon</a> | <a href="/founders-agreement-startups-india/">Founders' agreements</a> | <a href="/term-sheet-startups-india/">Term sheets</a> | <a href="/esop-startups-india-legal-guide/">ESOPs</a></p>
 <p>About the advocate: <a href="/varun-bhutani-advocate-gurugram/">Advocate Varun Bhutani</a> | All <a href="/startup-corporate-law-practice-areas-gurugram/">practice areas</a></p>
-<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a> | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.</p><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/startup-lawyer-gurgaon-gurugram/">Startup Lawyer in Gurgaon (Gurugram)</a></li><li><a href="/term-sheet-startups-india/">Term Sheet for Startups in India: Key Clauses Explained</a></li><li><a href="/contract-drafting-lawyer-gurgaon/">Contract Drafting &amp; Review Lawyer in Gurgaon</a></li></ul></section>
+<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a> | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.</p></div></details><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/startup-lawyer-gurgaon-gurugram/">Startup Lawyer in Gurgaon (Gurugram)</a></li><li><a href="/term-sheet-startups-india/">Term Sheet for Startups in India: Key Clauses Explained</a></li><li><a href="/contract-drafting-lawyer-gurgaon/">Contract Drafting &amp; Review Lawyer in Gurgaon</a></li></ul></section>
 
 </article>
 <aside class="side" aria-label="Contact Millennium Chambers">
@@ -360,6 +360,7 @@ Yes. Advisory and documentation work is done for companies across India and for 
 <script>
 function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
+(function(){function o(){var h=location.hash;if(!h||h.length<2)return;var e=document.getElementById(decodeURIComponent(h.slice(1)));while(e){if(e.tagName==='DETAILS')e.open=true;e=e.parentElement;}}document.addEventListener('DOMContentLoaded',o);addEventListener('hashchange',o);document.addEventListener('DOMContentLoaded',function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.08});document.querySelectorAll('.cards li,.areas li,.fold,.sidecard,.desk-strip img,.videos li').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%6*60)+'ms';io.observe(el);});});})();
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});
 function mcSend(e){e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');

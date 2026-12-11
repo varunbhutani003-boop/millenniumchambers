@@ -8,6 +8,8 @@ The Help Desk is run from the office of Millennium Chambers at 325H, Sector 38, 
 
 Email: [info@millenniumchambers.in](mailto:info@millenniumchambers.in)
 
+<div class="desk-strip"><figure><img src="/assets/img/signing-agreement.webp" alt="Signing an agreement" loading="lazy"><figcaption>Starting up and funding</figcaption></figure><figure><img src="/assets/img/rupee-coins-notes.webp" alt="Indian rupee coins and notes" loading="lazy"><figcaption>Unpaid dues and recovery</figcaption></figure><figure><img src="/assets/img/reviewing-documents.webp" alt="Reviewing documents" loading="lazy"><figcaption>Notices and contracts</figcaption></figure></div>
+
 Advocate Varun Bhutani has spent almost a decade in legal practice, most of it inside startups and growing companies in lending, logistics, electric mobility, home services and consumer brands. He is enrolled with the Bar Council of Delhi (Enrolment No. D/9450/2018). More about him: [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram).
 
 ### Who the Help Desk is for

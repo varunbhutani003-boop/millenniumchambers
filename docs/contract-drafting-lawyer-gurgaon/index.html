@@ -251,7 +251,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <h2 id="contracts-for-businesses-in-gurugram">Contracts for businesses in Gurugram</h2>
 <p>Most business disputes begin with a contract that was signed in a hurry: a vendor template accepted as it was, a partnership agreed on WhatsApp, or a lease that did not say what happens on early exit. Drafting and reviewing contracts carefully is the cheapest legal work a business buys.</p>
 <p>Advocate Varun Bhutani of Millennium Chambers, Sector 38, Gurugram, has drafted and negotiated commercial contracts for nearly a decade as in-house counsel with technology, consumer, logistics and lending businesses, including payment-gateway, SaaS, franchise, lending and lease agreements. This page explains what contract work usually involves; it is information, not legal advice.</p>
-<h3 id="contracts-commonly-drafted-or-reviewed">Contracts commonly drafted or reviewed</h3>
+<details class="fold"><summary><h3 id="contracts-commonly-drafted-or-reviewed">Contracts commonly drafted or reviewed</h3></summary><div class="fold-body">
 <ul>
 <li><strong>Customer and vendor agreements</strong>: master service agreements, statements of work, SaaS subscriptions, purchase orders and terms of sale.</li>
 <li><strong>Technology</strong>: software development, licensing, API and integration, payment gateway and data processing agreements.</li>
@@ -262,7 +262,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <li><strong>Confidentiality</strong>: NDAs, one-way and mutual.</li>
 <li><strong>Platform terms</strong>: terms of use, privacy policy and refund policy for apps and websites, aligned with the DPDP Act and consumer law.</li>
 </ul>
-<h3 id="what-a-review-looks-for">What a review looks for</h3>
+</div></details><details class="fold"><summary><h3 id="what-a-review-looks-for">What a review looks for</h3></summary><div class="fold-body">
 <ol>
 <li><strong>Scope and deliverables</strong> written clearly enough to show later whether they were met.</li>
 <li><strong>Payment</strong>: amounts, timelines, taxes, late payment interest and the right to suspend.</li>
@@ -272,7 +272,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <li><strong>Disputes</strong>: governing law, the seat of arbitration, and the courts with jurisdiction.</li>
 <li><strong>Stamp duty and execution</strong>: the right stamp duty for the state where it is signed, e-stamping, and authority of the signatory. An unstamped or understamped document can cause trouble when it has to be produced in court.</li>
 </ol>
-<h3 id="common-questions">Common questions</h3>
+</div></details><details class="fold"><summary><h3 id="common-questions">Common questions</h3></summary><div class="fold-body">
 <p><strong>How long does a contract review take?</strong>
 A standard NDA or vendor agreement can usually be reviewed in a day or two. Negotiated documents such as shareholder agreements take longer, depending on the rounds of comments.</p>
 <p><strong>Can a contract be signed electronically in India?</strong>
@@ -282,7 +282,7 @@ Many agreements attract stamp duty under the stamp law as applicable in Haryana,
 <p><strong>Do you work on a fixed fee?</strong>
 Contract work can be taken per document or as part of a monthly retainer. See <a href="/legal-retainer-outside-counsel-startups/">legal retainer for startups</a>.</p>
 <p>Related: <a href="/startup-lawyer-gurgaon-gurugram/">startup lawyer in Gurgaon</a> | <a href="/founders-agreement-startups-india/">founders' agreements</a> | <a href="/term-sheet-startups-india/">term sheets</a></p>
-<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a>. This page is for general information only and is not legal advice or a solicitation.</p><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/legal-retainer-outside-counsel-startups/">Legal Retainer for Startups</a></li><li><a href="/non-compete-clause-india-section-27-startups/">Is a Non-Compete Enforceable in India? Section 27</a></li><li><a href="/dpdp-lawyer-gurugram/">DPDP Lawyer in Gurugram</a></li></ul></section>
+<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a>. This page is for general information only and is not legal advice or a solicitation.</p></div></details><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/legal-retainer-outside-counsel-startups/">Legal Retainer for Startups</a></li><li><a href="/non-compete-clause-india-section-27-startups/">Is a Non-Compete Enforceable in India? Section 27</a></li><li><a href="/dpdp-lawyer-gurugram/">DPDP Lawyer in Gurugram</a></li></ul></section>
 
 </article>
 <aside class="side" aria-label="Contact Millennium Chambers">
@@ -377,6 +377,7 @@ Contract work can be taken per document or as part of a monthly retainer. See <a
 <script>
 function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
+(function(){function o(){var h=location.hash;if(!h||h.length<2)return;var e=document.getElementById(decodeURIComponent(h.slice(1)));while(e){if(e.tagName==='DETAILS')e.open=true;e=e.parentElement;}}document.addEventListener('DOMContentLoaded',o);addEventListener('hashchange',o);document.addEventListener('DOMContentLoaded',function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.08});document.querySelectorAll('.cards li,.areas li,.fold,.sidecard,.desk-strip img,.videos li').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%6*60)+'ms';io.observe(el);});});})();
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});
 function mcSend(e){e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');

@@ -292,6 +292,7 @@ try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()
 <script>
 function mcGate(o){{var g=document.getElementById('gate');if(o){{g.classList.add('gate-settings');try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}}catch(e){{}}document.documentElement.classList.remove('agreed');}}}}
 function mcAgree(){{var s=document.getElementById('gate-stats').checked;try{{localStorage.setItem("mc_agree",JSON.stringify({{t:Date.now(),stats:s}}));}}catch(e){{}}gtag('consent','update',{{analytics_storage:s?'granted':'denied'}});document.documentElement.classList.add('agreed');}}
+(function(){{function o(){{var h=location.hash;if(!h||h.length<2)return;var e=document.getElementById(decodeURIComponent(h.slice(1)));while(e){{if(e.tagName==='DETAILS')e.open=true;e=e.parentElement;}}}}document.addEventListener('DOMContentLoaded',o);addEventListener('hashchange',o);document.addEventListener('DOMContentLoaded',function(){{if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){{es.forEach(function(x){{if(x.isIntersecting){{x.target.classList.add('in');io.unobserve(x.target);}}}});}},{{threshold:.08}});document.querySelectorAll('.cards li,.areas li,.fold,.sidecard,.desk-strip img,.videos li').forEach(function(el,i){{el.classList.add('rv');el.style.transitionDelay=(i%6*60)+'ms';io.observe(el);}});}});}})();
 function mcHelp(o){{var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}}
 document.addEventListener('change',function(e){{if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;}});
 function mcSend(e){{e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');
@@ -314,6 +315,46 @@ var g={{}};els.forEach(function(el){{var p=el.parentElement,k=p?([].indexOf.call
 """
 
 MD = markdown.Markdown(extensions=["extra", "sane_lists", "toc"], extension_configs={"toc": {"permalink": False}})
+
+NO_FOLD = {"disclaimer", "privacy-policy", "terms-of-use"}
+
+
+def _fold_level(html, tag, cls):
+    parts = re.split(r'(?=<%s[ >])' % tag, html)
+    out = parts[0]
+    for sec in parts[1:]:
+        m = re.match(r'<%s([^>]*)>(.*?)</%s>' % (tag, tag), sec, flags=re.S)
+        if not m:
+            out += sec
+            continue
+        out += (f'<details class="fold {cls}"><summary><{tag}{m.group(1)}>{m.group(2)}</{tag}></summary>'
+                f'<div class="fold-body">{sec[m.end():]}</div></details>')
+    return out
+
+
+def fold_sections(html):
+    """Show headings only: each section opens when its heading is clicked. The text stays in the page
+    for search engines. The first h2 is the page's sub-title and its opening text stays visible."""
+    chunks = re.split(r'(?=<h2[ >])', html)
+    out = ""
+    seen_h2 = 0
+    for ch in chunks:
+        is_h2 = ch.startswith("<h2")
+        if is_h2:
+            seen_h2 += 1
+        if "<h3" in ch or not is_h2 or seen_h2 == 1:
+            body = re.split(r'(?=<h3[ >])', ch)
+            folded = body[0]
+            for sec in body[1:]:
+                m = re.match(r'<h3([^>]*)>(.*?)</h3>', sec, flags=re.S)
+                inner = _fold_level(sec[m.end():], "h4", "sub")
+                folded += (f'<details class="fold"><summary><h3{m.group(1)}>{m.group(2)}</h3></summary>'
+                           f'<div class="fold-body">{inner}</div></details>')
+            out += folded
+        else:
+            out += _fold_level(ch, "h2", "top")
+    return out
+
 
 def render_md(text):
     MD.reset()
@@ -350,6 +391,8 @@ def build_inner(slug, meta):
                   + (f'<span class="photo-tag">{esc(meta["image_tag"])}</span>' if meta.get("image_tag") else "")
                   + '</figure>')
     article = render_md(body_md)
+    if slug not in NO_FOLD:
+        article = fold_sections(article)
     pdate = page_date(slug, meta)
     extra = []
     kind = meta.get("type", "page")
@@ -482,6 +525,7 @@ def build_home():
     <h2 id="pa">Practice areas</h2>
     <ul class="areas">{area_html}</ul>
     <p><a class="more" href="/startup-corporate-law-practice-areas-gurugram">Practice areas in detail</a></p>
+    <details class="fold"><summary><h3>All pages by topic</h3></summary><div class="fold-body">
     <p><a class="more" href="/startup-msme-help-desk">Startup &amp; MSME Help Desk: one number for registrations, unpaid dues, notices, contracts and compliance</a></p>
     <p><a class="more" href="/startup-lawyer-gurgaon-gurugram">Startup lawyer in Gurgaon: how we work with founders</a></p>
     <p><a class="more" href="/debt-recovery-lawyer-gurgaon">Debt recovery lawyer in Gurgaon: routes to recover loans and unpaid dues</a></p>
@@ -496,6 +540,8 @@ def build_home():
     <p><a class="more" href="/consumer-court-gurgaon-complaint">Consumer court in Gurgaon: filing a complaint online</a></p>
     <p><a class="more" href="/startup-lawyer-delhi">Based in Delhi? Startup lawyer for Delhi companies</a> · <a class="more" href="/startup-lawyer-noida">Based in Noida? Startup lawyer for Noida companies</a></p>
     <p><a class="more" href="/legal-retainer-outside-counsel-startups">Legal retainer: an outside legal team for companies without an in-house lawyer</a></p>
+    </div></details>
+    <p><a class="more" href="/startup-msme-help-desk">Startup &amp; MSME Help Desk: call {FIRM['phone']}</a></p>
   </div>
 </section>
 
@@ -512,8 +558,10 @@ def build_home():
     <div>
       <h2 id="brief">Startup Legal Brief: the DPDP countdown</h2>
       <p class="date">29 October 2026</p>
+      <details class="fold"><summary><h3>Read the note</h3></summary><div class="fold-body">
       <p>The Digital Personal Data Protection Rules, 2025 were notified on 13 November 2025 and are coming into force in phases. Rules on the Data Protection Board applied immediately. Rule 4 on the registration and obligations of Consent Managers applies from 13 November 2026. The core obligations (notice and consent, reasonable security safeguards, breach intimation, data retention, verifiable parental consent for children's data, data principal rights, Significant Data Fiduciary duties and cross-border transfers) apply from 13 May 2027.</p>
       <p>Points startups commonly review before May 2027: a map of what personal data is collected and why; consent notices in clear language; security safeguards and a breach-response plan; retention and deletion schedules; processes for handling access, correction and erasure requests; age-gating where children may use the product; and data-processing terms with vendors. Penalties under the DPDP Act can go up to Rs 250 crore for a failure to take reasonable security safeguards.</p>
+      </div></details>
       <p class="note">This note is general information only and is not legal advice. <a href="/dpdp-act-compliance-startups-india">Read the full DPDP guide</a> · <a href="/startup-insights">Weekly Startup Insights</a></p>
     </div>
     <div>

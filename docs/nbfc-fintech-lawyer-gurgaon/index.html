@@ -250,7 +250,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <figure class="wide"><img src="/assets/img/mobile-payment.webp" alt="Paying with a smartphone at a payment terminal" loading="eager" referrerpolicy="no-referrer"></figure>
 <h2 id="legal-support-for-nbfcs-digital-lenders-and-fintech-companies">Legal support for NBFCs, digital lenders and fintech companies</h2>
 <p>Millennium Chambers, the practice of Advocate Varun Bhutani at 325H, Sector 38, Gurugram (Gurgaon), works with NBFCs, lending-service providers and fintech startups on documentation, RBI compliance and recovery. Varun joined the legal team of Oxyzo Financial Services, the NBFC arm of OfBusiness, at its incorporation and stayed for over four years as it grew into a systemically important NBFC. He later ran debt fundraising at Zypp Electric and negotiated lending-partner arrangements for a consumer platform at YesMadam, so he has sat on the lender's side, the borrower's side and the platform's side of the same documents.</p>
-<h3 id="lending-documentation">Lending documentation</h3>
+<details class="fold"><summary><h3 id="lending-documentation">Lending documentation</h3></summary><div class="fold-body">
 <ul>
 <li>
 <p>Loan agreements, sanction letters and term sheets for secured and unsecured business loans</p>
@@ -268,7 +268,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <p>Co-lending, lending-service-provider and direct-selling-agent agreements between lenders and platforms</p>
 </li>
 </ul>
-<h3 id="rbi-and-regulatory-compliance">RBI and regulatory compliance</h3>
+</div></details><details class="fold"><summary><h3 id="rbi-and-regulatory-compliance">RBI and regulatory compliance</h3></summary><div class="fold-body">
 <ul>
 <li>
 <p>The RBI framework for NBFCs, including the fair practices code and grievance-redressal requirements</p>
@@ -289,11 +289,11 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <p>Policy documents, board notes and audit-ready lending records</p>
 </li>
 </ul>
-<h3 id="raising-debt">Raising debt</h3>
+</div></details><details class="fold"><summary><h3 id="raising-debt">Raising debt</h3></summary><div class="fold-body">
 <p>Non-convertible debenture issuances, term loans, venture debt, and operating and finance leases, with the SEBI, RBI and Companies Act compliance that goes with them. See the <a href="/startup-corporate-law-practice-areas-gurugram/">practice areas</a> page.</p>
-<h3 id="recovery">Recovery</h3>
+</div></details><details class="fold"><summary><h3 id="recovery">Recovery</h3></summary><div class="fold-body">
 <p>Demand notices, Section 138 cheque-bounce complaints, arbitration, SARFAESI enforcement for eligible lenders, insolvency applications before the NCLT, civil recovery suits and police or EOW complaints. See <a href="/debt-recovery-lawyer-gurgaon/">debt recovery lawyer in Gurgaon</a>.</p>
-<h3 id="questions-lenders-and-fintech-founders-ask">Questions lenders and fintech founders ask</h3>
+</div></details><details class="fold"><summary><h3 id="questions-lenders-and-fintech-founders-ask">Questions lenders and fintech founders ask</h3></summary><div class="fold-body">
 <p><strong>Does a fintech startup need an NBFC licence to lend?</strong>
 Lending as a business from your own balance sheet needs an RBI registration. Many fintech startups instead work as a lending-service provider to a bank or NBFC, where the regulated lender makes the loan and the platform sources, services or collects under an agreement that follows the RBI's digital lending rules.</p>
 <p><strong>What does a lender check before signing with a fintech platform?</strong>
@@ -303,7 +303,7 @@ Yes. Work is taken on a monthly retainer or matter by matter. See <a href="/lega
 <p><strong>Does the practice handle recovery for NBFCs outside Gurgaon?</strong>
 Notices, arbitration and documentation are handled for lenders across India. Court and tribunal work is taken in Gurugram and Delhi NCR, and matters elsewhere are run with local counsel.</p>
 <p>About the advocate: <a href="/varun-bhutani-advocate-gurugram/">Advocate Varun Bhutani</a></p>
-<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a> | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.</p><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/debt-recovery-lawyer-gurgaon/">Debt Recovery Lawyer in Gurgaon</a></li><li><a href="/dpdp-lawyer-gurugram/">DPDP Lawyer in Gurugram</a></li><li><a href="/cheque-bounce-lawyer-gurgaon/">Cheque Bounce Lawyer in Gurgaon</a></li></ul></section>
+<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a> | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.</p></div></details><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/debt-recovery-lawyer-gurgaon/">Debt Recovery Lawyer in Gurgaon</a></li><li><a href="/dpdp-lawyer-gurugram/">DPDP Lawyer in Gurugram</a></li><li><a href="/cheque-bounce-lawyer-gurgaon/">Cheque Bounce Lawyer in Gurgaon</a></li></ul></section>
 
 </article>
 <aside class="side" aria-label="Contact Millennium Chambers">
@@ -398,6 +398,7 @@ Notices, arbitration and documentation are handled for lenders across India. Cou
 <script>
 function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
+(function(){function o(){var h=location.hash;if(!h||h.length<2)return;var e=document.getElementById(decodeURIComponent(h.slice(1)));while(e){if(e.tagName==='DETAILS')e.open=true;e=e.parentElement;}}document.addEventListener('DOMContentLoaded',o);addEventListener('hashchange',o);document.addEventListener('DOMContentLoaded',function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.08});document.querySelectorAll('.cards li,.areas li,.fold,.sidecard,.desk-strip img,.videos li').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%6*60)+'ms';io.observe(el);});});})();
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});
 function mcSend(e){e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');

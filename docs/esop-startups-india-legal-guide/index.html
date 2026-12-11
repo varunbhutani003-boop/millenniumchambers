@@ -228,9 +228,9 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <figure class="wide"><img src="/assets/img/team-at-work.webp" alt="A team working at laptops in an office" loading="eager" referrerpolicy="no-referrer"></figure>
 <h2 id="esops-for-indian-startups-the-legal-basics">ESOPs for Indian startups: the legal basics</h2>
 <p>An Employee Stock Option Plan (ESOP) gives employees the right, but not the obligation, to buy shares of the company at a pre-set price after the options vest. For early-stage Indian startups, ESOPs are a common way to attract and keep talent while conserving cash. This note summarises the framework for private (unlisted) companies.</p>
-<h3 id="the-legal-framework">The legal framework</h3>
+<details class="fold"><summary><h3 id="the-legal-framework">The legal framework</h3></summary><div class="fold-body">
 <p>For unlisted companies, ESOPs are issued under Section 62(1)(b) of the Companies Act, 2013 read with Rule 12 of the Companies (Share Capital and Debentures) Rules, 2014. Listed companies are governed separately by SEBI's share-based employee benefits regulations.</p>
-<h3 id="key-requirements-under-rule-12">Key requirements under Rule 12</h3>
+</div></details><details class="fold"><summary><h3 id="key-requirements-under-rule-12">Key requirements under Rule 12</h3></summary><div class="fold-body">
 <ul>
 <li>
 <p>Shareholder approval: the ESOP scheme must be approved by a special resolution of the shareholders.</p>
@@ -248,9 +248,9 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <p>Records: the company must maintain a register of employee stock options in Form SH-6 and make the prescribed disclosures in its Board's report.</p>
 </li>
 </ul>
-<h3 id="tax-at-a-glance">Tax at a glance</h3>
+</div></details><details class="fold"><summary><h3 id="tax-at-a-glance">Tax at a glance</h3></summary><div class="fold-body">
 <p>In general, the difference between the fair market value of the shares on the date of exercise and the exercise price is taxed in the employee's hands as a salary perquisite, and any later gain on sale of the shares is taxed as capital gains. Eligible startups have a special regime that defers tax on the perquisite. Tax rules change and depend on facts, so specific tax advice should be taken.</p>
-<h3 id="founder-checklist">Founder checklist</h3>
+</div></details><details class="fold"><summary><h3 id="founder-checklist">Founder checklist</h3></summary><div class="fold-body">
 <ul>
 <li>
 <p>Size the option pool and check it against your shareholders' agreement and investor consent rights.</p>
@@ -268,9 +268,9 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <p>Explain the tax treatment to employees before they exercise.</p>
 </li>
 </ul>
-<h2 id="related-reading">Related reading</h2>
+</div></details><details class="fold top"><summary><h2 id="related-reading">Related reading</h2></summary><div class="fold-body">
 <p><a href="/startup-corporate-law-practice-areas-gurugram/">Practice areas: startup and corporate law</a> · <a href="/labour-codes-startups-india-guide/">India's Labour Codes: a startup guide</a> · <a href="/trademark-registration-startups-india/">Trademark registration for startups</a> · <a href="/varun-bhutani-advocate-gurugram/">About Varun Bhutani, Advocate</a></p>
-<p>This page is general information on Indian law as of November 2026. It is not legal or tax advice and is not a solicitation, in line with the Bar Council of India Rules.</p><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/term-sheet-startups-india/">Term Sheet for Startups in India: Key Clauses Explained</a></li><li><a href="/founders-agreement-startups-india/">Founders&#x27; Agreement in India: What to Put in Writing</a></li><li><a href="/labour-codes-startups-india-guide/">Labour Codes</a></li></ul></section>
+<p>This page is general information on Indian law as of November 2026. It is not legal or tax advice and is not a solicitation, in line with the Bar Council of India Rules.</p></div></details><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/term-sheet-startups-india/">Term Sheet for Startups in India: Key Clauses Explained</a></li><li><a href="/founders-agreement-startups-india/">Founders&#x27; Agreement in India: What to Put in Writing</a></li><li><a href="/labour-codes-startups-india-guide/">Labour Codes</a></li></ul></section>
 <p class="note">This page is general information only, not legal advice, and is not a solicitation or advertisement under the Bar Council of India Rules.</p>
 </article>
 <aside class="side" aria-label="Contact Millennium Chambers">
@@ -365,6 +365,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <script>
 function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
+(function(){function o(){var h=location.hash;if(!h||h.length<2)return;var e=document.getElementById(decodeURIComponent(h.slice(1)));while(e){if(e.tagName==='DETAILS')e.open=true;e=e.parentElement;}}document.addEventListener('DOMContentLoaded',o);addEventListener('hashchange',o);document.addEventListener('DOMContentLoaded',function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.08});document.querySelectorAll('.cards li,.areas li,.fold,.sidecard,.desk-strip img,.videos li').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%6*60)+'ms';io.observe(el);});});})();
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});
 function mcSend(e){e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');

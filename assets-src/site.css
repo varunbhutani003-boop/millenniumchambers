@@ -225,3 +225,27 @@ figure.wide img{animation:mcUp 1s .2s cubic-bezier(.2,.7,.2,1) both}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero-photo{max-width:260px}}
 
 .prose .desk-cta{margin:18px 0 8px}.prose .desk-cta .btn{color:#fff;cursor:pointer;font:inherit;font-weight:600}
+
+/* headings-only pages: sections open on click */
+details.fold{border:1px solid var(--line);border-left:3px solid var(--gold);background:#fff;padding:0;margin:12px 0;transition:box-shadow .2s}
+details.fold:hover{box-shadow:0 6px 18px rgba(0,0,0,.06)}
+details.fold>summary{padding:14px 46px 14px 18px;font-size:inherit}
+details.fold>summary::after{right:16px;top:50%;transform:translateY(-52%);transition:transform .25s}
+details.fold[open]>summary::after{transform:translateY(-52%) rotate(180deg)}
+details.fold>summary h2,details.fold>summary h3,details.fold>summary h4{display:inline;margin:0;font-size:20px;line-height:1.35}
+details.fold>summary h4{font-size:17.5px}
+details.fold .fold-body{padding:2px 18px 16px;animation:mcFold .35s ease both}
+details.fold .fold-body>:first-child{margin-top:6px}
+details.fold.sub{border-left-color:var(--line);margin:10px 0}
+details.fold p{color:inherit}
+@keyframes mcFold{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+.desk-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.desk-strip figure{margin:0;overflow:hidden;border-radius:6px;position:relative}
+.desk-strip img{display:block;width:100%;height:170px;object-fit:cover;transition:transform .6s ease}
+.desk-strip figure:hover img{transform:scale(1.06)}
+.desk-strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;color:#fff;font-weight:600;font-size:15px;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+@media(max-width:640px){.desk-strip{grid-template-columns:1fr}.desk-strip img{height:150px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}details.fold .fold-body{animation:none}}
+@media print{details.fold>.fold-body{display:block}}

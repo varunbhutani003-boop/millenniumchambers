@@ -251,7 +251,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <h2 id="an-outside-legal-team-for-companies-without-an-in-house-lawyer">An outside legal team for companies without an in-house lawyer</h2>
 <p>Most companies need a lawyer every week long before they can justify hiring one. Contracts arrive, a customer sends a notice, an investor asks for documents, a new law changes how the team must work. Millennium Chambers, the practice of Advocate Varun Bhutani in Gurugram (Gurgaon), takes this work on a monthly retainer and acts as the company's outside legal team.</p>
 <p>Varun was Head of Legal at YesMadam, where he led a team of five, and at Zypp Electric, and earlier built legal processes at Ecom Express and at Oxyzo, the NBFC arm of OfBusiness. The retainer is that in-house experience offered from outside: one lawyer who knows the business, its contracts and its history, instead of a new brief to a new firm each time.</p>
-<h3 id="what-a-retainer-usually-covers">What a retainer usually covers</h3>
+<details class="fold"><summary><h3 id="what-a-retainer-usually-covers">What a retainer usually covers</h3></summary><div class="fold-body">
 <ul>
 <li>
 <p><strong>Contracts.</strong> Drafting, review and negotiation of customer, vendor, SaaS, partnership, franchise and lease agreements, and standard templates the team can use without a lawyer each time.</p>
@@ -272,11 +272,11 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <p><strong>Brand.</strong> Trademark filings, examination replies and oppositions.</p>
 </li>
 </ul>
-<h3 id="how-it-works">How it works</h3>
+</div></details><details class="fold"><summary><h3 id="how-it-works">How it works</h3></summary><div class="fold-body">
 <p>The first month starts with a short legal review of the company's contracts, registrations and open disputes, so that the urgent gaps are known. After that, requests come by email, WhatsApp or a shared tracker, with an agreed turnaround. Large one-off projects, such as a funding round or a court case, are scoped separately so that the monthly arrangement stays predictable.</p>
-<h3 id="who-it-suits">Who it suits</h3>
+</div></details><details class="fold"><summary><h3 id="who-it-suits">Who it suits</h3></summary><div class="fold-body">
 <p>Seed to Series B startups, family-run and mid-sized companies, NBFCs and fintech companies without a legal team, and foreign companies starting operations in India who need a single point of contact on the ground.</p>
-<h3 id="questions-companies-ask">Questions companies ask</h3>
+</div></details><details class="fold"><summary><h3 id="questions-companies-ask">Questions companies ask</h3></summary><div class="fold-body">
 <p><strong>What is the difference between a legal retainer and hiring a lawyer per matter?</strong>
 Per-matter work suits a single transaction or dispute. A retainer suits a company with steady legal work, because the lawyer already knows the business and nothing waits for a fresh engagement each time.</p>
 <p><strong>When does a company need a full-time in-house lawyer instead?</strong>
@@ -285,13 +285,13 @@ When contract volume, regulatory filings or litigation fill a working week. Unti
 Yes. The retainer often manages outside firms on specialised matters and works with the company secretary and chartered accountant on filings.</p>
 <p><strong>Is the work limited to companies in Gurgaon?</strong>
 No. Advisory and contract work is done remotely for companies across India. Court and tribunal work is taken in Gurugram and Delhi NCR.</p>
-<h3 id="related-pages">Related pages</h3>
+</div></details><details class="fold"><summary><h3 id="related-pages">Related pages</h3></summary><div class="fold-body">
 <p><a href="/fractional-general-counsel-gurugram/">Fractional / outsourced general counsel in Gurugram</a></p>
 <p><a href="/startup-lawyer-gurgaon-gurugram/">Startup lawyer in Gurgaon (Gurugram)</a></p>
 <p><a href="/nbfc-fintech-lawyer-gurgaon/">NBFC and fintech lawyer in Gurgaon</a></p>
 <p><a href="/debt-recovery-lawyer-gurgaon/">Debt recovery lawyer in Gurgaon</a></p>
 <p>About the advocate: <a href="/varun-bhutani-advocate-gurugram/">Advocate Varun Bhutani</a> | All <a href="/startup-corporate-law-practice-areas-gurugram/">practice areas</a></p>
-<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a> | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.</p><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/fractional-general-counsel-gurugram/">Fractional General Counsel in Gurugram for Startups</a></li><li><a href="/contract-drafting-lawyer-gurgaon/">Contract Drafting &amp; Review Lawyer in Gurgaon</a></li><li><a href="/startup-lawyer-gurgaon-gurugram/">Startup Lawyer in Gurgaon (Gurugram)</a></li></ul></section>
+<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a> | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.</p></div></details><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/fractional-general-counsel-gurugram/">Fractional General Counsel in Gurugram for Startups</a></li><li><a href="/contract-drafting-lawyer-gurgaon/">Contract Drafting &amp; Review Lawyer in Gurgaon</a></li><li><a href="/startup-lawyer-gurgaon-gurugram/">Startup Lawyer in Gurgaon (Gurugram)</a></li></ul></section>
 
 </article>
 <aside class="side" aria-label="Contact Millennium Chambers">
@@ -386,6 +386,7 @@ No. Advisory and contract work is done remotely for companies across India. Cour
 <script>
 function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
+(function(){function o(){var h=location.hash;if(!h||h.length<2)return;var e=document.getElementById(decodeURIComponent(h.slice(1)));while(e){if(e.tagName==='DETAILS')e.open=true;e=e.parentElement;}}document.addEventListener('DOMContentLoaded',o);addEventListener('hashchange',o);document.addEventListener('DOMContentLoaded',function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.08});document.querySelectorAll('.cards li,.areas li,.fold,.sidecard,.desk-strip img,.videos li').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%6*60)+'ms';io.observe(el);});});})();
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});
 function mcSend(e){e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');

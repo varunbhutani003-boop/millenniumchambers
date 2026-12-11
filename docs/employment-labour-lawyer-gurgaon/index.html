@@ -251,7 +251,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <h2 id="employment-law-for-companies-in-gurugram">Employment law for companies in Gurugram</h2>
 <p>Gurugram's offices, warehouses and gig platforms employ hundreds of thousands of people, and employment questions are among the most frequent legal issues a growing company faces: offer letters, policies, terminations, full and final settlements, POSH complaints and, since 21 November 2025, compliance with the four Labour Codes.</p>
 <p>Advocate Varun Bhutani of Millennium Chambers, Sector 38, Gurugram, has handled employment and labour matters as in-house counsel for companies with large field workforces and gig partners, and now advises employers on documentation, compliance and disputes. This page explains the areas commonly covered; it is information, not legal advice.</p>
-<h3 id="what-employers-commonly-need">What employers commonly need</h3>
+<details class="fold"><summary><h3 id="what-employers-commonly-need">What employers commonly need</h3></summary><div class="fold-body">
 <ul>
 <li>
 <p><strong>Employment documents.</strong> Appointment letters that meet the Labour Codes, employment agreements with confidentiality, IP assignment and enforceable restrictive covenants, and consultant or fixed-term contracts.</p>
@@ -278,9 +278,9 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <p><strong>Gig and contract workforce.</strong> Agreements with delivery partners and service professionals, contractor compliance, and the line between independent contractors and employees.</p>
 </li>
 </ul>
-<h3 id="for-employees">For employees</h3>
+</div></details><details class="fold"><summary><h3 id="for-employees">For employees</h3></summary><div class="fold-body">
 <p>Employees in Gurugram also approach the practice about termination, unpaid salary, withheld relieving letters, non-compete threats and settlement terms. Conflict checks are run before any matter is taken, and the practice does not act against companies it advises.</p>
-<h3 id="common-questions">Common questions</h3>
+</div></details><details class="fold"><summary><h3 id="common-questions">Common questions</h3></summary><div class="fold-body">
 <p><strong>Is a non-compete clause enforceable after an employee leaves?</strong>
 Generally not, under Section 27 of the Indian Contract Act. Confidentiality and non-solicitation obligations stand on firmer ground. See <a href="/non-compete-clause-india-section-27-startups/">non-compete clauses in India</a>.</p>
 <p><strong>Must an employer pay salary in lieu of notice?</strong>
@@ -290,7 +290,7 @@ The Labour Codes set timelines for paying wages due on separation. Delays are a 
 <p><strong>Do startups need a POSH Internal Committee?</strong>
 Every employer with 10 or more employees must constitute an Internal Committee with an external member, and have a written policy.</p>
 <p>Related: <a href="/labour-codes-startups-india-guide/">Labour Codes guide</a> | <a href="/reply-to-legal-notice-gurugram/">replying to a legal notice</a> | <a href="/legal-retainer-outside-counsel-startups/">legal retainer for startups</a></p>
-<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a>. This page is for general information only and is not legal advice or a solicitation.</p><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/labour-codes-startups-india-guide/">Labour Codes</a></li><li><a href="/posh-external-member-internal-committee/">POSH External Member: Role, Qualification &amp; IC Training</a></li><li><a href="/non-compete-clause-india-section-27-startups/">Is a Non-Compete Enforceable in India? Section 27</a></li></ul></section>
+<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a>. This page is for general information only and is not legal advice or a solicitation.</p></div></details><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/labour-codes-startups-india-guide/">Labour Codes</a></li><li><a href="/posh-external-member-internal-committee/">POSH External Member: Role, Qualification &amp; IC Training</a></li><li><a href="/non-compete-clause-india-section-27-startups/">Is a Non-Compete Enforceable in India? Section 27</a></li></ul></section>
 
 </article>
 <aside class="side" aria-label="Contact Millennium Chambers">
@@ -385,6 +385,7 @@ Every employer with 10 or more employees must constitute an Internal Committee w
 <script>
 function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
+(function(){function o(){var h=location.hash;if(!h||h.length<2)return;var e=document.getElementById(decodeURIComponent(h.slice(1)));while(e){if(e.tagName==='DETAILS')e.open=true;e=e.parentElement;}}document.addEventListener('DOMContentLoaded',o);addEventListener('hashchange',o);document.addEventListener('DOMContentLoaded',function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.08});document.querySelectorAll('.cards li,.areas li,.fold,.sidecard,.desk-strip img,.videos li').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%6*60)+'ms';io.observe(el);});});})();
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});
 function mcSend(e){e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');

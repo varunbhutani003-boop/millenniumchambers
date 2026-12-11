@@ -229,7 +229,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <h2 id="what-changed">What changed</h2>
 <p>Every food business in India needs an FSSAI registration or licence under the Food Safety and Standards Act, 2006. Which of the two it needs depends mainly on annual turnover, and those turnover bands were revised in 2026 for the first time in more than a decade.</p>
 <p>The Food Safety and Standards (Licensing and Registration of Food Businesses) Amendment Regulations, 2026 were notified in the Gazette on 10 March 2026. An FSSAI order dated 13 March 2026 then fixed new turnover thresholds with effect from 1 April 2026.</p>
-<h2 id="the-new-categories">The new categories</h2>
+<details class="fold top"><summary><h2 id="the-new-categories">The new categories</h2></summary><div class="fold-body">
 <ul>
 <li>
 <p><strong>Registration:</strong> annual turnover up to Rs 1.5 crore. The earlier ceiling was Rs 12 lakh.</p>
@@ -242,10 +242,10 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 </li>
 </ul>
 <p>The government fee for basic registration is Rs 100 a year. Applications are made online on the FoSCoS portal.</p>
-<h2 id="what-the-change-does-not-do">What the change does not do</h2>
+</div></details><details class="fold top"><summary><h2 id="what-the-change-does-not-do">What the change does not do</h2></summary><div class="fold-body">
 <p>The Rs 1.5 crore figure decides the category. It is not an exemption. A food business below it still needs a registration before it starts selling, and one that operates without any registration or licence remains exposed to penalty under the Act.</p>
 <p>Turnover is also not the only test. The portal's Kind of Business matrix places some activities in a higher category whatever the turnover. Importers of food, for example, need a Central Licence. A business should identify its activity first and its turnover second.</p>
-<h2 id="other-changes-in-the-2026-amendments">Other changes in the 2026 amendments</h2>
+</div></details><details class="fold top"><summary><h2 id="other-changes-in-the-2026-amendments">Other changes in the 2026 amendments</h2></summary><div class="fold-body">
 <ul>
 <li>
 <p><strong>Validity.</strong> Registrations and licences are now granted with perpetual validity in place of fixed terms needing periodic renewal, subject to the conditions in the regulations. The details of what must still be paid or filed each year should be checked on the portal for the category concerned.</p>
@@ -257,7 +257,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <p><strong>Pending applications.</strong> FSSAI has clarified that applications under process on 1 April 2026 and granted afterwards are issued under the new framework.</p>
 </li>
 </ul>
-<h2 id="what-a-small-food-business-should-do">What a small food business should do</h2>
+</div></details><details class="fold top"><summary><h2 id="what-a-small-food-business-should-do">What a small food business should do</h2></summary><div class="fold-body">
 <ul>
 <li>
 <p><strong>Check the category again.</strong> A cloud kitchen, home baker, packaged-snack brand or cafe with turnover under Rs 1.5 crore that earlier needed a State Licence may now fall under registration for new applications.</p>
@@ -275,9 +275,9 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <p><strong>Modify when things change.</strong> A new address, product category or change in ownership needs a modification of the registration or licence.</p>
 </li>
 </ul>
-<h2 id="why-it-matters-beyond-compliance">Why it matters beyond compliance</h2>
+</div></details><details class="fold top"><summary><h2 id="why-it-matters-beyond-compliance">Why it matters beyond compliance</h2></summary><div class="fold-body">
 <p>Marketplaces, modern retail chains and institutional buyers ask for the FSSAI number before onboarding a food brand, and investors check the category and the activities listed during due diligence. A registration in the wrong name or category is an easy fix early and an awkward one in the middle of a deal.</p>
-<p>Related guides: <a href="/business-registrations-licences-india/">Business registrations and licences in India</a> · <a href="/licences-gurugram-startup-first-90-days/">Licences a Gurugram startup needs in its first 90 days</a> · <a href="/trademark-registration-startups-india/">Trademark registration for startups</a> · Written by <a href="/varun-bhutani-advocate-gurugram/">Varun Bhutani, Advocate, Gurugram</a></p><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/business-registrations-licences-india/">Registrations &amp; Licences</a></li><li><a href="/licences-gurugram-startup-first-90-days/">Licences a Gurugram Startup Needs in Its First 90 Days</a></li></ul></section>
+<p>Related guides: <a href="/business-registrations-licences-india/">Business registrations and licences in India</a> · <a href="/licences-gurugram-startup-first-90-days/">Licences a Gurugram startup needs in its first 90 days</a> · <a href="/trademark-registration-startups-india/">Trademark registration for startups</a> · Written by <a href="/varun-bhutani-advocate-gurugram/">Varun Bhutani, Advocate, Gurugram</a></p></div></details><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/business-registrations-licences-india/">Registrations &amp; Licences</a></li><li><a href="/licences-gurugram-startup-first-90-days/">Licences a Gurugram Startup Needs in Its First 90 Days</a></li></ul></section>
 <p class="note">This page is general information only, not legal advice, and is not a solicitation or advertisement under the Bar Council of India Rules.</p>
 </article>
 <aside class="side" aria-label="Contact Millennium Chambers">
@@ -372,6 +372,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <script>
 function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
+(function(){function o(){var h=location.hash;if(!h||h.length<2)return;var e=document.getElementById(decodeURIComponent(h.slice(1)));while(e){if(e.tagName==='DETAILS')e.open=true;e=e.parentElement;}}document.addEventListener('DOMContentLoaded',o);addEventListener('hashchange',o);document.addEventListener('DOMContentLoaded',function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.08});document.querySelectorAll('.cards li,.areas li,.fold,.sidecard,.desk-strip img,.videos li').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%6*60)+'ms';io.observe(el);});});})();
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});
 function mcSend(e){e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');

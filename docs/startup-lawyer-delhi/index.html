@@ -243,7 +243,7 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <h2 id="legal-counsel-for-startups-and-growing-companies-in-new-delhi">Legal counsel for startups and growing companies in New Delhi</h2>
 <p>Millennium Chambers works with founders and companies across New Delhi from its office at 325H, Sector 38, Gurugram, about forty minutes from central Delhi. Advocate Varun Bhutani is enrolled with the Bar Council of Delhi (Enrolment No. D/9450/2018) and has almost a decade of practice: he began in litigation before the Delhi High Court and has spent most of the years since as an in-house lawyer at venture-backed companies, most recently as Head of Legal at YesMadam.</p>
 <p>For a Delhi startup, most legal work does not need a lawyer in the same building. Contracts, fundraising documents and compliance are handled remotely, with meetings in Delhi when a negotiation or board discussion calls for one.</p>
-<h3 id="what-delhi-founders-usually-need">What Delhi founders usually need</h3>
+<details class="fold"><summary><h3 id="what-delhi-founders-usually-need">What Delhi founders usually need</h3></summary><div class="fold-body">
 <ul>
 <li>
 <p><strong>Company set-up and founder terms.</strong> Private limited company or LLP, founders' agreements with vesting, IP assignment and DPIIT recognition. Companies registered in Delhi file with the Registrar of Companies, NCT of Delhi and Haryana.</p>
@@ -261,11 +261,11 @@ try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-
 <p><strong>Notices and recovery.</strong> Replies to legal notices, cheque-bounce complaints under Section 138 of the Negotiable Instruments Act, MSME delayed-payment claims, arbitration and recovery suits.</p>
 </li>
 </ul>
-<h3 id="forums-in-delhi">Forums in Delhi</h3>
+</div></details><details class="fold"><summary><h3 id="forums-in-delhi">Forums in Delhi</h3></summary><div class="fold-body">
 <p>Delhi matters can run before the district courts and commercial courts in Delhi, the Delhi High Court (including its commercial division and arbitration petitions), the New Delhi benches of the National Company Law Tribunal, the Debts Recovery Tribunals in Delhi and the consumer commissions. Where a matter needs regular appearances, the forum, likely timeline and cost are set out at the start.</p>
-<h3 id="how-the-work-is-arranged">How the work is arranged</h3>
+</div></details><details class="fold"><summary><h3 id="how-the-work-is-arranged">How the work is arranged</h3></summary><div class="fold-body">
 <p>Work is taken matter by matter, for example a funding round or a single dispute, or on a monthly retainer where the practice acts as the company's outside legal team. See <a href="/legal-retainer-outside-counsel-startups/">legal retainer for startups</a>.</p>
-<h3 id="common-questions">Common questions</h3>
+</div></details><details class="fold"><summary><h3 id="common-questions">Common questions</h3></summary><div class="fold-body">
 <p><strong>Is the advocate enrolled in Delhi?</strong>
 Yes. Advocate Varun Bhutani is enrolled with the Bar Council of Delhi, Enrolment No. D/9450/2018, and began practice before the Delhi High Court.</p>
 <p><strong>Where is the office?</strong>
@@ -273,7 +273,7 @@ At 325H, Sector 38, Gurugram, Haryana 122001. Delhi clients are served remotely 
 <p><strong>Can contracts and compliance work be done without meeting in person?</strong>
 Yes. Most advisory, drafting and compliance work is done over email and video calls, with documents signed electronically where the law allows.</p>
 <p>Related: <a href="/startup-lawyer-gurgaon-gurugram/">startup lawyer in Gurgaon</a> | <a href="/startup-lawyer-noida/">startup lawyer for Noida companies</a> | <a href="/founders-agreement-startups-india/">founders' agreements</a> | <a href="/dpdp-act-compliance-startups-india/">DPDP Act compliance</a></p>
-<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a> | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.</p><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/startup-lawyer-gurgaon-gurugram/">Startup Lawyer in Gurgaon (Gurugram)</a></li><li><a href="/startup-lawyer-noida/">Startup Lawyer for Noida Companies</a></li><li><a href="/legal-retainer-outside-counsel-startups/">Legal Retainer for Startups</a></li></ul></section>
+<p>Contact: 325H, Sector 38, Gurugram, Haryana 122001 | <a href="mailto:info@millenniumchambers.in">info@millenniumchambers.in</a> | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.</p></div></details><section class="see-also" aria-label="Related pages"><h2>Related pages</h2><ul><li><a href="/startup-lawyer-gurgaon-gurugram/">Startup Lawyer in Gurgaon (Gurugram)</a></li><li><a href="/startup-lawyer-noida/">Startup Lawyer for Noida Companies</a></li><li><a href="/legal-retainer-outside-counsel-startups/">Legal Retainer for Startups</a></li></ul></section>
 
 </article>
 <aside class="side" aria-label="Contact Millennium Chambers">
@@ -368,6 +368,7 @@ Yes. Most advisory, drafting and compliance work is done over email and video ca
 <script>
 function mcGate(o){var g=document.getElementById('gate');if(o){g.classList.add('gate-settings');try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");document.getElementById('gate-stats').checked=!!(a&&a.stats);}catch(e){}document.documentElement.classList.remove('agreed');}}
 function mcAgree(){var s=document.getElementById('gate-stats').checked;try{localStorage.setItem("mc_agree",JSON.stringify({t:Date.now(),stats:s}));}catch(e){}gtag('consent','update',{analytics_storage:s?'granted':'denied'});document.documentElement.classList.add('agreed');}
+(function(){function o(){var h=location.hash;if(!h||h.length<2)return;var e=document.getElementById(decodeURIComponent(h.slice(1)));while(e){if(e.tagName==='DETAILS')e.open=true;e=e.parentElement;}}document.addEventListener('DOMContentLoaded',o);addEventListener('hashchange',o);document.addEventListener('DOMContentLoaded',function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.08});document.querySelectorAll('.cards li,.areas li,.fold,.sidecard,.desk-strip img,.videos li').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%6*60)+'ms';io.observe(el);});});})();
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});
 function mcSend(e){e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');
