@@ -407,6 +407,10 @@ def build_inner(slug, meta):
     <p class="note">Information only. Not a solicitation or legal advice.</p>
   </div>
   <div class="sidecard light">
+    <p class="fhead">Startup &amp; MSME Help Desk</p>
+    <p>Founders and MSME owners with a question on funding, unpaid dues, notices, licences or contracts: <a href="/startup-msme-help-desk">see the Help Desk</a> or call <a href="tel:+919217648824">{FIRM['phone']}</a>.</p>
+  </div>
+  <div class="sidecard light">
     <p class="fhead">Guides for founders</p>
     <ul>{''.join(f'<li><a href="/{s}">{esc(t)}</a></li>' for s, t, _ in GUIDES if s != slug)}</ul>
   </div>
