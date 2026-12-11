@@ -21,6 +21,21 @@
       "legal-retainer-outside-counsel-startups"
     ]
   },
+  "startup-msme-help-desk": {
+    "title": "Startup & MSME Legal Help Desk | Call +91 9217648824",
+    "description": "Legal help desk for startups, MSMEs and growing businesses: registrations, funding, unpaid dues, legal notices, contracts, DPDP and trademarks. Call +91 9217648824.",
+    "type": "page",
+    "faq": true,
+    "nav": "Startup & MSME Help Desk",
+    "image": "/assets/img/founders-meeting.webp",
+    "image_alt": "Founders in a meeting",
+    "related": [
+      "startup-lawyer-gurgaon-gurugram",
+      "business-registrations-licences-india",
+      "debt-recovery-lawyer-gurgaon",
+      "legal-retainer-outside-counsel-startups"
+    ]
+  },
   "debt-recovery-lawyer-gurgaon": {
     "title": "Debt Recovery Lawyer in Gurgaon | Notices, MSEFC, Sec 138",
     "description": "How unpaid dues are recovered in Gurugram: legal notices, cheque bounce cases, MSEFC claims, civil suits, SARFAESI and IBC, explained by an advocate.",

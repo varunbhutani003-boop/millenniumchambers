@@ -1,0 +1,131 @@
+# Startup & MSME Legal Help Desk
+
+## One number for founders, MSME owners and growing businesses: +91 9217648824
+
+The Help Desk is run from the office of Millennium Chambers at 325H, Sector 38, Gurugram, by Advocate Varun Bhutani. It is meant for the business owner who has a legal question and does not know where to begin: a notice has arrived, a customer has stopped paying, an investor has sent a term sheet, a licence is pending, or a new law has come into force and nobody has explained what it means for the business.
+
+**Call or WhatsApp: [+91 9217648824](tel:+919217648824)** · [Message on WhatsApp](https://wa.me/919217648824) · Email: [info@millenniumchambers.in](mailto:info@millenniumchambers.in)
+
+Advocate Varun Bhutani has spent almost a decade in legal practice, most of it inside startups and growing companies in lending, logistics, electric mobility, home services and consumer brands. He is enrolled with the Bar Council of Delhi (Enrolment No. D/9450/2018). More about him: [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram).
+
+### Who the Help Desk is for
+
+- **Startup founders**, from the idea stage to funded companies.
+- **MSMEs**: manufacturers, traders, service firms and suppliers registered on Udyam, or planning to register.
+- **Consumer and D2C brands**, including food, supplement and personal-care brands selling on their own site or on marketplaces.
+- **NBFCs, fintechs and lenders** with documentation, compliance or recovery questions.
+- **Foreign companies and law firms** that need someone on the ground in India.
+- **Individuals** who have received a legal notice, hold a bounced cheque or have a dispute with a builder.
+
+### What to keep ready before you call
+
+- A two-line description of the business and where it is registered.
+- The document that started the question: the notice, contract, invoice, term sheet or government letter.
+- Any date mentioned in that document. Deadlines in legal notices, cheque-bounce matters and tribunal filings are short, and the first thing checked on a call is how much time is left.
+
+On WhatsApp, a photo or PDF of the document with one line on what is worrying you is enough to start.
+
+### The desks
+
+Each desk below covers one kind of problem. The guides linked under each desk are written in plain English and can be read before you call.
+
+#### 1. Starting Up Desk: registration and licences
+
+Choosing between a private limited company, LLP and one person company; Udyam (MSME) registration; GST; Shops and Establishments registration; FSSAI; Import Export Code; DPIIT Startup India recognition; and the filings a new company must make after incorporation.
+
+Read: [Business registrations and licences in India](/business-registrations-licences-india) · [Licences for a Gurugram startup in the first 90 days](/licences-gurugram-startup-first-90-days) · [MCA filings after incorporation](/mca-filings-after-company-incorporation-india) · [Company registration in Gurgaon](/company-registration-gurgaon) · [FSSAI registration and licence: the 2026 limits](/fssai-registration-licence-2026-turnover-limits)
+
+#### 2. Founders and Funding Desk
+
+Co-founder equity and vesting, founders' agreements, intellectual property assignment, ESOP schemes, term sheets, share subscription and shareholders' agreements, and preparing for an investor's due diligence.
+
+Read: [Founders' agreements](/founders-agreement-startups-india) · [Term sheets](/term-sheet-startups-india) · [ESOPs for startups](/esop-startups-india-legal-guide)
+
+#### 3. Payments and Recovery Desk (MSME dues, bounced cheques, unpaid invoices)
+
+For the supplier who has delivered and not been paid. Demand notices, claims by micro and small enterprises before the MSE Facilitation Council under the MSMED Act, cheque-bounce complaints under Section 138 of the Negotiable Instruments Act, and recovery suits and arbitration.
+
+Read: [MSME payment recovery under the MSMED Act](/msme-delayed-payment-recovery-msmed-act) · [MSME delayed payment lawyer in Gurgaon](/msme-delayed-payment-lawyer-gurgaon) · [Cheque bounce: Section 138 guide for businesses](/cheque-bounce-section-138-guide-businesses) · [Debt recovery in Gurgaon](/debt-recovery-lawyer-gurgaon) · हिंदी में: [पैसा वसूली](/paisa-vasooli-vakil-gurgaon) · [चेक बाउंस](/cheque-bounce-vakil-gurgaon)
+
+#### 4. Legal Notice and Disputes Desk
+
+A notice from a customer, vendor, former employee, landlord, competitor or government department; consumer complaints against the business; and disputes heading to court, a consumer commission or arbitration.
+
+Read: [Replying to a legal notice](/reply-to-legal-notice-gurugram) · [Consumer court in Gurgaon](/consumer-court-gurgaon-complaint) · हिंदी में: [लीगल नोटिस का जवाब](/legal-notice-jawab-vakil-gurgaon)
+
+#### 5. Contracts Desk
+
+Customer and vendor agreements, SaaS and master services agreements, NDAs, franchise and distribution agreements, payment-gateway and lending-partner contracts, and commercial leases.
+
+Read: [Contract drafting and review](/contract-drafting-lawyer-gurgaon) · [Non-compete clauses in India](/non-compete-clause-india-section-27-startups)
+
+#### 6. People and Workplace Desk
+
+Offer letters and employment contracts, the four Labour Codes, gig and platform workers, contractors and consultants, POSH Internal Committees, and exits and terminations.
+
+Read: [The Labour Codes: a guide for startups](/labour-codes-startups-india-guide) · [Employment and labour lawyer in Gurgaon](/employment-labour-lawyer-gurgaon) · [POSH: external member of the Internal Committee](/posh-external-member-internal-committee)
+
+#### 7. Data and Privacy Desk (DPDP Act)
+
+What the Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025 require of a business that holds customer or employee data: consent notices, privacy policies, vendor terms, security safeguards and breach response.
+
+Read: [DPDP Act compliance for startups](/dpdp-act-compliance-startups-india) · [DPDP lawyer in Gurugram](/dpdp-lawyer-gurugram)
+
+#### 8. Brand and Trademark Desk
+
+Checking whether a name is free to use, filing a trademark, replying to an examination report, oppositions, and what to do when someone copies the brand.
+
+Read: [Trademark registration for startups](/trademark-registration-startups-india) · [Trademark registration in Gurgaon](/trademark-registration-gurgaon)
+
+#### 9. Lending and Fintech Desk
+
+Loan and security documents, digital lending arrangements, co-lending and lending-partner agreements, RBI compliance for NBFCs, and recovery processes.
+
+Read: [NBFC and fintech lawyer in Gurgaon](/nbfc-fintech-lawyer-gurgaon)
+
+#### 10. India Desk for foreign companies
+
+Recovering money from an Indian party, checking an Indian counterparty, licences and compliance for entering India, and India-side support for law firms abroad.
+
+Read: [India legal counsel for foreign companies and law firms](/india-legal-counsel-foreign-companies)
+
+### How it works
+
+1. **You call or message** [+91 9217648824](tel:+919217648824) and say what has happened.
+2. **The first conversation is about the problem**, not about paperwork: what the document says, what the deadline is, and whether the matter needs a lawyer at all.
+3. **If work is needed**, you are told what it involves and what it will cost before anything is started. Work is taken matter by matter or, for businesses with regular legal needs, on a monthly retainer. See [legal retainer for startups and growing companies](/legal-retainer-outside-counsel-startups).
+
+Advice, contracts and compliance work are handled over phone, email and video for businesses anywhere in India. Court and tribunal work is taken in Gurugram and Delhi NCR.
+
+### Questions people ask the Help Desk
+
+**Who can call the Startup and MSME Help Desk?**
+Any founder, MSME owner or business manager with a legal question about the business, and individuals dealing with a legal notice, a bounced cheque or a dispute with a builder. The business can be anywhere in India; foreign companies with a matter in India can use the same number on WhatsApp.
+
+**What is the Help Desk phone number?**
++91 9217648824, for calls and WhatsApp. Email goes to info@millenniumchambers.in.
+
+**Does the business have to be in Gurugram?**
+No. Advice, contract and compliance work is done remotely for businesses across India. Appearances before courts and tribunals are taken in Gurugram and Delhi NCR.
+
+**A buyer has not paid my MSME for months. Can the Help Desk assist?**
+Yes. The Payments and Recovery Desk deals with this. A micro or small enterprise with Udyam registration has specific protections under the MSMED Act, including a claim before the MSE Facilitation Council. The [MSME payment recovery guide](/msme-delayed-payment-recovery-msmed-act) explains the route.
+
+**I have received a legal notice. What should I do first?**
+Note the date you received it and the time it gives you to respond, and do not reply in a hurry or ignore it. Send a copy to the Help Desk on WhatsApp. The guide on [replying to a legal notice](/reply-to-legal-notice-gurugram) explains what a reply contains.
+
+**Do I need to visit the office?**
+Not usually. Most matters are handled over phone, WhatsApp, email and video. The office is at 325H, Sector 38, Gurugram for anyone who prefers to meet in person.
+
+**Is what I share kept confidential?**
+Documents and information shared with the Help Desk are used only to understand and deal with your matter.
+
+### Contact the Help Desk
+
+**Phone and WhatsApp: [+91 9217648824](tel:+919217648824)**
+
+Email: [info@millenniumchambers.in](mailto:info@millenniumchambers.in)
+
+Office: Millennium Chambers, 325H, Sector 38, Gurugram, Haryana 122001
+
+This page is for general information only. It is not legal advice, and it is not a solicitation or advertisement under the Bar Council of India Rules. Calling or writing to the Help Desk does not by itself create an advocate-client relationship.

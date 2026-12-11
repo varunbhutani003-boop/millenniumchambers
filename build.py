@@ -62,6 +62,7 @@ FIRM = {
 
 NAV = [
     ("/", "Home"),
+    ("/startup-msme-help-desk", "Help Desk"),
     ("/varun-bhutani-advocate-gurugram", "Advocate Varun Bhutani"),
     ("/startup-corporate-law-practice-areas-gurugram", "Practice Areas"),
     ("/india-legal-counsel-foreign-companies", "Foreign Clients"),
@@ -466,7 +467,7 @@ def build_home():
     <p class="eyebrow">Legal counsel for India's startups · Gurugram · New Delhi · Noida</p>
     <h1>Advocate &amp; startup lawyer in Gurugram (Gurgaon)</h1>
     <p class="lead">Millennium Chambers is the practice of Advocate Varun Bhutani in Sector 38, Gurugram (Gurgaon), advising founders and growing companies on corporate, commercial and regulatory matters, from incorporation and fundraising to contracts, compliance and disputes.</p>
-    <p class="cta"><a class="btn" href="/startup-corporate-law-practice-areas-gurugram">Practice areas</a> <a class="btn ghost" href="#guides">Guides for founders</a></p>
+    <p class="cta"><a class="btn" href="/startup-corporate-law-practice-areas-gurugram">Practice areas</a> <a class="btn ghost" href="#guides">Guides for founders</a> <a class="btn ghost" href="/startup-msme-help-desk">Startup &amp; MSME Help Desk</a></p>
    </div>
    <figure class="hero-photo"><a href="/varun-bhutani-advocate-gurugram"><img src="/assets/img/varun-bhutani-et-legalworld.webp" alt="Advocate Varun Bhutani in an interview with ET LegalWorld" width="900" height="1200" loading="eager"><span class="photo-tag">As featured on ET LegalWorld</span></a></figure>
   </div>
@@ -477,6 +478,7 @@ def build_home():
     <h2 id="pa">Practice areas</h2>
     <ul class="areas">{area_html}</ul>
     <p><a class="more" href="/startup-corporate-law-practice-areas-gurugram">Practice areas in detail</a></p>
+    <p><a class="more" href="/startup-msme-help-desk">Startup &amp; MSME Help Desk: one number for registrations, unpaid dues, notices, contracts and compliance</a></p>
     <p><a class="more" href="/startup-lawyer-gurgaon-gurugram">Startup lawyer in Gurgaon: how we work with founders</a></p>
     <p><a class="more" href="/debt-recovery-lawyer-gurgaon">Debt recovery lawyer in Gurgaon: routes to recover loans and unpaid dues</a></p>
     <p><a class="more" href="/nbfc-fintech-lawyer-gurgaon">NBFC and fintech lawyer in Gurgaon: lending documents, RBI compliance and recovery</a></p>
