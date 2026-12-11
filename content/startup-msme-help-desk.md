@@ -27,6 +27,58 @@ Advocate Varun Bhutani has spent almost a decade in legal practice, most of it i
 
 On WhatsApp, a photo or PDF of the document with one line on what is worrying you is enough to start.
 
+### Help for new founders: from the idea to the first customers
+
+A first-time founder usually does not need a long list of legal documents. The need is to do a small number of things in the right order. This is what the Help Desk takes up for a new founder, stage by stage.
+
+**Before you register anything**
+
+- **Which structure to choose.** A private limited company is the usual choice where outside investment or ESOPs are planned. An LLP suits businesses that do not expect outside equity. A single founder can start with a one person company. Most registrations attach to the entity that holds them, so the structure is settled first.
+- **Whether the name is free.** A check against existing company names and registered trademarks before the name goes on a website, a domain or packaging.
+- **What the co-founders have agreed.** Equity split, vesting, roles, and what happens if one founder leaves, written down in a founders' agreement before shares are issued.
+- **Who owns what has already been built.** Assignment to the company of code, designs and content created before incorporation.
+
+**Incorporation and the first 180 days**
+
+- Incorporation on the MCA portal, with articles of association that reflect what the founders have actually agreed.
+- The first board meeting and the appointment of the first auditor, both within 30 days of incorporation.
+- Share certificates to the subscribers within two months of incorporation.
+- The declaration of commencement of business in Form INC-20A within 180 days. A company cannot start business or borrow until it is filed.
+- A simple calendar of the yearly filings, so that late fees do not build up unnoticed.
+
+**Registrations in the first three months**
+
+- **Udyam (MSME) registration**, which is free and online and brings the business within the delayed-payment protection of the MSMED Act.
+- **Shops and establishments registration** for the office.
+- **GST registration** when the business triggers it, or earlier where customers ask for a GST invoice.
+- **Startup India (DPIIT) recognition.** A company, LLP or registered partnership can apply free of charge, within ten years of incorporation and with turnover up to Rs 200 crore, if it is working on innovation or a scalable model.
+- **Sector registrations** where the business needs them: FSSAI for food, an Importer-Exporter Code for imports and exports of goods, Legal Metrology for packaged products.
+
+**The first documents the business runs on**
+
+- Website terms of use and a privacy notice that matches what the product actually collects.
+- A customer agreement and a vendor agreement that can be reused.
+- Appointment letters for the first employees, and contractor and intern agreements with confidentiality and IP clauses.
+- A non-disclosure agreement for conversations with partners and investors.
+- A trademark application for the brand name.
+
+**The first money**
+
+- Reading a term sheet with you before you sign it: valuation, the investor's rights, and what you give up.
+- Documents for money from friends, family and angel investors, so that an informal cheque does not become a dispute later.
+- Loan and sanction-letter terms from a bank or NBFC, including any personal guarantee asked of the founder.
+- Applications under government schemes for startups and MSMEs.
+
+**When something goes wrong early**
+
+- A co-founder wants to leave, or has stopped working.
+- A customer or marketplace has not paid.
+- A notice has arrived from a customer, a competitor or a government department.
+
+Guides to read first: [Company registration in Gurgaon](/company-registration-gurgaon) · [Licences in the first 90 days](/licences-gurugram-startup-first-90-days) · [MCA filings after incorporation](/mca-filings-after-company-incorporation-india) · [Founders' agreements](/founders-agreement-startups-india) · [Term sheets](/term-sheet-startups-india) · [Trademark registration](/trademark-registration-startups-india)
+
+New founders can call or WhatsApp [+91 9217648824](tel:+919217648824) at any of these stages. Government fees, thresholds and time limits change, so the current position is checked on the official portal before anything is filed.
+
 ### The desks
 
 Each desk below covers one kind of problem. The guides linked under each desk are written in plain English and can be read before you call.
@@ -47,7 +99,7 @@ Read: [Founders' agreements](/founders-agreement-startups-india) · [Term sheets
 
 #### 3. Payments and Recovery Desk (MSME dues, bounced cheques, unpaid invoices)
 
-For the supplier who has delivered and not been paid. Demand notices, claims by micro and small enterprises before the MSE Facilitation Council under the MSMED Act, cheque-bounce complaints under Section 138 of the Negotiable Instruments Act, and recovery suits and arbitration.
+For the supplier who has delivered and not been paid. Demand notices, claims by micro and small enterprises before the MSE Facilitation Council under the MSMED Act, cheque-bounce complaints under the Negotiable Instruments Act, 1881, and recovery suits and arbitration.
 
 Read: [MSME payment recovery under the MSMED Act](/msme-delayed-payment-recovery-msmed-act) · [MSME delayed payment lawyer in Gurgaon](/msme-delayed-payment-lawyer-gurgaon) · [Cheque bounce: Section 138 guide for businesses](/cheque-bounce-section-138-guide-businesses) · [Debt recovery in Gurgaon](/debt-recovery-lawyer-gurgaon) · हिंदी में: [पैसा वसूली](/paisa-vasooli-vakil-gurgaon) · [चेक बाउंस](/cheque-bounce-vakil-gurgaon)
 
@@ -111,6 +163,9 @@ Any founder, MSME owner or business manager with a legal question about the busi
 
 **Does the business have to be in Gurugram?**
 No. Advice, contract and compliance work is done remotely for businesses across India. Appearances before courts and tribunals are taken in Gurugram and Delhi NCR.
+
+**I am starting my first company. What can the Help Desk do for me?**
+It takes a new founder through the early steps in order: choosing the structure, checking the name, the founders' agreement, incorporation and the filings due in the first 180 days, the registrations the business actually needs, the first contracts and website documents, the trademark, and the paperwork for the first money raised or borrowed.
 
 **I am a founder looking for finance. Can I call the Help Desk?**
 Yes. The Founders, Funding and Finance Desk helps founders and MSME owners understand equity, debt and scheme routes, get their documents and compliance ready, and review what an investor or lender asks them to sign. The desk is a legal practice, so it does not lend money or guarantee funding.
