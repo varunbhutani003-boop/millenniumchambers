@@ -89,6 +89,85 @@ GUIDES = [
 BCI_SHORT = ("As per Bar Council of India rules, this website is for information only and is not a "
              "solicitation or advertisement.")
 
+# Upcoming engagements: shown on the home page and profile while upcoming, and as Event structured data.
+EVENTS = {
+    "weave-women-entrepreneurs-workshop-ims-noida": {
+        "name": "WEAVE 5th in Series: Women Entrepreneurs Acceleration for Value Enhancement",
+        "short": "WEAVE: Women Entrepreneurs Workshop",
+        "start": "2027-01-07T10:00:00+05:30", "end": "2027-01-08T17:00:00+05:30",
+        "when": "7–8 January 2027 · 10 AM to 5 PM",
+        "where": "IMS Noida, Sector 62",
+        "role": "Speaker: legal requirements, regulations and compliances",
+        "blurb": "A two-day physical mentorship workshop for women entrepreneurs by the Textile Sector Skill Council, supported by IMS Noida, with 13 speakers from industry, academia, incubators and NASSCOM.",
+        "description": "Two-day physical mentorship workshop for existing and budding women entrepreneurs by the Textile Sector Skill Council (TSC), supported by the Institute of Management Studies (IMS), Noida, covering funding, go-to-market, finance, incubators and legal compliance.",
+        "venue": {"name": "Institute of Management Studies (IMS), Noida", "street": "A-8B, A Block, Institutional Area, Sector 62",
+                  "city": "Noida", "region": "Uttar Pradesh"},
+        "organizer": {"name": "Textile Sector Skill Council", "url": "https://texskill.in", "email": "info@texskill.in"},
+        "supporter": {"name": "Institute of Management Studies (IMS), Noida"},
+        "price": "749", "currency": "INR", "lang": ["en", "hi"],
+        "speakers": [
+            ("Veena Swarup", "Program Mentor and Former Director, HR", "Engineers India Ltd"),
+            ("Dr. Swapna Mishra", "Chief Executive Officer", "Textile Sector Skill Council"),
+            ("Chirag Gupta", "Vice President", "IMS Noida"),
+            ("Meenu Chopra", "Executive Director", "All India Artisans and Craftspersons Welfare Association (AIACA)"),
+            ("Shilpy Kochhar", "Director, Research and Development Office", "Ashoka University"),
+            ("Dr. Anita Tripathy Lal", "Professor, Communication and Entrepreneurship", "FORE School of Management"),
+            ("Alok Pandey", "Chief Executive Officer", "Atal Incubation Center, IIT Delhi Technopark, Sonipat"),
+            ("Pooja Goswami", "Founder and CEO", "Ramja Genosensor Pvt. Ltd."),
+            ("Dr. Swati Dhir", "Professor, OB/HRM Area, and Program Chair, PGDM (HRM)", "IMI"),
+            ("Varun Bhutani", "Managing Advocate", "Millennium Chambers"),
+            ("Dr. Shivani Gupta", "Co-founder and CEO", "Inochi Care"),
+            ("Prof. Dr. Pragati Chauhan", "Associate Director, Peace and Sustainability; Professor, School of Business", "Manav Rachna University"),
+            ("Kaamna Jain", "Lead, Communication and Collaboration", "NASSCOM"),
+        ],
+    },
+}
+
+def upcoming_events():
+    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30)))
+    return [(s, e) for s, e in sorted(EVENTS.items(), key=lambda x: x[1]["start"])
+            if datetime.datetime.fromisoformat(e["end"]) >= now]
+
+def upcoming_html(heading_tag="h2", hid="up"):
+    items = upcoming_events()
+    if not items:
+        return ""
+    cards = "".join(
+        f'<li><a href="/{s}"><img src="/assets/img/{s}-2027.webp" alt="{esc(e["short"])} poster" loading="lazy" width="1206" height="1620">'
+        f'<span class="ev-body"><span class="ev-date"><time datetime="{e["start"][:10]}">{esc(e["when"])}</time> · {esc(e["where"])}</span>'
+        f'<strong>{esc(e["short"])}</strong><span>{esc(e["blurb"])}</span><span class="ev-role">{esc(e["role"])}</span></span></a></li>'
+        for s, e in items)
+    return (f'<section class="band upcoming-band" aria-labelledby="{hid}"><div class="wrap">'
+            f'<{heading_tag} id="{hid}">Upcoming</{heading_tag}>'
+            f'<p class="sub">Talks, workshops and sessions where Advocate Varun Bhutani is speaking.</p>'
+            f'<ul class="events">{cards}</ul></div></section>')
+
+def event_schema(slug, image):
+    e = EVENTS[slug]
+    url = DOMAIN + "/" + slug
+    performers = []
+    for n, t, o in e["speakers"]:
+        if n == "Varun Bhutani":
+            performers.append({"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"})
+        else:
+            performers.append({"@type": "Person", "name": n, "jobTitle": t, "affiliation": {"@type": "Organization", "name": o}})
+    v = e["venue"]
+    return {
+        "@type": "Event", "@id": url + "#event", "name": e["name"], "description": e["description"], "url": url,
+        "startDate": e["start"], "endDate": e["end"], "inLanguage": e["lang"],
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {"@type": "Place", "name": v["name"], "address": {"@type": "PostalAddress",
+                     "streetAddress": v["street"], "addressLocality": v["city"], "addressRegion": v["region"], "addressCountry": "IN"}},
+        "image": [image] if image else [],
+        "organizer": [{"@type": "Organization", "name": e["organizer"]["name"], "url": e["organizer"]["url"], "email": e["organizer"]["email"]}],
+        "sponsor": {"@type": "Organization", "name": e["supporter"]["name"]},
+        "performer": performers,
+        "audience": {"@type": "BusinessAudience", "audienceType": "Women entrepreneurs, existing and budding"},
+        "offers": {"@type": "Offer", "price": e["price"], "priceCurrency": e["currency"], "url": e["organizer"]["url"],
+                   "availability": "https://schema.org/LimitedAvailability", "validFrom": "2026-12-01T00:00:00+05:30"},
+    }
+
 def org_schema():
     return {
         "@type": ["LegalService", "LocalBusiness"],
@@ -137,7 +216,7 @@ def person_schema():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "8"
+CSS_VER = "9"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, lead=None, crumbs=True, kind="page", lang="en"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
@@ -401,7 +480,7 @@ def build_inner(slug, meta):
     img_abs = (DOMAIN + img) if img and img.startswith("/") else img
     figure = ""
     if img:
-        cls = "portrait" if meta.get("type") == "person" else "wide"
+        cls = {"person": "portrait", "event": "poster"}.get(meta.get("type"), "wide")
         figure = (f'<figure class="{cls}"><img src="{esc(img)}" alt="{esc(meta.get("image_alt", h1))}" '
                   f'loading="eager" referrerpolicy="no-referrer">'
                   + (f'<span class="photo-tag">{esc(meta["image_tag"])}</span>' if meta.get("image_tag") else "")
@@ -425,6 +504,9 @@ def build_inner(slug, meta):
         extra.append(p)
         extra.append({"@type": "ProfilePage", "mainEntity": {"@id": p["@id"]}, "url": DOMAIN + "/" + slug})
     if kind == "page" and meta.get("faq"):
+        extra.append(person_schema())
+    if kind == "event" and slug in EVENTS:
+        extra.append(event_schema(slug, img_abs))
         extra.append(person_schema())
     if kind == "person" or meta.get("faq"):
         faqs = re.findall(r"\*\*(.+?\?)\*\*\s*\n(.+?)(?:\n\n|$)", body_md, flags=re.S)
@@ -548,6 +630,8 @@ def build_home():
   </div>
   <div class="marquee"><p class="marquee-label">In the media</p><div class="track"><div class="set"><span>ET LegalWorld</span><span>SuperLawyer</span><span>Bar &amp; Bench</span><span>HR Association of India</span><span>Salaam Namaste 90.4 FM</span><span>Creator IRL Podcast</span></div><div class="set" aria-hidden="true"><span>ET LegalWorld</span><span>SuperLawyer</span><span>Bar &amp; Bench</span><span>HR Association of India</span><span>Salaam Namaste 90.4 FM</span><span>Creator IRL Podcast</span></div></div></div>
 </section>
+
+{upcoming_html()}
 
 <section class="band" aria-labelledby="pa">
   <div class="wrap">

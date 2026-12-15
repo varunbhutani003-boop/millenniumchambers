@@ -544,5 +544,19 @@
       "paisa-vasooli-vakil-gurgaon"
     ],
     "alt_lang": "hrera-advocate-gurugram"
+  },
+  "weave-women-entrepreneurs-workshop-ims-noida": {
+    "title": "WEAVE Women Entrepreneurs Workshop, IMS Noida, 7–8 Jan 2027",
+    "description": "WEAVE 5th in Series by Textile Sector Skill Council at IMS Noida, 7–8 January 2027: speakers, sessions, venue, fee and registration for women entrepreneurs.",
+    "type": "event",
+    "nav": "WEAVE workshop, IMS Noida (7–8 Jan 2027)",
+    "image": "/assets/img/weave-women-entrepreneurs-workshop-ims-noida-2027.jpg",
+    "image_alt": "Poster of WEAVE 5th in Series, a two-day women entrepreneurs mentorship workshop by Textile Sector Skill Council at IMS Noida on 7 and 8 January 2027, with photos of the 13 speakers including Advocate Varun Bhutani",
+    "image_tag": "Official event poster",
+    "related": [
+      "varun-bhutani-advocate-gurugram",
+      "business-registrations-licences-india",
+      "startup-msme-help-desk"
+    ]
   }
 }

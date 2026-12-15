@@ -48,6 +48,10 @@ LL.M. in Corporate Law, MUIT University, Noida (2020). B.A. LL.B., Ramaiah Colle
 
 Varun is registered as an Enabler on BHASKAR (Bharat Startup Knowledge Access Registry), the Startup India network of the Department for Promotion of Industry and Internal Trade (DPIIT) that connects founders, mentors, enablers and investors, under BHASKAR ID IN-1126-9572LF. Enablers are professionals who provide consultancy and advisory services to startups across growth stages. Through it he offers guidance to founders on getting legally ready to raise funds, protecting their brand, complying with the DPDP Act and the Labour Codes, and recovering unpaid dues. He also mentors student founders and lectures at NCR law schools. View his [Startup India BHASKAR profile](https://www.startupindia.gov.in/bhaskar/profile?bhaskarid=IN-1126-9572LF).
 
+### Upcoming engagements
+
+**WEAVE 5th in Series, IMS Noida, 7–8 January 2027.** Varun is on the speaker panel of WEAVE (Women Entrepreneurs Acceleration for Value Enhancement), a two-day physical mentorship workshop for women entrepreneurs organised by the Textile Sector Skill Council and supported by the Institute of Management Studies (IMS), Noida, where he takes the session on legal requirements, regulations and compliances. [Event details, speakers and registration](/weave-women-entrepreneurs-workshop-ims-noida).
+
 ### Guest lectures: guiding young minds
 
 Varun regularly visits law schools in Delhi NCR as a guest speaker and moot court judge, sharing with students what legal practice inside fast-growing startups actually looks like: drafting contracts that hold up, handling notices and disputes, regulatory compliance, and how young lawyers can build careers in corporate and startup law. At Maharishi Law School, Maharishi University of Information Technology (MUIT), Noida, his own LL.M. alma mater, he judged the moot court rounds alongside senior law faculty, addressed participants and was felicitated at the 5th Maharishi Mahesh Yogi Intra Moot Court Competition 2026.
