@@ -212,6 +212,18 @@ def person_schema():
         "sameAs": [FIRM["linkedin_varun"], FIRM["superlawyer"], FIRM["youtube"], "https://lawrato.com/advocate-varun-bhutani", "https://www.startupindia.gov.in/bhaskar/profile?bhaskarid=IN-1126-9572LF",
                    "https://ecourtsindia.com/advocate/varun-bhutani-3233", "https://lawyers.justia.com/lawyer/varun-bhutani-2508542",
                    "https://sessionize.com/varunbhutani"],
+        "subjectOf": [{
+            "@type": "VideoObject",
+            "name": "Multi-Crore Chairman & a Padma Bhushan awardee Lost ₹7Cr to 1 WhatsApp Call (Yes Madam’s Legal Head)",
+            "description": "Creator IRL podcast episode in which Advocate Varun Bhutani explains digital-arrest and WhatsApp scams, the 1930 cyber helpline, RBI rules on unauthorised transactions, the RBI Ombudsman, and legal blind spots for startup founders.",
+            "uploadDate": "2026-05-18T22:58:55-07:00",
+            "duration": "PT53M20S",
+            "thumbnailUrl": "https://i.ytimg.com/vi/9z-4HXI7N98/hqdefault.jpg",
+            "contentUrl": "https://www.youtube.com/watch?v=9z-4HXI7N98",
+            "embedUrl": "https://www.youtube.com/embed/9z-4HXI7N98",
+            "inLanguage": "en",
+            "publisher": {"@type": "Organization", "name": "Creator In Real Life"},
+        }],
     }
 
 def esc(s):
@@ -691,7 +703,7 @@ def build_home():
     <div>
       <h2 id="md">In the media</h2>
       <p>Advocate Varun Bhutani was interviewed on camera by <strong>ET LegalWorld</strong>, The Economic Times' platform for the legal community, on startup law and in-house legal practice.</p>
-      <p>He has also been interviewed by SuperLawyer, featured by Bar &amp; Bench and the HR Association of India, and has appeared on Salaam Namaste 90.4 FM and the Creator IRL Podcast.</p>
+      <p>He has also been interviewed by SuperLawyer, featured by Bar &amp; Bench and the HR Association of India, and has appeared on Salaam Namaste 90.4 FM and the <a href="https://www.youtube.com/watch?v=9z-4HXI7N98" rel="noopener">Creator IRL Podcast</a>, where he spoke on digital scams and how victims can recover money.</p>
       <p><a class="more" href="https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani" rel="noopener">Read the SuperLawyer interview</a></p>
       <p><a class="more" href="/varun-bhutani-advocate-gurugram#media-and-public-engagements">More photos and engagements</a></p>
     </div>

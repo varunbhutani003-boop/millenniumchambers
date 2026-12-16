@@ -84,6 +84,8 @@ Interviewed on camera by ET LegalWorld, The Economic Times' platform for the leg
 
 Interviewed by SuperLawyer (LawSikho) in "When Courtroom Strategy Meets Startup Innovation — The Journey of a Legal Leader"; featured by Bar & Bench and the HR Association of India; keynote on startup legal fundamentals at IMS Design & Innovation Academy, Noida; moot court judge at Maharishi Law School, MUIT; guest on Salaam Namaste 90.4 FM and the Creator IRL Podcast; guest lecturer at NCR law schools.
 
+**Video interview on digital scams (Creator IRL, May 2026):** in a 53-minute conversation with Sapna Sinha on the Creator IRL podcast, Varun explains how digital-arrest and WhatsApp frauds work, what a victim should do in the first hours (the 1930 cyber helpline and the National Cyber Crime Reporting Portal), when RBI rules on unauthorised transactions can make a bank refund the loss, escalation to the RBI Ombudsman and free legal aid, and the legal blind spots founders leave at inception. [Watch the episode on YouTube](https://www.youtube.com/watch?v=9z-4HXI7N98).
+
 ### Frequently asked questions about Varun Bhutani
 
 **Who is Varun Bhutani?**
@@ -105,6 +107,8 @@ The Bar Council of Delhi, since December 2018. He practises from Millennium Cham
 He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A. LL.B. from Ramaiah College of Law, Bengaluru (2018), and took contract law classes at NLSIU, Bengaluru.
 
 ### Find Varun Bhutani online
+
+- Video interview: [Digital scams, the 1930 helpline and RBI refund rules (Creator IRL podcast, YouTube)](https://www.youtube.com/watch?v=9z-4HXI7N98)
 
 - Interview: [When Courtroom Strategy Meets Startup Innovation: The Journey of a Legal Leader (SuperLawyer)](https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani)
 
