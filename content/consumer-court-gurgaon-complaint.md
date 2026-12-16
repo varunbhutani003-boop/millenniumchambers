@@ -57,4 +57,4 @@ A company buying goods or services for resale or a commercial purpose is general
 
 Related: [replying to a legal notice](/reply-to-legal-notice-gurugram) | [homebuyer and RWA rights](/homebuyer-rwa-rights-gurugram) | [practice areas](/startup-corporate-law-practice-areas-gurugram)
 
-Contact: 325H, Sector 38, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.
+Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.

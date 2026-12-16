@@ -190,6 +190,6 @@ Documents and information shared with the Help Desk are used only to understand 
 
 Email: [info@millenniumchambers.in](mailto:info@millenniumchambers.in)
 
-Office: Millennium Chambers, 325H, Sector 38, Gurugram, Haryana 122001
+Office: Millennium Chambers, 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001
 
 This page is for general information only. It is not legal advice, and it is not a solicitation or advertisement under the Bar Council of India Rules. Calling or writing to the Help Desk does not by itself create an advocate-client relationship.

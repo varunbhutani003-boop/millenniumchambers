@@ -87,4 +87,4 @@ No. Complaints from such workplaces go to the Local Committee set up by the Dist
 
 Related: [Labour Codes guide for startups](/labour-codes-startups-india-guide) | [practice areas](/startup-corporate-law-practice-areas-gurugram) | [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
 
-Contact: 325H, Sector 38, Gurugram, Haryana 122001 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in) | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.
+Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in) | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.

@@ -2,7 +2,7 @@
 
 Last updated: 20 November 2026
 
-This Privacy Policy explains how Millennium Chambers, the legal practice of Advocate Varun Bhutani at 325H, Sector 38, Gurugram, Haryana 122001 ("we", "us"), collects, uses and protects personal data through [www.millenniumchambers.in](https://www.millenniumchambers.in). It is written in line with the Digital Personal Data Protection Act, 2023, the Digital Personal Data Protection Rules, 2025, the Information Technology Act, 2000 and the rules made under it.
+This Privacy Policy explains how Millennium Chambers, the legal practice of Advocate Varun Bhutani at 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 ("we", "us"), collects, uses and protects personal data through [www.millenniumchambers.in](https://www.millenniumchambers.in). It is written in line with the Digital Personal Data Protection Act, 2023, the Digital Personal Data Protection Rules, 2025, the Information Technology Act, 2000 and the rules made under it.
 
 ### What we collect, and why
 
@@ -64,7 +64,7 @@ Subject to applicable law, you may ask us to:
 For any request or complaint about your personal data, contact our Grievance Officer:
 
 **Varun Bhutani**, Managing Advocate, Millennium Chambers
-325H, Sector 38, Gurugram, Haryana 122001
+325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001
 Email: [info@millenniumchambers.in](mailto:info@millenniumchambers.in)
 
 We will acknowledge your request promptly and resolve it within 30 days. If you are not satisfied with our response, you may approach the Data Protection Board of India.

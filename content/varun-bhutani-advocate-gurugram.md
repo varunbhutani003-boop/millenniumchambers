@@ -94,7 +94,7 @@ Interviewed by SuperLawyer (LawSikho) in "When Courtroom Strategy Meets Startup 
 Varun Bhutani is an advocate based in Gurugram, enrolled with the Bar Council of Delhi since December 2018, and the Managing Advocate of Millennium Chambers. He was previously Head of Legal at YesMadam and Zypp Electric.
 
 **Where is Varun Bhutani's office?**
-Millennium Chambers is at 325H, Sector 38, Gurugram, Haryana 122001.
+Millennium Chambers is at 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001.
 
 **What areas of law does Varun Bhutani work in?**
 Startup and venture-capital transactions, commercial contracts, debt recovery and insolvency, fintech and NBFC regulation, debt fundraising, the DPDP Act 2023, the Labour Codes and gig-worker compliance, consumer protection, trademarks, commercial real estate and RERA matters before the Haryana Real Estate Regulatory Authority (HRERA).

@@ -49,4 +49,4 @@ Yes. Infringement (for registered marks) and passing off (for registered and unr
 
 Related: [trademark registration guide for startups](/trademark-registration-startups-india) | [company registration in Gurgaon](/company-registration-gurgaon) | [startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram)
 
-Contact: 325H, Sector 38, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.
+Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.

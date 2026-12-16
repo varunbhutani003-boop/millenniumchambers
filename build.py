@@ -760,7 +760,7 @@ def build_extras(pages, titles):
     open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
     lines = ["# Millennium Chambers", "",
-             "> Gurugram-based legal practice (325H, Sector 38, Gurugram, Haryana 122001) advising Indian founders and growing "
+             "> Gurugram-based legal practice (325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001) advising Indian founders and growing "
              "companies on corporate, commercial and regulatory law, and acting as India-side counsel for foreign companies and law firms. Led by Advocate Varun Bhutani (Bar Council of Delhi, 2018). "
              "Website content is general information only, not legal advice or solicitation (Bar Council of India rules).", "",
              "## Key pages", ""]

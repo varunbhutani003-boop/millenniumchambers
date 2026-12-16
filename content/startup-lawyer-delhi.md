@@ -32,11 +32,11 @@ Work is taken matter by matter, for example a funding round or a single dispute,
 Yes. Advocate Varun Bhutani is enrolled with the Bar Council of Delhi, Enrolment No. D/9450/2018, and began practice before the Delhi High Court.
 
 **Where is the office?**
-At 325H, Sector 38, Gurugram, Haryana 122001. Delhi clients are served remotely and in person as needed.
+At 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001. Delhi clients are served remotely and in person as needed.
 
 **Can contracts and compliance work be done without meeting in person?**
 Yes. Most advisory, drafting and compliance work is done over email and video calls, with documents signed electronically where the law allows.
 
 Related: [startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) | [startup lawyer for Noida companies](/startup-lawyer-noida) | [founders' agreements](/founders-agreement-startups-india) | [DPDP Act compliance](/dpdp-act-compliance-startups-india)
 
-Contact: 325H, Sector 38, Gurugram, Haryana 122001 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in) | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.
+Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in) | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.

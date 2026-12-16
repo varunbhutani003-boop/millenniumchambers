@@ -32,7 +32,7 @@ All original content on this website, including text and the Millennium Chambers
 
 ### Particulars of the Advocate
 
-This website is maintained by Varun Bhutani, Advocate, enrolled with the Bar Council of Delhi in December 2018 (Enrolment No. D/9450/2018), practising as Millennium Chambers, 325H, Sector 38, Gurugram, Haryana 122001.
+This website is maintained by Varun Bhutani, Advocate, enrolled with the Bar Council of Delhi in December 2018 (Enrolment No. D/9450/2018), practising as Millennium Chambers, 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001.
 
 ### Governing Law and Jurisdiction
 

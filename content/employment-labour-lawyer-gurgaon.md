@@ -44,4 +44,4 @@ Every employer with 10 or more employees must constitute an Internal Committee w
 
 Related: [Labour Codes guide](/labour-codes-startups-india-guide) | [replying to a legal notice](/reply-to-legal-notice-gurugram) | [legal retainer for startups](/legal-retainer-outside-counsel-startups)
 
-Contact: 325H, Sector 38, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.
+Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.

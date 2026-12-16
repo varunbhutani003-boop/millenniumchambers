@@ -63,4 +63,4 @@ INC-20A, the auditor appointment, director KYC, and annual filings (AOC-4 and MG
 
 Related: [startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) | [business registrations and licences](/business-registrations-licences-india) | [ESOPs](/esop-startups-india-legal-guide)
 
-Contact: 325H, Sector 38, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.
+Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.

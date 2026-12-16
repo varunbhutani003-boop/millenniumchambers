@@ -32,11 +32,11 @@ Advisory, drafting and compliance work is done remotely, with meetings in Noida 
 Yes. Advocate Varun Bhutani's most recent in-house role was Head of Legal at YesMadam, a home-services platform headquartered in Noida, covering contracts, consumer matters, franchise networks and service-partner compliance.
 
 **Where is the office?**
-At 325H, Sector 38, Gurugram, Haryana 122001. Noida clients are served remotely and in person as needed.
+At 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001. Noida clients are served remotely and in person as needed.
 
 **Can the practice help with gig-worker compliance under the Labour Codes?**
 Yes. See the guide to [India's Labour Codes for startups](/labour-codes-startups-india-guide).
 
 Related: [startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) | [startup lawyer for Delhi companies](/startup-lawyer-delhi) | [replying to a legal notice](/reply-to-legal-notice-gurugram) | [business registrations and licences](/business-registrations-licences-india)
 
-Contact: 325H, Sector 38, Gurugram, Haryana 122001 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in) | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.
+Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in) | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.

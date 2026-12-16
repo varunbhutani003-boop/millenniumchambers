@@ -43,4 +43,4 @@ Contract work can be taken per document or as part of a monthly retainer. See [l
 
 Related: [startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) | [founders' agreements](/founders-agreement-startups-india) | [term sheets](/term-sheet-startups-india)
 
-Contact: 325H, Sector 38, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.
+Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.
