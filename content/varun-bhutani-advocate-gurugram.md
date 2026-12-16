@@ -6,6 +6,8 @@ Varun Bhutani is an advocate enrolled with the Bar Council of Delhi (since Decem
 
 ### Professional background
 
+- Associated Advisor, Forvis Mazars, on DPDP Act engagements (2026 to present)
+
 - Head of Legal, YesMadam Technologies (2026)
 
 - Head of Legal, Zypp Electric (2025–2026) — drafted the organisation's Road Safety SOP manual for its EV fleet
@@ -22,7 +24,7 @@ Startup and venture-capital transactions, founders' and shareholders' agreements
 
 ### Focus: data protection for startups
 
-Varun advises startups on India's Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025, including privacy notices, consent flows, vendor contracts and breach-response planning ahead of the core obligations that apply from 13 May 2027. Read his guide: [DPDP Act compliance for startups in India](/dpdp-act-compliance-startups-india).
+Varun is an Associated Advisor to Forvis Mazars on DPDP Act engagements, where he works on contract reviews, consent and privacy notices, gap assessments and legal opinions for the firm's clients. Through Millennium Chambers he also advises startups on India's Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025, including privacy notices, consent flows, vendor contracts and breach-response planning ahead of the core obligations that apply from 13 May 2027. Read his guide: [DPDP Act compliance for startups in India](/dpdp-act-compliance-startups-india).
 
 ### Focus: fundraising and investment documents
 
