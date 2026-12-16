@@ -44,7 +44,7 @@ def rebase(h):
 
 FIRM = {
     "name": "Millennium Chambers",
-    "street": "325H, Sector 38",
+    "street": "325H, Sector 38, Cabin Number 4",
     "city": "Gurugram",
     "region": "Haryana",
     "pin": "122001",
@@ -182,6 +182,7 @@ def org_schema():
         "areaServed": [{"@type": "City", "name": "Gurugram", "alternateName": "Gurgaon"}, {"@type": "City", "name": "New Delhi"}, {"@type": "City", "name": "Noida"}, {"@type": "Country", "name": "India"}],
         "hasMap": "https://www.google.com/maps/search/?api=1&query=Millennium+Chambers+325H+Sector+38+Gurugram",
         "priceRange": "On request",
+        "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "10:00", "closes": "19:00"}],
         "image": DOMAIN + "/assets/img/og-default.jpg",
         "logo": DOMAIN + "/assets/icon-512.png",
         "knowsAbout": ["Startup law", "Venture capital transactions", "Commercial contracts", "DPDP Act 2023",
