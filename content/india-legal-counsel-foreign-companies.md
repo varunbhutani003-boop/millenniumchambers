@@ -76,6 +76,8 @@ Creditors abroad can also send Indian claims to this practice through [Debitura]
 
 - **Support to foreign law firms.** Indian-law notes, local filings, searches, and conduct of Indian proceedings on instructions from the client's lawyers abroad.
 
+Advocate Varun Bhutani is listed on the UK Foreign, Commonwealth & Development Office's list of English-speaking lawyers in India, available through the GOV.UK [Find a lawyer abroad](https://find-a-professional-service-abroad.service.csd.fcdo.gov.uk/find/lawyers) service. Inclusion on the list is not a recommendation or endorsement by the FCDO.
+
 ### Questions foreign companies ask
 
 **Can a foreign company sue an Indian company in India?**

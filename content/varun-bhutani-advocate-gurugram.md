@@ -50,6 +50,10 @@ LL.M. in Corporate Law, MUIT University, Noida (2020). B.A. LL.B., Ramaiah Colle
 
 Varun is registered as an Enabler on BHASKAR (Bharat Startup Knowledge Access Registry), the Startup India network of the Department for Promotion of Industry and Internal Trade (DPIIT) that connects founders, mentors, enablers and investors, under BHASKAR ID IN-1126-9572LF. Enablers are professionals who provide consultancy and advisory services to startups across growth stages. Through it he offers guidance to founders on getting legally ready to raise funds, protecting their brand, complying with the DPDP Act and the Labour Codes, and recovering unpaid dues. He also mentors student founders and lectures at NCR law schools. View his [Startup India BHASKAR profile](https://www.startupindia.gov.in/bhaskar/profile?bhaskarid=IN-1126-9572LF).
 
+### International clients
+
+Varun is listed on the UK Foreign, Commonwealth & Development Office's list of English-speaking lawyers in India, published through the GOV.UK [Find a lawyer abroad](https://find-a-professional-service-abroad.service.csd.fcdo.gov.uk/find/lawyers) service for British nationals and businesses who need legal help in India. Inclusion on the list is not a recommendation or endorsement by the FCDO. He also advises foreign companies and law firms on Indian law: [India legal counsel for foreign companies](/india-legal-counsel-foreign-companies).
+
 ### Upcoming engagements
 
 **WEAVE 5th in Series, IMS Noida, 7–8 January 2027.** Varun is on the speaker panel of WEAVE (Women Entrepreneurs Acceleration for Value Enhancement), a two-day physical mentorship workshop for women entrepreneurs organised by the Textile Sector Skill Council and supported by the Institute of Management Studies (IMS), Noida, where he takes the session on legal requirements, regulations and compliances. [Event details, speakers and registration](/weave-women-entrepreneurs-workshop-ims-noida).
@@ -117,6 +121,8 @@ He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A.
 - LinkedIn: [linkedin.com/in/varun-bhutani-2862b3158](https://www.linkedin.com/in/varun-bhutani-2862b3158)
 
 - Startup India (BHASKAR, DPIIT): [BHASKAR ID IN-1126-9572LF](https://www.startupindia.gov.in/bhaskar/profile?bhaskarid=IN-1126-9572LF)
+
+- UK FCDO list of English-speaking lawyers in India: [GOV.UK Find a lawyer abroad](https://find-a-professional-service-abroad.service.csd.fcdo.gov.uk/find/lawyers)
 
 - eCourtsIndia advocate directory (verified profile): [Varun Bhutani, Millennium Chambers](https://ecourtsindia.com/advocate/varun-bhutani-3233)
 
