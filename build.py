@@ -67,7 +67,8 @@ NAV = [
     ("/startup-corporate-law-practice-areas-gurugram", "Practice Areas"),
     ("/india-legal-counsel-foreign-companies", "Foreign Clients"),
     ("/labour-codes-startups-india-guide", "Labour Codes"),
-    ("/startup-insights", "Startup Insights"),
+    ("/startup-insights", "Insights"),
+    ("/varun-bhutani-articles-media", "Articles"),
     ("/#guides", "Guides"),
 ]
 
@@ -221,7 +222,7 @@ def column_schema():
             "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
             "publisher": {"@type": "Organization", "name": "Bar and Bench", "url": "https://www.barandbench.com"}}
 
-COLUMN_PAGES = {"varun-bhutani-advocate-gurugram", "dpdp-act-compliance-startups-india", "dpdp-website-checklist-founders", "dpdp-lawyer-gurugram"}
+COLUMN_PAGES = {"varun-bhutani-articles-media", "varun-bhutani-advocate-gurugram", "dpdp-act-compliance-startups-india", "dpdp-website-checklist-founders", "dpdp-lawyer-gurugram"}
 
 def person_schema():
     return {
@@ -258,7 +259,7 @@ def person_schema():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "10"
+CSS_VER = "11"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, lead=None, crumbs=True, kind="page", lang="en"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
@@ -378,6 +379,7 @@ try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()
         <li><a href="/startup-lawyer-delhi">Startup lawyer, Delhi</a> · <a href="/startup-lawyer-noida">Noida</a></li>
         <li><a href="/business-registrations-licences-india">Registrations &amp; licences</a></li>
         <li><a href="/startup-insights">Startup Insights</a></li>
+        <li><a href="/varun-bhutani-articles-media">Articles and interviews</a></li>
         <li>In Bar &amp; Bench: <a href="{BNB_COLUMN}" rel="noopener">{BNB_TITLE}</a></li>
         <li lang="hi">हिंदी में: <a href="/paisa-vasooli-vakil-gurgaon">पैसा वसूली</a> · <a href="/cheque-bounce-vakil-gurgaon">चेक बाउंस</a> · <a href="/legal-notice-jawab-vakil-gurgaon">लीगल नोटिस का जवाब</a> · <a href="/rera-shikayat-vakil-gurugram">RERA शिकायत</a></li>
         <li><a href="{FIRM['linkedin_firm']}">LinkedIn</a> · <a href="{FIRM['youtube']}">YouTube</a></li>
@@ -454,7 +456,7 @@ var g={{}};els.forEach(function(el){{var p=el.parentElement,k=p?([].indexOf.call
 
 MD = markdown.Markdown(extensions=["extra", "sane_lists", "toc"], extension_configs={"toc": {"permalink": False}})
 
-NO_FOLD = {"disclaimer", "privacy-policy", "terms-of-use"}
+NO_FOLD = {"varun-bhutani-articles-media", "disclaimer", "privacy-policy", "terms-of-use"}
 
 
 def _fold_level(html, tag, cls):
@@ -679,6 +681,15 @@ def build_home():
     </ul>
   </div>
   <div class="marquee"><p class="marquee-label">In the media</p><div class="track"><div class="set"><span>ET LegalWorld</span><span>SuperLawyer</span><span>Bar &amp; Bench</span><span>HR Association of India</span><span>Salaam Namaste 90.4 FM</span><span>Creator IRL Podcast</span></div><div class="set" aria-hidden="true"><span>ET LegalWorld</span><span>SuperLawyer</span><span>Bar &amp; Bench</span><span>HR Association of India</span><span>Salaam Namaste 90.4 FM</span><span>Creator IRL Podcast</span></div></div></div>
+</section>
+
+<section class="band alt" aria-labelledby="col" style="padding:40px 0">
+  <div class="wrap">
+    <p class="eyebrow">Column in Bar &amp; Bench · 21 December 2026</p>
+    <h2 id="col"><a href="{BNB_COLUMN}" rel="noopener">{BNB_TITLE}</a></h2>
+    <p>Advocate Varun Bhutani on what a review of more than 300 Indian business websites showed, and what small companies should do before the data protection law applies on 13 May 2027.</p>
+    <p><a class="more" href="{BNB_COLUMN}" rel="noopener">Read the column in Bar &amp; Bench</a> · <a class="more" href="/varun-bhutani-articles-media">All articles and interviews</a></p>
+  </div>
 </section>
 
 {upcoming_html()}

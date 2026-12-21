@@ -705,5 +705,20 @@
       "licences-gurugram-startup-first-90-days",
       "business-registrations-licences-india"
     ]
+  },
+  "varun-bhutani-articles-media": {
+    "title": "Varun Bhutani: Articles, Bar & Bench Column, Interviews",
+    "description": "Articles and interviews by Advocate Varun Bhutani, including his Bar & Bench column on the DPDP Act, \"DPDP is not a paper tiger\".",
+    "type": "page",
+    "date": "2026-12-22",
+    "faq": true,
+    "nav": "Articles and interviews by Varun Bhutani",
+    "image": "/assets/img/varun-bhutani-et-legalworld.jpg",
+    "image_alt": "Advocate Varun Bhutani in an interview with ET LegalWorld",
+    "related": [
+      "varun-bhutani-advocate-gurugram",
+      "dpdp-website-checklist-founders",
+      "dpdp-act-compliance-startups-india"
+    ]
   }
 }

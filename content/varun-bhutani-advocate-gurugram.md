@@ -116,6 +116,8 @@ He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A.
 
 ### Find Varun Bhutani online
 
+- All published work: [Articles, columns and interviews](/varun-bhutani-articles-media)
+
 - Column: [DPDP is not a paper tiger: A candid note to founders (Bar & Bench)](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders)
 
 - Bar & Bench author page: [Varun Bhutani](https://www.barandbench.com/author/varun-bhutani)
