@@ -676,5 +676,18 @@
     "description": "DPIIT's revised Credit Guarantee Scheme for Startups keeps the ₹20 Cr cap; RBI issues AI guidance for lenders and fintechs; startups raised about US$730 Mn in two weeks.",
     "type": "article",
     "date": "2026-12-21"
+  },
+  "credit-guarantee-scheme-startups-cgss-2026": {
+    "title": "Startup Loan Guarantee Scheme 2026: ₹20 Crore Cover, Fees",
+    "description": "Revised Credit Guarantee Scheme for Startups (CGSS), December 2026: 85% cover up to Rs 10 crore, Rs 20 crore ceiling, fee from 0.37%, and who qualifies.",
+    "type": "article",
+    "date": "2026-12-21",
+    "image": "/assets/img/rupee-notes.webp",
+    "image_alt": "Indian rupee banknotes",
+    "related": [
+      "startup-msme-help-desk",
+      "licences-gurugram-startup-first-90-days",
+      "business-registrations-licences-india"
+    ]
   }
 }
