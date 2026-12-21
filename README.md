@@ -9,6 +9,14 @@ Source for the Millennium Chambers website, served free by GitHub Pages from the
 3. Run `python3 build.py` (needs `pip install markdown`). This regenerates `docs/`, including `sitemap.xml` and `llms.txt`.
 4. Commit and push to `main`. GitHub Pages publishes in about a minute.
 
+## Startup Insights
+
+Each issue is its own page. To add one:
+
+1. Create `content/startup-insights/<YYYY-MM-DD>.md`: first line `# Headline of the issue`, then `## Startup Insights, <date>`, a one-paragraph summary, and the `### Funding Roundup`, `### Regulatory Watch`, `### Founder Takeaway` and `### Sources` sections. End with a link line to all issues and the previous issue.
+2. Add `"startup-insights/<YYYY-MM-DD>"` to `pages.json` with `title` (60 characters or fewer), `description`, `"type": "article"` and `"date": "<YYYY-MM-DD>"`.
+3. Add one line for the issue at the top of the list in `content/startup-insights.md`. Do not paste the issue itself into that file.
+
 `docs/assets/` holds the stylesheet, favicon and images. Photos are from Unsplash, free under the Unsplash License.
 
 ## Photo credits (Unsplash License)

@@ -117,7 +117,7 @@
   },
   "startup-insights": {
     "title": "Startup Insights: Indian Funding & Legal Updates Weekly",
-    "description": "Weekly roundup of Indian startup funding rounds and the regulatory changes founders should know, with the legal angle explained.",
+    "description": "Weekly issues on Indian startup funding rounds and the regulatory changes founders should know, with the legal angle explained. One page per issue.",
     "type": "article",
     "nav": "Startup Insights",
     "image": "/assets/img/gurugram-sunset.webp",
@@ -143,8 +143,8 @@
     ]
   },
   "esop-startups-india-legal-guide": {
-    "title": "ESOPs for Startups in India: Rules, Rule 12 & Tax",
-    "description": "How ESOPs work for Indian startups: Rule 12 of the Share Capital Rules, the ESOP pool, vesting, exercise and tax for employees and founders.",
+    "title": "ESOP Rules for Startups in India: Rule 12, Vesting & Tax",
+    "description": "ESOP rules for private companies in India: Section 62(1)(b) and Rule 12, who can receive options, the one-year minimum vesting, and how employees are taxed on exercise and sale.",
     "type": "article",
     "image": "/assets/img/team-at-work.webp",
     "image_alt": "A team working at laptops in an office",
@@ -258,8 +258,8 @@
     ]
   },
   "fssai-registration-licence-2026-turnover-limits": {
-    "title": "FSSAI Registration vs Licence: Turnover Limits 2026",
-    "description": "FSSAI basic registration, state licence or central licence? The 2026 turnover limits, fees and documents for food businesses explained.",
+    "title": "FSSAI Registration Limit 2026: Rs 1.5 Crore Turnover Rule",
+    "description": "From 1 April 2026, FSSAI basic registration covers turnover up to Rs 1.5 crore (earlier Rs 12 lakh). The new state and central licence bands, the Rs 100 fee and next steps.",
     "type": "article",
     "image": "/assets/img/spice-market.webp",
     "image_alt": "A spice stall in a Delhi market",
@@ -269,8 +269,8 @@
     ]
   },
   "mca-filings-after-company-incorporation-india": {
-    "title": "MCA Filings After Incorporation: Due Dates & Forms",
-    "description": "MCA filings due after company incorporation in India: INC-20A, ADT-1, AOC-4, MGT-7, DIR-3 KYC, due dates, and which you can file yourself.",
+    "title": "MCA Filings for a Private Limited Company: Forms & Due Dates",
+    "description": "MCA filings a new private company must make: INC-20A within 180 days, ADT-1 for the auditor, AOC-4 and MGT-7A every year, DIR-3 KYC, and which ones you can file yourself.",
     "type": "article",
     "image": "/assets/img/desk-filings.webp",
     "image_alt": "A laptop on a desk ready for online filings",
@@ -334,8 +334,8 @@
     ]
   },
   "non-compete-clause-india-section-27-startups": {
-    "title": "Is a Non-Compete Enforceable in India? Section 27",
-    "description": "Whether non-compete clauses are enforceable in India under Section 27 of the Contract Act, what courts allow during and after employment, and safer clauses.",
+    "title": "Is a Non-Compete Valid in India After Resignation? Section 27",
+    "description": "Under Section 27 of the Contract Act, a non-compete after employment ends is generally void in India, while restraints during employment hold. What startups can enforce instead.",
     "type": "article",
     "faq": true,
     "image": "/assets/img/employees-at-desks.webp",
@@ -423,8 +423,8 @@
     ]
   },
   "consumer-court-gurgaon-complaint": {
-    "title": "Consumer Court Gurgaon: File a Complaint on e-Jagriti",
-    "description": "How to file a consumer complaint in Gurugram on e-Jagriti: which commission, limitation, documents, fees and what happens after filing.",
+    "title": "Consumer Court Complaint in Gurgaon: e-Jagriti Steps & Fees",
+    "description": "File a consumer court complaint online on e-Jagriti: which commission by amount paid, the two-year time limit, documents, and no fee up to Rs 5 lakh. Gurugram guide.",
     "type": "page",
     "faq": true,
     "image": "/assets/img/scales-of-justice.webp",
@@ -558,5 +558,65 @@
       "business-registrations-licences-india",
       "startup-msme-help-desk"
     ]
+  },
+  "startup-insights/2026-12-08": {
+    "title": "RBI Repo Rate at 6%; $219 Mn Raised | Startup Insights",
+    "description": "RBI raised the repo rate by 50 basis points to 6.00% on 4 December 2026, and Indian startups raised about US$219 Mn across 18 deals. What founders with repo-linked loans should check.",
+    "type": "article",
+    "date": "2026-12-08"
+  },
+  "startup-insights/2026-12-03": {
+    "title": "November Funding $857 Mn; Draft CSR Rules | Startup Insights",
+    "description": "Indian startups raised about US$857 Mn across 73 disclosed deals in November 2026. MCA's draft CSR amendments are open for comment until 11 December 2026.",
+    "type": "article",
+    "date": "2026-12-03"
+  },
+  "startup-insights/2026-11-28": {
+    "title": "DPDP Consent Manager Registration Opens | Startup Insights",
+    "description": "Consent Manager registration under the DPDP framework is open from November 2026. Nothing new applies to an ordinary startup yet; what the step covers and what comes next.",
+    "type": "article",
+    "date": "2026-11-28"
+  },
+  "startup-insights/2026-11-11": {
+    "title": "SEBI Online KYC From Abroad for NRIs | Startup Insights",
+    "description": "SEBI's online KYC from abroad for NRIs, OCIs and foreign nationals takes effect on 3 December 2026; CERT-In's advisory on AI-driven attacks on payment APIs; Kissht and Arka Fincap rounds.",
+    "type": "article",
+    "date": "2026-11-11"
+  },
+  "startup-insights/2026-11-10": {
+    "title": "FEMA Export Reporting Eased for Services | Startup Insights",
+    "description": "RBI's November 2026 FEMA amendment lightens export reporting for service exporters, and new Master Directions set cyber resilience rules for non-bank payment operators.",
+    "type": "article",
+    "date": "2026-11-10"
+  },
+  "startup-insights/2026-11-08": {
+    "title": "GST E-Invoicing on Reverse Charge, Jan 2027 | Startup Insights",
+    "description": "From 1 January 2027, GST e-invoicing covers reverse-charge self-invoices and imports of services. SEBI has also set up a Working Group to review the Innovators Growth Platform.",
+    "type": "article",
+    "date": "2026-11-08"
+  },
+  "startup-insights/2026-11-07": {
+    "title": "Gurugram 50% Work From Home Order | Startup Insights",
+    "description": "Gurugram's 50% work-from-home and construction curbs ran from 5 to 20 November 2026, and MCA widened the overseas listing rules on 3 November 2026. What Gurugram teams should record.",
+    "type": "article",
+    "date": "2026-11-07"
+  },
+  "startup-insights/2026-11-06": {
+    "title": "SEBI Accredited Investor Changes; GST Rule 14B | Startup Insights",
+    "description": "SEBI's 5 November 2026 circular revises the Accredited Investor framework, and GST Rule 14B registration for e-commerce sellers is in force from 1 November 2026.",
+    "type": "article",
+    "date": "2026-11-06"
+  },
+  "startup-insights/2026-11-02": {
+    "title": "DPDP Consent Managers; FEMA Compounding | Startup Insights",
+    "description": "Consent Manager registration under the DPDP Rules opens on 13 November 2026, and RBI has shifted FEMA compounding for overseas investment and borrowing contraventions to Regional Offices.",
+    "type": "article",
+    "date": "2026-11-02"
+  },
+  "startup-insights/2026-10-30": {
+    "title": "MCA Extends FY 2025-26 Filing Deadlines | Startup Insights",
+    "description": "MCA's General Circular No. 05/2026 extends the FY 2025-26 annual filing windows, and the first provisions of the MSMED (Amendment) Act, 2026 are in force from 15 October 2026.",
+    "type": "article",
+    "date": "2026-10-30"
   }
 }

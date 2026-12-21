@@ -508,6 +508,7 @@ def build_inner(slug, meta):
         extra.append({"@type": "Article", "headline": h1, "description": meta["description"],
                       "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
                       "publisher": {"@id": DOMAIN + "/#firm"}, "dateModified": pdate, "inLanguage": "en-IN",
+                      **({"datePublished": meta["date"]} if meta.get("date") else {}),
                       "mainEntityOfPage": DOMAIN + "/" + slug, **({"image": img_abs} if img else {})})
         extra.append(person_schema())
     if kind == "person":
@@ -530,8 +531,8 @@ def build_inner(slug, meta):
     byline = ""
     if kind == "article":
         byline = (f'<p class="byline">By <a href="/varun-bhutani-advocate-gurugram">Varun Bhutani, Advocate</a> · '
-                  f'Millennium Chambers, Gurugram · Updated <time datetime="{pdate}">'
-                  f'{datetime.date.fromisoformat(pdate).strftime("%-d %B %Y")}</time></p>')
+                  f'Millennium Chambers, Gurugram · {"Published" if meta.get("date") else "Updated"} <time datetime="{meta.get("date", pdate)}">'
+                  f'{datetime.date.fromisoformat(meta.get("date", pdate)).strftime("%-d %B %Y")}</time></p>')
     related = ""
     if kind == "article":
         items = "".join(f'<li><a href="/{s}"><strong>{esc(t)}</strong><span>{esc(d)}</span></a></li>'
