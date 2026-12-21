@@ -71,6 +71,17 @@ NAV = [
     ("/#guides", "Guides"),
 ]
 
+REVIEWS_URL = "https://g.page/r/CW2Gd4iYXakHEBM"
+# Reviews posted publicly on the firm's Google Business Profile, reproduced as written.
+REVIEWS = [
+    ("Shashank Pandey", "Varun has been extremely supportive and approachable throughout our association. He goes beyond the agreed scope of work, offering valuable advice and guidance wherever needed. It has been a pleasure working with him, and we look forward to continuing our association."),
+    ("Sakshi Tibrewal", "Mr. Varun Bhutani is a dedicated legal professional with a sharp legal acumen and a pragmatic approach. His commitment to integrity, professionalism and excellence is truly commendable. Wishing Millenium Chambers continued success and growth. Highly recommended for anyone seeking sound legal guidance."),
+    ("Amit Sharma", "Excellent Experience! Varun Ji is very professional, knowledgeable, polite, and supportive. He listens carefully, understands the concerns, and provides clear and helpful guidance. His new chamber is very well set up. Wishing him great success and all the best for this new beginning. Highly recommended!"),
+    ("Divya Pandey", "Had a great experience with this law chamber. The team is highly professional, knowledgeable, and approachable. They provide clear legal guidance and handle matters with utmost dedication and sincerity. Highly recommended for anyone seeking reliable and trustworthy legal assistance!"),
+    ("Shivam Rajput", "Has a great experience working with Mr. Bhutani sir. Much recommended lawyer for commercial disputes."),
+    ("Priya Sharma", "Excellent service! Very professional, knowledgeable and supportive team. Highly recommended for reliable and trustworthy legal services."),
+]
+
 GUIDES = [
     ("dpdp-act-compliance-startups-india", "DPDP Act compliance for startups", "Phased deadlines to May 2027, consent, user rights and penalties."),
     ("founders-agreement-startups-india", "Founders' agreements", "Equity, vesting, IP, exits and disputes between co-founders."),
@@ -233,7 +244,7 @@ def person_schema():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "9"
+CSS_VER = "10"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, lead=None, crumbs=True, kind="page", lang="en"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
@@ -605,6 +616,7 @@ def build_home():
         ("Foreign companies & law firms", "India-side counsel for clients abroad: recovery from Indian parties, enforcing foreign judgments and awards, compliance, licences and India entry."),
     ]
     area_html = "".join(f"<li><h3>{esc(a)}</h3><p>{esc(b)}</p></li>" for a, b in areas)
+    reviews = "".join(f'<li><blockquote><p>{esc(t)}</p><footer>{esc(n)}, Google review</footer></blockquote></li>' for n, t in REVIEWS)
     guides = "".join(f'<li><a href="/{s}"><strong>{esc(t)}</strong><span>{esc(d)}</span></a></li>' for s, t, d in GUIDES)
     videos = [("r7C3XZ8Vo5Y", "Telecom Regulatory Sandbox Rules, 2026: what startups should know"),
               ("MrQHZOz9YGk", "NCLAT on share-purchase money and Section 5(8) IBC")]
@@ -681,6 +693,15 @@ def build_home():
     <h2 id="gd">Guides for founders</h2>
     <p class="sub">Plain-English notes on the legal questions Indian startups ask most. General information only.</p>
     <ul class="cards">{guides}</ul>
+  </div>
+</section>
+
+<section class="band alt" id="reviews" aria-labelledby="rv">
+  <div class="wrap">
+    <h2 id="rv">Reviews on Google</h2>
+    <p class="sub">Posted by reviewers on the Millennium Chambers Google profile and reproduced as written.</p>
+    <ul class="quotes">{reviews}</ul>
+    <p><a class="more" href="{REVIEWS_URL}" rel="noopener">Read all reviews on Google</a></p>
   </div>
 </section>
 
