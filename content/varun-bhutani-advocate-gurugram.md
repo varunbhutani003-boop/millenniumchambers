@@ -44,7 +44,7 @@ Having led legal teams at companies with large on-roll and gig workforces, inclu
 
 ### Education
 
-LL.M. in Corporate Law, MUIT University, Noida (2020). B.A. LL.B., Ramaiah College of Law, Bengaluru (2018), with contract law classes at the National Law School of India University (NLSIU), Bengaluru. Enrolled as an advocate with the Bar Council of Delhi in December 2018. Family roots in Hansi, Haryana.
+LL.M. in Corporate Law, MUIT University, Noida (2020). B.A. LL.B., Ramaiah College of Law, Bengaluru (2018), with a certificate course on Corporate and Investment Laws conducted with the National Law School of India University (NLSIU), Bengaluru (2017). Enrolled as an advocate with the Bar Council of Delhi in December 2018. Family roots in Hansi, Haryana.
 
 ### Startup ecosystem and mentoring
 
@@ -110,7 +110,7 @@ Yes. He was enrolled as an advocate with the Bar Council of Delhi in December 20
 The Bar Council of Delhi, since December 2018. He practises from Millennium Chambers, which serves clients in Gurugram, New Delhi and Noida.
 
 **Where did Varun Bhutani study law?**
-He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A. LL.B. from Ramaiah College of Law, Bengaluru (2018), and took contract law classes at NLSIU, Bengaluru.
+He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A. LL.B. from Ramaiah College of Law, Bengaluru (2018), and completed a certificate course on Corporate and Investment Laws with NLSIU, Bengaluru (2017).
 
 ### Find Varun Bhutani online
 
