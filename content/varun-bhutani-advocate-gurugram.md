@@ -130,6 +130,8 @@ He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A.
 
 - LawRato: [Advocate Varun Bhutani](https://lawrato.com/advocate-varun-bhutani)
 
+- LawTribe: [Varun Bhutani, Millennium Chambers](https://lawtribe.com/community/varunbhutani99418f)
+
 - Sessionize speaker profile: [sessionize.com/varunbhutani](https://sessionize.com/varunbhutani)
 
 - YouTube: [Varun Bhutani, startup law explainers](https://www.youtube.com/channel/UCVBdxZHlyKdf56U1v1CvBcQ)
