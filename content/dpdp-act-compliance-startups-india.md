@@ -4,6 +4,8 @@
 
 The Digital Personal Data Protection Act, 2023 (DPDP Act) and the Digital Personal Data Protection Rules, 2025 set out how businesses in India may collect and use digital personal data. Most startups that run an app, a website or a customer database will be "Data Fiduciaries" under the Act. This note summarises the key obligations in plain language. It is general information only, not legal advice.
 
+To begin with your own website, use the [DPDP website checklist for founders](/dpdp-website-checklist-founders). For the wider picture, read Varun Bhutani's column in Bar & Bench, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders).
+
 ### DPDP compliance timeline
 
 - 13 November 2025: the DPDP Rules were notified and the provisions setting up the Data Protection Board of India took effect.
@@ -50,7 +52,7 @@ The Schedule to the Act provides for penalties of up to ₹250 crore for failing
 
 - Set up a grievance contact and a process for access, correction and erasure requests.
 
-Related guides: [Practice areas](/startup-corporate-law-practice-areas-gurugram) · [Labour Codes for startups](/labour-codes-startups-india-guide) · [ESOPs for startups](/esop-startups-india-legal-guide) · [Trademark registration](/trademark-registration-startups-india) · [Startup Insights](/startup-insights). Written by[Varun Bhutani, Advocate, Gurugram](/varun-bhutani-advocate-gurugram).
+Related guides: [Practice areas](/startup-corporate-law-practice-areas-gurugram) · [Labour Codes for startups](/labour-codes-startups-india-guide) · [ESOPs for startups](/esop-startups-india-legal-guide) · [Trademark registration](/trademark-registration-startups-india) · [Startup Insights](/startup-insights). Written by [Varun Bhutani, Advocate, Gurugram](/varun-bhutani-advocate-gurugram).
 
 This page is for general information only. It is not legal advice, a solicitation or an advertisement, in line with the Bar Council of India Rules.
 

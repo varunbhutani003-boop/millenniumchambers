@@ -85,6 +85,7 @@ REVIEWS = [
 GUIDES = [
     ("credit-guarantee-scheme-startups-cgss-2026", "Startup loan guarantee scheme", "The December 2026 revision: cover up to Rs 20 crore, fees from 0.37% and who qualifies."),
     ("dpdp-act-compliance-startups-india", "DPDP Act compliance for startups", "Phased deadlines to May 2027, consent, user rights and penalties."),
+    ("dpdp-website-checklist-founders", "DPDP website checklist", "Twelve checks on your own privacy policy, forms and consent boxes."),
     ("founders-agreement-startups-india", "Founders' agreements", "Equity, vesting, IP, exits and disputes between co-founders."),
     ("term-sheet-startups-india", "Term sheets", "Valuation, liquidation preference, anti-dilution and control rights."),
     ("esop-startups-india-legal-guide", "ESOPs for startups", "Rule 12, vesting, DPIIT relaxations and tax at a glance."),
@@ -210,6 +211,18 @@ def org_schema():
         "sameAs": [FIRM["linkedin_firm"], FIRM["youtube"], "https://www.crunchbase.com/organization/millennium-chambers-1c85"],
     }
 
+BNB_COLUMN = "https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders"
+BNB_TITLE = "DPDP is not a paper tiger: A candid note to founders"
+
+def column_schema():
+    """Varun Bhutani's column published by Bar & Bench, linked to him as author."""
+    return {"@type": "Article", "@id": BNB_COLUMN + "#article", "headline": BNB_TITLE, "url": BNB_COLUMN,
+            "datePublished": "2026-12-21", "inLanguage": "en-IN",
+            "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
+            "publisher": {"@type": "Organization", "name": "Bar and Bench", "url": "https://www.barandbench.com"}}
+
+COLUMN_PAGES = {"varun-bhutani-advocate-gurugram", "dpdp-act-compliance-startups-india", "dpdp-website-checklist-founders", "dpdp-lawyer-gurugram"}
+
 def person_schema():
     return {
         "@type": "Person",
@@ -227,7 +240,7 @@ def person_schema():
                        "Road safety SOPs and motor accident claims", "Corporate governance"],
         "sameAs": [FIRM["linkedin_varun"], FIRM["superlawyer"], FIRM["youtube"], "https://lawrato.com/advocate-varun-bhutani", "https://lawtribe.com/community/varunbhutani", "https://www.startupindia.gov.in/bhaskar/profile?bhaskarid=IN-1126-9572LF",
                    "https://ecourtsindia.com/advocate/varun-bhutani-3233", "https://lawyers.justia.com/lawyer/varun-bhutani-2508542",
-                   "https://sessionize.com/varunbhutani"],
+                   "https://sessionize.com/varunbhutani", "https://www.barandbench.com/author/varun-bhutani"],
         "subjectOf": [{
             "@type": "VideoObject",
             "name": "Multi-Crore Chairman & a Padma Bhushan awardee Lost ₹7Cr to 1 WhatsApp Call (Yes Madam’s Legal Head)",
@@ -365,6 +378,7 @@ try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()
         <li><a href="/startup-lawyer-delhi">Startup lawyer, Delhi</a> · <a href="/startup-lawyer-noida">Noida</a></li>
         <li><a href="/business-registrations-licences-india">Registrations &amp; licences</a></li>
         <li><a href="/startup-insights">Startup Insights</a></li>
+        <li>In Bar &amp; Bench: <a href="{BNB_COLUMN}" rel="noopener">{BNB_TITLE}</a></li>
         <li lang="hi">हिंदी में: <a href="/paisa-vasooli-vakil-gurgaon">पैसा वसूली</a> · <a href="/cheque-bounce-vakil-gurgaon">चेक बाउंस</a> · <a href="/legal-notice-jawab-vakil-gurgaon">लीगल नोटिस का जवाब</a> · <a href="/rera-shikayat-vakil-gurugram">RERA शिकायत</a></li>
         <li><a href="{FIRM['linkedin_firm']}">LinkedIn</a> · <a href="{FIRM['youtube']}">YouTube</a></li>
         <li><a href="/disclaimer">Disclaimer</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms-of-use">Terms</a> · <button type="button" class="linkbtn" onclick="mcGate(true)">Cookie settings</button></li>
@@ -544,6 +558,10 @@ def build_inner(slug, meta):
             extra.append({"@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer",
                  "text": re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", a).strip()}} for q, a in faqs]})
+    if slug in COLUMN_PAGES:
+        if not any(e.get("@type") == "Person" for e in extra):
+            extra.append(person_schema())
+        extra.append(column_schema())
     byline = ""
     if kind == "article":
         byline = (f'<p class="byline">By <a href="/varun-bhutani-advocate-gurugram">Varun Bhutani, Advocate</a> · '
@@ -731,6 +749,7 @@ def build_home():
     <div>
       <h2 id="md">In the media</h2>
       <p>Advocate Varun Bhutani was interviewed on camera by <strong>ET LegalWorld</strong>, The Economic Times' platform for the legal community, on startup law and in-house legal practice.</p>
+      <p>His column on the data protection law, <a href="{BNB_COLUMN}" rel="noopener">{BNB_TITLE}</a>, was published in <strong>Bar &amp; Bench</strong> on 21 December 2026.</p>
       <p>He has also been interviewed by SuperLawyer, featured by Bar &amp; Bench and the HR Association of India, and has appeared on Salaam Namaste 90.4 FM and the <a href="https://www.youtube.com/watch?v=9z-4HXI7N98" rel="noopener">Creator IRL Podcast</a>, where he spoke on digital scams and how victims can recover money.</p>
       <p><a class="more" href="https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani" rel="noopener">Read the SuperLawyer interview</a></p>
       <p><a class="more" href="/varun-bhutani-advocate-gurugram#media-and-public-engagements">More photos and engagements</a></p>
@@ -773,7 +792,7 @@ def build_home():
   </div>
 </section>
 """
-    write("", page("", title, desc, body, "Home", schema_extra=[person_schema(), faq_schema,
+    write("", page("", title, desc, body, "Home", schema_extra=[person_schema(), column_schema(), faq_schema,
                    {"@type": "WebSite", "@id": DOMAIN + "/#site", "url": DOMAIN + "/", "name": "Millennium Chambers",
                     "publisher": {"@id": DOMAIN + "/#firm"}, "inLanguage": "en-IN"}], crumbs=False))
     return title, desc

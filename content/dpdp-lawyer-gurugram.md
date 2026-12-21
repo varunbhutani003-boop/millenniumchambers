@@ -4,7 +4,7 @@
 
 Every business in Gurugram that collects personal data through an app, a website, a CRM or an HR system is a "data fiduciary" under the Digital Personal Data Protection Act, 2023 (DPDP Act). The DPDP Rules, 2025 were notified in November 2025 and bring the main obligations into force in stages, with the core duties on consent, notices, security and breach reporting applying from May 2027. Millennium Chambers, the practice of Advocate Varun Bhutani at 325H, Sector 38, Gurugram, advises startups and companies on getting compliant, working with a technology partner where data flows need to be mapped and changed.
 
-Varun is an Associated Advisor to Forvis Mazars on DPDP Act engagements, reviewing client contracts and documents against the Act and the Rules and giving legal opinions. He has also worked on ISO 27001 implementation in organisations including an RBI-regulated NBFC, with technology companies on compliance and evidence collection, and with entities governed by the GDPR.
+Varun is an Associated Advisor to Forvis Mazars on DPDP Act engagements, reviewing client contracts and documents against the Act and the Rules and giving legal opinions. He has also worked on ISO 27001 implementation in organisations including an RBI-regulated NBFC, with technology companies on compliance and evidence collection, and with entities governed by the GDPR. His column on the Act, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders), was published in Bar & Bench on 21 December 2026.
 
 ### What the DPDP Act requires of a business
 
@@ -47,6 +47,8 @@ No. A policy is one document. The Act requires working consent, security, breach
 ### Related pages
 
 [DPDP Act compliance for startups: the full guide](/dpdp-act-compliance-startups-india)
+
+[DPDP website checklist for founders](/dpdp-website-checklist-founders)
 
 [Startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) | [Legal retainer for startups](/legal-retainer-outside-counsel-startups) | [Contract drafting and review](/contract-drafting-lawyer-gurgaon)
 

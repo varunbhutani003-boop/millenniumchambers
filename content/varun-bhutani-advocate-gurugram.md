@@ -24,7 +24,7 @@ Startup and venture-capital transactions, founders' and shareholders' agreements
 
 ### Focus: data protection for startups
 
-Varun is an Associated Advisor to Forvis Mazars on DPDP Act engagements, where he works on contract reviews, consent and privacy notices, gap assessments and legal opinions for the firm's clients. Through Millennium Chambers he also advises startups on India's Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025, including privacy notices, consent flows, vendor contracts and breach-response planning ahead of the core obligations that apply from 13 May 2027. Read his guide: [DPDP Act compliance for startups in India](/dpdp-act-compliance-startups-india).
+Varun is an Associated Advisor to Forvis Mazars on DPDP Act engagements, where he works on contract reviews, consent and privacy notices, gap assessments and legal opinions for the firm's clients. Through Millennium Chambers he also advises startups on India's Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025, including privacy notices, consent flows, vendor contracts and breach-response planning ahead of the core obligations that apply from 13 May 2027. He wrote on the subject in Bar & Bench in December 2026: [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders). Read his guide, [DPDP Act compliance for startups in India](/dpdp-act-compliance-startups-india), and his [DPDP website checklist for founders](/dpdp-website-checklist-founders).
 
 ### Focus: fundraising and investment documents
 
@@ -79,6 +79,8 @@ Varun regularly visits law schools in Delhi NCR as a guest speaker and moot cour
 
 ### Media and public engagements
 
+**Column in Bar & Bench (21 December 2026):** [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders). Drawing on a reading of the public legal pages of more than 300 Indian business websites, the column looks at how far they meet the privacy rules of 2011 and what a small company should do before the DPDP Act's main duties apply on 13 May 2027.
+
 Interviewed on camera by ET LegalWorld, The Economic Times' platform for the legal community, on startup law and in-house legal practice.
 
 <div class="gallery">
@@ -114,6 +116,10 @@ He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A.
 
 ### Find Varun Bhutani online
 
+- Column: [DPDP is not a paper tiger: A candid note to founders (Bar & Bench)](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders)
+
+- Bar & Bench author page: [Varun Bhutani](https://www.barandbench.com/author/varun-bhutani)
+
 - Video interview: [Digital scams, the 1930 helpline and RBI refund rules (Creator IRL podcast, YouTube)](https://www.youtube.com/watch?v=9z-4HXI7N98)
 
 - Interview: [When Courtroom Strategy Meets Startup Innovation: The Journey of a Legal Leader (SuperLawyer)](https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani)
@@ -140,6 +146,6 @@ He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A.
 
 ### Guides by Varun Bhutani on this site
 
-[ESOPs for startups in India](/esop-startups-india-legal-guide) · [India's Labour Codes: a startup guide](/labour-codes-startups-india-guide) · [Trademark registration for startups](/trademark-registration-startups-india) · [Practice areas](/startup-corporate-law-practice-areas-gurugram) · [Startup Insights](/startup-insights) · [Founders' agreements for startups](/founders-agreement-startups-india) · [DPDP Act compliance for startups](/dpdp-act-compliance-startups-india) · [Term sheets for startups](/term-sheet-startups-india) · [MSME payment recovery under the MSMED Act](/msme-delayed-payment-recovery-msmed-act) · [How to reply to a legal notice](/reply-to-legal-notice-gurugram) · [Non-compete clauses in India](/non-compete-clause-india-section-27-startups) · [Cheque bounce under Section 138](/cheque-bounce-section-138-guide-businesses) · [Licences in the first 90 days](/licences-gurugram-startup-first-90-days) · [MCA filings after incorporation](/mca-filings-after-company-incorporation-india) · [FSSAI registration limits](/fssai-registration-licence-2026-turnover-limits) · [HRERA matters in Gurugram](/hrera-advocate-gurugram) · [POSH external member and training](/posh-external-member-internal-committee)
+[ESOPs for startups in India](/esop-startups-india-legal-guide) · [India's Labour Codes: a startup guide](/labour-codes-startups-india-guide) · [Trademark registration for startups](/trademark-registration-startups-india) · [Practice areas](/startup-corporate-law-practice-areas-gurugram) · [Startup Insights](/startup-insights) · [Founders' agreements for startups](/founders-agreement-startups-india) · [DPDP Act compliance for startups](/dpdp-act-compliance-startups-india) · [DPDP website checklist](/dpdp-website-checklist-founders) · [Term sheets for startups](/term-sheet-startups-india) · [MSME payment recovery under the MSMED Act](/msme-delayed-payment-recovery-msmed-act) · [How to reply to a legal notice](/reply-to-legal-notice-gurugram) · [Non-compete clauses in India](/non-compete-clause-india-section-27-startups) · [Cheque bounce under Section 138](/cheque-bounce-section-138-guide-businesses) · [Licences in the first 90 days](/licences-gurugram-startup-first-90-days) · [MCA filings after incorporation](/mca-filings-after-company-incorporation-india) · [FSSAI registration limits](/fssai-registration-licence-2026-turnover-limits) · [HRERA matters in Gurugram](/hrera-advocate-gurugram) · [POSH external member and training](/posh-external-member-internal-committee)
 
 This page is for information only and is not an advertisement or solicitation, in line with the Bar Council of India Rules.
