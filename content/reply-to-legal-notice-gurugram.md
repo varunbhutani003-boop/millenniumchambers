@@ -63,7 +63,7 @@ Replies are commonly sent through an advocate, but a party may also reply on its
 
 ### Related reading
 
-[Debt recovery lawyer in Gurgaon](/debt-recovery-lawyer-gurgaon) · [MSME payment recovery under the MSMED Act](/msme-delayed-payment-recovery-msmed-act) · [Startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) · [About Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
+[How to send a legal notice for recovery of money](/send-legal-notice-recovery-of-money-india) · [Debt recovery lawyer in Gurgaon](/debt-recovery-lawyer-gurgaon) · [MSME payment recovery under the MSMED Act](/msme-delayed-payment-recovery-msmed-act) · [Startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) · [About Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
 
 This page is general information about Indian law as of November 2026, written by Advocate Varun Bhutani of Millennium Chambers, Gurugram. It is not legal advice and is not an advertisement or solicitation, in line with the Bar Council of India Rules.
 

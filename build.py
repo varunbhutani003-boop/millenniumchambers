@@ -84,6 +84,10 @@ GUIDES = [
     ("licences-gurugram-startup-first-90-days", "Licences in the first 90 days", "The order of registrations for a new Gurugram startup."),
     ("mca-filings-after-company-incorporation-india", "MCA filings after incorporation", "INC-20A, AOC-4, MGT-7A and what a small company can file itself."),
     ("fssai-registration-licence-2026-turnover-limits", "FSSAI: the 2026 limits", "Registration up to Rs 1.5 crore turnover from 1 April 2026."),
+    ("send-legal-notice-recovery-of-money-india", "Sending a legal notice for money", "When a notice is compulsory, what it contains and how to send it."),
+    ("salary-not-paid-full-and-final-settlement-india", "Unpaid salary and full and final", "The two-working-day rule and how to claim unpaid wages."),
+    ("consumer-complaint-ecommerce-insurance-company", "Complaints against online sellers and insurers", "Grievance officer, helpline, ombudsman and consumer commission."),
+    ("cyber-fraud-complaint-1930-bank-refund", "Cyber fraud and bank refunds", "The 1930 helpline and the RBI rules changing on 1 January 2027."),
 ]
 
 BCI_SHORT = ("As per Bar Council of India rules, this website is for information only and is not a "

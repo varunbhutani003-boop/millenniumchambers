@@ -42,6 +42,6 @@ The Labour Codes set timelines for paying wages due on separation. Delays are a 
 **Do startups need a POSH Internal Committee?**
 Every employer with 10 or more employees must constitute an Internal Committee with an external member, and have a written policy.
 
-Related: [Labour Codes guide](/labour-codes-startups-india-guide) | [replying to a legal notice](/reply-to-legal-notice-gurugram) | [legal retainer for startups](/legal-retainer-outside-counsel-startups)
+Related: [unpaid salary and full and final settlement](/salary-not-paid-full-and-final-settlement-india) | [Labour Codes guide](/labour-codes-startups-india-guide) | [replying to a legal notice](/reply-to-legal-notice-gurugram) | [legal retainer for startups](/legal-retainer-outside-counsel-startups)
 
 Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.
