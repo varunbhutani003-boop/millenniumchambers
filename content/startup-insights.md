@@ -4,6 +4,8 @@
 
 Each issue covers the Indian startup funding rounds of the week and the regulatory changes founders should know, with the legal angle explained. Every issue has its own page.
 
+- **[DPIIT revises the startup credit guarantee scheme; RBI issues AI guidance for lenders and fintechs](/startup-insights/2026-12-21)** (21 December 2026). DPIIT's revised Credit Guarantee Scheme for Startups keeps the ₹20 Cr cap; RBI issues AI guidance for lenders and fintechs; startups raised about US$730 Mn in two weeks.
+
 - **[RBI lifts the repo rate to 6%; startups raise US$219 Mn in a week](/startup-insights/2026-12-08)** (8 December 2026). RBI raised the repo rate by 50 basis points to 6.00% on 4 December 2026, and Indian startups raised about US$219 Mn across 18 deals. What founders with repo-linked loans should check.
 
 - **[November funding closes at US$857 Mn; MCA's draft CSR amendments open for comment](/startup-insights/2026-12-03)** (3 December 2026). Indian startups raised about US$857 Mn across 73 disclosed deals in November 2026. MCA's draft CSR amendments are open for comment until 11 December 2026.
