@@ -47,3 +47,7 @@ Each issue is its own page. To add one:
 ## Bar & Bench column picture
 
 The picture beside the column on the home page and the articles page belongs to Bar & Bench. It is loaded from their server with credit and a link (`column_figure()` in `build.py`); do not copy the file into this repo. In a content file, `{{bar-and-bench-column-image}}` on its own line inserts it.
+
+## Visit counting
+
+Google Analytics (G-3J7MX1NHP5) runs under consent mode, so a visitor appears in reports only after allowing analytics cookies. `build.py` sends `contact_whatsapp`, `contact_call` and `contact_form` events, which are key events in Analytics. Opening the site once with `?mc-visits=off` stops counting that browser; `?mc-visits=on` starts it again.

@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
-try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-a.t<2592e6){document.documentElement.className+=" agreed";if(a.stats)gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}</script>
+try{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()-a.t<2592e6){document.documentElement.className+=" agreed";if(a.stats)gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}
+(function(){var q=/[?&]mc-visits=(on|off)(?:&|$)/.exec(location.search),k="mc_no_count";try{if(q){if(q[1]==='off')localStorage.setItem(k,"1");else localStorage.removeItem(k);}if(localStorage.getItem(k))window['ga-disable-G-3J7MX1NHP5']=true;}catch(e){q=null;}
+if(q)document.addEventListener('DOMContentLoaded',function(){var d=document.createElement('p');d.setAttribute('role','status');d.style.cssText='position:fixed;top:0;left:0;right:0;z-index:9999;margin:0;padding:14px;background:#111;color:#fff;text-align:center';d.textContent=q[1]==='off'?'Visits from this browser will not be counted.':'Visits from this browser will be counted again.';document.body.appendChild(d);setTimeout(function(){d.remove();},8000);});})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>NBFC &amp; Fintech Lawyer in Gurgaon | RBI Compliance, Lending</title>
@@ -462,12 +464,13 @@ if(r&&!rm){var w=r.dataset.words.split('|'),k=0;setInterval(function(){r.classLi
 })();
 function mcHelp(o){var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}
 document.addEventListener('change',function(e){if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(h.indexOf('https://wa.me/919217648824')===0)gtag('event','contact_whatsapp');else if(h.indexOf('tel:')===0)gtag('event','contact_call');});
 function mcSend(e){e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');
 var sub=t.options[t.selectedIndex].text+' - website query from '+n;
 function fallback(){location.href='mailto:'+t.value+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(m+'\n\n'+n+' ('+c+')');}
 btn.disabled=true;btn.textContent='Sending...';
 fetch('https://formsubmit.co/ajax/'+t.value,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:sub,name:n,contact:c,message:m,page:location.href,_template:'table',_captcha:'false'})})
-.then(function(r){return r.json();}).then(function(d){if(d&&(d.success===true||d.success==='true')){st.textContent='Thank you. Your message has been sent and we will reply shortly.';e.target.reset();btn.textContent='Sent';}else{fallback();btn.disabled=false;btn.textContent='Send';}})
+.then(function(r){return r.json();}).then(function(d){if(d&&(d.success===true||d.success==='true')){st.textContent='Thank you. Your message has been sent and we will reply shortly.';e.target.reset();btn.textContent='Sent';gtag('event','contact_form');}else{fallback();btn.disabled=false;btn.textContent='Send';}})
 .catch(function(){fallback();btn.disabled=false;btn.textContent='Send';});return false;}
 </script>
 <script>

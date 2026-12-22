@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 20 November 2026
+Last updated: 22 December 2026
 
 This Privacy Policy explains how Millennium Chambers, the legal practice of Advocate Varun Bhutani at 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 ("we", "us"), collects, uses and protects personal data through [www.millenniumchambers.in](https://www.millenniumchambers.in). It is written in line with the Digital Personal Data Protection Act, 2023, the Digital Personal Data Protection Rules, 2025, the Information Technology Act, 2000 and the rules made under it.
 
@@ -13,7 +13,7 @@ You can browse this website without giving us any personal data. We collect only
 | Name, email address or phone number, and the text of your question | The "Need help?" form, or an email or WhatsApp message you send us | To reply to your query and carry out a conflict check before any engagement |
 | CV and covering note | Internship or job applications sent to our email | To assess your application |
 | Billing contact details | Invoice-related emails | To issue and follow up invoices |
-| Visit statistics (pages viewed, approximate region, device and browser type) | Google Analytics, only if you turn on analytics cookies | To understand which pages are useful |
+| Visit statistics (pages viewed, approximate region, device and browser type, and whether the WhatsApp, call or query form option was used, but not what you write) | Google Analytics, only if you turn on analytics cookies | To understand which pages are useful |
 | IP address and browser type in server logs | Our website host, GitHub Pages | Security and keeping the site running |
 
 We do not ask for, and ask you not to send, confidential case details, identity documents or financial account information through this website.
