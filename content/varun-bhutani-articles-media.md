@@ -6,6 +6,8 @@ Varun Bhutani is an advocate in Gurugram and the Managing Advocate of Millennium
 
 ## Column in Bar & Bench: DPDP is not a paper tiger
 
+{{bar-and-bench-column-image}}
+
 **Published:** 21 December 2026, Bar & Bench (Columns)
 
 **Read the column:** [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders)

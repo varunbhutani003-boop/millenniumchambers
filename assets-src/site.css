@@ -323,3 +323,13 @@ figure.poster img{border:1px solid var(--line);box-shadow:0 12px 28px rgba(0,0,0
 @media(max-width:900px){.quotes{grid-template-columns:1fr}}
 
 @media (min-width:1080px){.brand{white-space:nowrap;font-size:18px;gap:9px}#nav{gap:0;flex-wrap:nowrap}#nav a{font-size:14.5px;padding:8px 7px;white-space:nowrap}#nav a::after{left:7px;right:7px}}
+
+/* Bar & Bench column with its picture */
+.column-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px;align-items:center}
+.column-photo{margin:0}
+.column-photo a{display:block;overflow:hidden;border:1px solid var(--line);border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.12)}
+.column-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.column-photo figcaption{font-size:.85rem;color:var(--muted,#555);margin-top:8px}
+.prose .column-photo{max-width:560px;margin:14px 0 24px}
+@media(max-width:760px){.column-feature{grid-template-columns:1fr;gap:22px}}
+figure.wide img,figure.portrait img,figure.poster img{height:auto}

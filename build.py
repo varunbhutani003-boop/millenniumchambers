@@ -24,10 +24,9 @@ LASTMOD_NEW = {}
 PAGES = {}
 
 
-def page_date(slug, meta=None):
+def page_date(slug, meta=None, src=""):
     """Real last-modified date of a page: changes only when its content or metadata changes."""
     import hashlib
-    src = ""
     p = os.path.join(ROOT, "content", (slug or "index") + ".md")
     if os.path.exists(p):
         src = open(p).read()
@@ -36,6 +35,26 @@ def page_date(slug, meta=None):
     date = old["date"] if old and old.get("hash") == h else TODAY
     LASTMOD_NEW[slug or "/"] = {"hash": h, "date": date}
     return date
+
+def img_size(src):
+    """(width, height) of an image under docs/, read from the JPEG or WebP header; None if unknown."""
+    try:
+        d = open(os.path.join(OUT, src.lstrip("/")), "rb").read()
+    except OSError:
+        return None
+    if d[:4] == b"RIFF" and d[12:16] == b"VP8 ":
+        return int.from_bytes(d[26:28], "little") & 0x3FFF, int.from_bytes(d[28:30], "little") & 0x3FFF
+    if d[:4] == b"RIFF" and d[12:16] == b"VP8X":
+        return int.from_bytes(d[24:27], "little") + 1, int.from_bytes(d[27:30], "little") + 1
+    if d[:4] == b"RIFF" and d[12:16] == b"VP8L":
+        n = int.from_bytes(d[21:25], "little")
+        return (n & 0x3FFF) + 1, (n >> 14 & 0x3FFF) + 1
+    i = 2
+    while d[:2] == b"\xff\xd8" and i + 9 < len(d):
+        if d[i + 1] in (0xC0, 0xC1, 0xC2):
+            return int.from_bytes(d[i + 7:i + 9], "big"), int.from_bytes(d[i + 5:i + 7], "big")
+        i += 2 + int.from_bytes(d[i + 2:i + 4], "big")
+    return None
 
 def rebase(h):
     if not BASE:
@@ -215,9 +234,23 @@ def org_schema():
 BNB_COLUMN = "https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders"
 BNB_TITLE = "DPDP is not a paper tiger: A candid note to founders"
 
+# Bar & Bench's own picture for the column: shown from their server, credited and linked, never copied into this site.
+BNB_IMG = "https://cf-images.assettype.com/barandbench/2026-11-26/l7f98bsa/ViewPoint-MIddle-Single-Image-543copy.jpg?w={w}&h={h}&auto=format%2Ccompress&fit=max"
+BNB_ALT = "A sign reading Why DPDP Now?, the picture published with Advocate Varun Bhutani's Bar & Bench column, DPDP is not a paper tiger"
+
+def column_figure():
+    small, large = esc(BNB_IMG.format(w=640, h=360)), esc(BNB_IMG.format(w=1200, h=675))
+    return (f'<figure class="column-photo"><a href="{BNB_COLUMN}" rel="noopener"><img src="{small}" srcset="{small} 640w, {large} 1200w" '
+            f'sizes="(max-width: 760px) 92vw, 520px" alt="{esc(BNB_ALT)}" width="1200" height="675" loading="lazy" decoding="async"></a>'
+            f'<figcaption>Image: Bar &amp; Bench</figcaption></figure>')
+
 def column_schema():
     """Varun Bhutani's column published by Bar & Bench, linked to him as author."""
     return {"@type": "Article", "@id": BNB_COLUMN + "#article", "headline": BNB_TITLE, "url": BNB_COLUMN,
+            "description": "Most business websites reviewed have not yet met the privacy rules of 2011. What founders should do before the DPDP Act's main duties apply on 13 May 2027.",
+            "image": BNB_IMG.format(w=1200, h=675), "articleSection": "Columns",
+            "about": [{"@type": "Legislation", "name": "Digital Personal Data Protection Act, 2023"},
+                      {"@type": "Legislation", "name": "Digital Personal Data Protection Rules, 2025"}],
             "datePublished": "2026-12-21", "inLanguage": "en-IN",
             "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
             "publisher": {"@type": "Organization", "name": "Bar and Bench", "url": "https://www.barandbench.com"}}
@@ -259,9 +292,9 @@ def person_schema():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "11"
+CSS_VER = "12"
 
-def page(slug, title, description, body, h1, *, schema_extra=None, image=None, lead=None, crumbs=True, kind="page", lang="en"):
+def page(slug, title, description, body, h1, *, schema_extra=None, image=None, image_alt=None, lead=None, crumbs=True, kind="page", lang="en"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
     graph = [org_schema()]
     if schema_extra:
@@ -275,6 +308,9 @@ def page(slug, title, description, body, h1, *, schema_extra=None, image=None, l
         f'<a href="{h}"{" aria-current=\"page\"" if (h == "/" + slug or (h == "/" and slug == "")) else ""}>{esc(t)}</a>'
         for h, t in NAV)
     og_img = image or (DOMAIN + "/assets/img/og-default.jpg")
+    og_alt = image_alt if image and image_alt else (h1 if image else "Millennium Chambers, Gurugram")
+    og_dim = img_size(og_img[len(DOMAIN):]) if og_img.startswith(DOMAIN) else None
+    og_size = (f'<meta property="og:image:width" content="{og_dim[0]}">\n<meta property="og:image:height" content="{og_dim[1]}">\n') if og_dim else ""
     crumb_html = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> '
                   f'<span>{esc(h1)}</span></nav>') if (crumbs and slug) else ""
     hero = "" if slug == "" else f"""
@@ -304,8 +340,13 @@ try{{var a=JSON.parse(localStorage.getItem("mc_agree")||"null");if(a&&Date.now()
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="{'hi_IN' if lang == 'hi' else 'en_IN'}">
-{f'<meta property="og:image" content="{esc(og_img)}">' if og_img else ''}
+<meta property="og:image" content="{esc(og_img)}">
+{og_size}<meta property="og:image:alt" content="{esc(og_alt)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(description)}">
+<meta name="twitter:image" content="{esc(og_img)}">
+<meta name="twitter:image:alt" content="{esc(og_alt)}">
 <meta name="theme-color" content="#1c1d1f">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -526,11 +567,13 @@ def build_inner(slug, meta):
     figure = ""
     if img:
         cls = {"person": "portrait", "event": "poster"}.get(meta.get("type"), "wide")
+        dim = img_size(img)
+        size = f'width="{dim[0]}" height="{dim[1]}" ' if dim else ""
         figure = (f'<figure class="{cls}"><img src="{esc(img)}" alt="{esc(meta.get("image_alt", h1))}" '
-                  f'loading="eager" referrerpolicy="no-referrer">'
+                  f'{size}loading="eager" fetchpriority="high" referrerpolicy="no-referrer">'
                   + (f'<span class="photo-tag">{esc(meta["image_tag"])}</span>' if meta.get("image_tag") else "")
                   + '</figure>')
-    article = render_md(body_md)
+    article = render_md(body_md).replace("<p>{{bar-and-bench-column-image}}</p>", column_figure())
     if slug not in NO_FOLD:
         article = fold_sections(article)
     pdate = page_date(slug, meta)
@@ -608,7 +651,12 @@ def build_inner(slug, meta):
 </aside>
 </div>
 {f'<div class="wrap">{related}</div>' if related else ''}"""
-    html_out = page(slug, meta["title"], meta["description"], body, h1, schema_extra=extra, image=img_abs, kind=kind, lang=meta.get("lang", "en"))
+    html_out = page(slug, meta["title"], meta["description"], body, h1, schema_extra=extra, image=img_abs, image_alt=meta.get("image_alt"), kind=kind, lang=meta.get("lang", "en"))
+    if kind == "article":
+        dates = f'<meta property="article:modified_time" content="{pdate}">\n<meta property="article:author" content="{DOMAIN}/varun-bhutani-advocate-gurugram">\n'
+        if meta.get("date"):
+            dates = f'<meta property="article:published_time" content="{meta["date"]}">\n' + dates
+        html_out = html_out.replace("</head>", dates + "</head>", 1)
     alt = meta.get("alt_lang")
     if alt:
         me = "hi-IN" if meta.get("lang") == "hi" else "en-IN"
@@ -684,11 +732,14 @@ def build_home():
 </section>
 
 <section class="band alt" aria-labelledby="col" style="padding:40px 0">
-  <div class="wrap">
+  <div class="wrap column-feature">
+   {column_figure()}
+   <div>
     <p class="eyebrow">Column in Bar &amp; Bench · 21 December 2026</p>
     <h2 id="col"><a href="{BNB_COLUMN}" rel="noopener">{BNB_TITLE}</a></h2>
     <p>Advocate Varun Bhutani on what a review of more than 300 Indian business websites showed, and what small companies should do before the data protection law applies on 13 May 2027.</p>
     <p><a class="more" href="{BNB_COLUMN}" rel="noopener">Read the column in Bar &amp; Bench</a> · <a class="more" href="/varun-bhutani-articles-media">All articles and interviews</a></p>
+   </div>
   </div>
 </section>
 
@@ -803,6 +854,7 @@ def build_home():
   </div>
 </section>
 """
+    page_date("", src=body)  # the home page has no content file, so its sitemap date follows its rendered text
     write("", page("", title, desc, body, "Home", schema_extra=[person_schema(), column_schema(), faq_schema,
                    {"@type": "WebSite", "@id": DOMAIN + "/#site", "url": DOMAIN + "/", "name": "Millennium Chambers",
                     "publisher": {"@id": DOMAIN + "/#firm"}, "inLanguage": "en-IN"}], crumbs=False))

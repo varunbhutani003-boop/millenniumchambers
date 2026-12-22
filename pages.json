@@ -144,7 +144,7 @@
   },
   "esop-startups-india-legal-guide": {
     "title": "ESOP Rules for Startups in India: Rule 12, Vesting & Tax",
-    "description": "ESOP rules for private companies in India: Section 62(1)(b) and Rule 12, who can receive options, the one-year minimum vesting, and how employees are taxed on exercise and sale.",
+    "description": "ESOP rules for private companies in India: Section 62(1)(b) and Rule 12, who can receive options, one-year minimum vesting, and tax on exercise and sale.",
     "type": "article",
     "image": "/assets/img/team-at-work.webp",
     "image_alt": "A team working at laptops in an office",
@@ -274,7 +274,7 @@
   },
   "fssai-registration-licence-2026-turnover-limits": {
     "title": "FSSAI Turnover Limit 2026: Registration vs State vs Central",
-    "description": "FSSAI turnover limits from 1 April 2026: registration up to Rs 1.5 crore, State Licence up to Rs 50 crore, Central Licence above that. The Rs 100 registration fee and next steps.",
+    "description": "FSSAI turnover limits from 1 April 2026: registration up to Rs 1.5 crore, State Licence up to Rs 50 crore, Central Licence above that. Fees and next steps.",
     "type": "article",
     "image": "/assets/img/spice-market.webp",
     "image_alt": "A spice stall in a Delhi market",
@@ -285,7 +285,7 @@
   },
   "mca-filings-after-company-incorporation-india": {
     "title": "MCA Filings Explained: Forms, Due Dates & What to Self-File",
-    "description": "MCA filings are the forms a company files with the Ministry of Corporate Affairs: INC-20A in 180 days, ADT-1, yearly AOC-4 and MGT-7A, DIR-3 KYC, and which you can self-file.",
+    "description": "The forms a company files with the MCA: INC-20A in 180 days, ADT-1, yearly AOC-4 and MGT-7A, DIR-3 KYC, and which of them you can self-file.",
     "type": "article",
     "image": "/assets/img/desk-filings.webp",
     "image_alt": "A laptop on a desk ready for online filings",
@@ -350,7 +350,7 @@
   },
   "non-compete-clause-india-section-27-startups": {
     "title": "Is a Non-Compete Valid in India After Resignation? Section 27",
-    "description": "Under Section 27 of the Contract Act, a non-compete after employment ends is generally void in India, while restraints during employment hold. What startups can enforce instead.",
+    "description": "Under Section 27 of the Contract Act, a non-compete after employment ends is generally void in India. What startups can enforce instead.",
     "type": "article",
     "faq": true,
     "image": "/assets/img/employees-at-desks.webp",
@@ -439,7 +439,7 @@
   },
   "consumer-court-gurgaon-complaint": {
     "title": "How to File a Consumer Court Complaint Online: Gurgaon Guide",
-    "description": "File a consumer court complaint online on e-Jagriti, step by step: no fee up to Rs 5 lakh, the two-year time limit, documents needed and where the Gurugram commission sits.",
+    "description": "File a consumer court complaint online on e-Jagriti: no fee up to Rs 5 lakh, two-year time limit, documents needed and where the Gurugram commission sits.",
     "type": "page",
     "faq": true,
     "image": "/assets/img/scales-of-justice.webp",
@@ -577,7 +577,7 @@
   },
   "startup-insights/2026-12-08": {
     "title": "RBI Repo Rate at 6%; $219 Mn Raised | Startup Insights",
-    "description": "RBI raised the repo rate by 50 basis points to 6.00% on 4 December 2026, and Indian startups raised about US$219 Mn across 18 deals. What founders with repo-linked loans should check.",
+    "description": "RBI raised the repo rate by 50 basis points to 6.00% on 4 December 2026. What founders with repo-linked loans should check, and the week's funding rounds.",
     "type": "article",
     "date": "2026-12-08"
   },
@@ -589,49 +589,49 @@
   },
   "startup-insights/2026-11-28": {
     "title": "DPDP Consent Manager Registration Opens | Startup Insights",
-    "description": "Consent Manager registration under the DPDP framework is open from November 2026. Nothing new applies to an ordinary startup yet; what the step covers and what comes next.",
+    "description": "Consent Manager registration under the DPDP framework is open from November 2026. Nothing new applies to an ordinary startup yet; what comes next.",
     "type": "article",
     "date": "2026-11-28"
   },
   "startup-insights/2026-11-11": {
     "title": "SEBI Online KYC From Abroad for NRIs | Startup Insights",
-    "description": "SEBI's online KYC from abroad for NRIs, OCIs and foreign nationals takes effect on 3 December 2026; CERT-In's advisory on AI-driven attacks on payment APIs; Kissht and Arka Fincap rounds.",
+    "description": "SEBI's online KYC from abroad for NRIs, OCIs and foreign nationals takes effect on 3 December 2026; CERT-In's advisory on attacks on payment APIs.",
     "type": "article",
     "date": "2026-11-11"
   },
   "startup-insights/2026-11-10": {
     "title": "FEMA Export Reporting Eased for Services | Startup Insights",
-    "description": "RBI's November 2026 FEMA amendment lightens export reporting for service exporters, and new Master Directions set cyber resilience rules for non-bank payment operators.",
+    "description": "RBI's November 2026 FEMA amendment lightens export reporting for service exporters; new cyber resilience rules for non-bank payment operators.",
     "type": "article",
     "date": "2026-11-10"
   },
   "startup-insights/2026-11-08": {
     "title": "GST E-Invoicing on Reverse Charge, Jan 2027 | Startup Insights",
-    "description": "From 1 January 2027, GST e-invoicing covers reverse-charge self-invoices and imports of services. SEBI has also set up a Working Group to review the Innovators Growth Platform.",
+    "description": "From 1 January 2027, GST e-invoicing covers reverse-charge self-invoices and imports of services. SEBI to review the Innovators Growth Platform.",
     "type": "article",
     "date": "2026-11-08"
   },
   "startup-insights/2026-11-07": {
     "title": "Gurugram 50% Work From Home Order | Startup Insights",
-    "description": "Gurugram's 50% work-from-home and construction curbs ran from 5 to 20 November 2026, and MCA widened the overseas listing rules on 3 November 2026. What Gurugram teams should record.",
+    "description": "Gurugram's 50% work-from-home and construction curbs ran from 5 to 20 November 2026. What teams should record, and MCA's wider overseas listing rules.",
     "type": "article",
     "date": "2026-11-07"
   },
   "startup-insights/2026-11-06": {
-    "title": "SEBI Accredited Investor Changes; GST Rule 14B | Startup Insights",
-    "description": "SEBI's 5 November 2026 circular revises the Accredited Investor framework, and GST Rule 14B registration for e-commerce sellers is in force from 1 November 2026.",
+    "title": "SEBI Accredited Investors; GST Rule 14B | Startup Insights",
+    "description": "SEBI's 5 November 2026 circular revises the Accredited Investor framework; GST Rule 14B registration for e-commerce sellers in force from 1 November 2026.",
     "type": "article",
     "date": "2026-11-06"
   },
   "startup-insights/2026-11-02": {
     "title": "DPDP Consent Managers; FEMA Compounding | Startup Insights",
-    "description": "Consent Manager registration under the DPDP Rules opens on 13 November 2026, and RBI has shifted FEMA compounding for overseas investment and borrowing contraventions to Regional Offices.",
+    "description": "Consent Manager registration under the DPDP Rules opens on 13 November 2026, and RBI shifts some FEMA compounding to its Regional Offices.",
     "type": "article",
     "date": "2026-11-02"
   },
   "startup-insights/2026-10-30": {
     "title": "MCA Extends FY 2025-26 Filing Deadlines | Startup Insights",
-    "description": "MCA's General Circular No. 05/2026 extends the FY 2025-26 annual filing windows, and the first provisions of the MSMED (Amendment) Act, 2026 are in force from 15 October 2026.",
+    "description": "MCA's General Circular No. 05/2026 extends the FY 2025-26 annual filing windows; first MSMED (Amendment) Act, 2026 provisions in force from 15 October 2026.",
     "type": "article",
     "date": "2026-10-30"
   },
@@ -650,7 +650,7 @@
   },
   "salary-not-paid-full-and-final-settlement-india": {
     "title": "Salary Not Paid or Full and Final Delayed? The 2-Day Rule",
-    "description": "Under the Code on Wages, wages on resignation or termination are due within two working days. What full and final covers, and how to claim unpaid salary within three years.",
+    "description": "Under the Code on Wages, wages on resignation or termination are due within two working days. How to claim unpaid salary within three years.",
     "type": "article",
     "faq": true,
     "image": "/assets/img/employees-at-desks.webp",
@@ -663,7 +663,7 @@
   },
   "consumer-complaint-ecommerce-insurance-company": {
     "title": "Consumer Complaint Against Online Shopping or Insurance Company",
-    "description": "How to complain against an e-commerce platform or insurer: the grievance officer's 48-hour and one-month duty, helpline 1915, the Insurance Ombudsman and the consumer commission.",
+    "description": "How to complain against an e-commerce platform or insurer: the grievance officer, helpline 1915, the Insurance Ombudsman and the consumer commission.",
     "type": "article",
     "faq": true,
     "image": "/assets/img/mobile-payment.webp",
@@ -676,7 +676,7 @@
   },
   "cyber-fraud-complaint-1930-bank-refund": {
     "title": "Cyber Fraud Complaint: 1930 Helpline & Bank Refund Rules",
-    "description": "What to do after an online payment fraud: call 1930, report on cybercrime.gov.in, and the RBI rules on when the bank must refund, including the changes from 1 January 2027.",
+    "description": "After an online payment fraud: call 1930, report on cybercrime.gov.in, and the RBI rules on when the bank must refund, including changes from 1 January 2027.",
     "type": "article",
     "faq": true,
     "image": "/assets/img/padlock-keyboard.webp",
@@ -689,7 +689,7 @@
   },
   "startup-insights/2026-12-21": {
     "title": "Credit Guarantee Scheme Revised; RBI on AI | Startup Insights",
-    "description": "DPIIT's revised Credit Guarantee Scheme for Startups keeps the ₹20 Cr cap; RBI issues AI guidance for lenders and fintechs; startups raised about US$730 Mn in two weeks.",
+    "description": "DPIIT's revised Credit Guarantee Scheme for Startups keeps the ₹20 Cr cap; RBI issues AI guidance for lenders and fintechs; two weeks of funding rounds.",
     "type": "article",
     "date": "2026-12-21"
   },

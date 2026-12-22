@@ -43,3 +43,7 @@ Each issue is its own page. To add one:
 - `cash-in-hand.webp` (cheque-bounce-section-138-guide-businesses): Dileesh Kumar
 - `employees-at-desks.webp` (non-compete-clause-india-section-27-startups): Israel Andrade
 - `workplace-training.webp` (posh-external-member-internal-committee): Smartworks Coworking
+
+## Bar & Bench column picture
+
+The picture beside the column on the home page and the articles page belongs to Bar & Bench. It is loaded from their server with credit and a link (`column_figure()` in `build.py`); do not copy the file into this repo. In a content file, `{{bar-and-bench-column-image}}` on its own line inserts it.
