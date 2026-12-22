@@ -275,6 +275,9 @@ header.site.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.28);background:rgba(21,23
 .marquee:hover .track{animation-play-state:paused}
 .marquee .set{display:flex;flex:none}
 .marquee .set span{white-space:nowrap;color:#d9d6cf;font-family:var(--serif);font-size:17px;padding:0 26px;position:relative}
+.marquee .set a{color:inherit;text-decoration:none}
+.marquee .set a:hover,.marquee .set a:focus-visible{color:var(--gold);text-decoration:underline}
+.marquee:focus-within .track{animation-play-state:paused}
 .marquee .set span::after{content:"";position:absolute;right:-3px;top:50%;width:5px;height:5px;border-radius:50%;background:var(--gold);transform:translateY(-50%)}
 @keyframes mcMarquee{to{transform:translateX(-50%)}}
 .cards a{position:relative;overflow:hidden}

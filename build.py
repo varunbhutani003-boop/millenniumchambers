@@ -598,7 +598,7 @@ def build_inner(slug, meta):
         extra.append(event_schema(slug, img_abs))
         extra.append(person_schema())
     if kind == "person" or meta.get("faq"):
-        faqs = re.findall(r"\*\*(.+?\?)\*\*\s*\n(.+?)(?:\n\n|$)", body_md, flags=re.S)
+        faqs = re.findall(r"\*\*([^*\n]+\?)\*\*\s*\n(.+?)(?:\n\n|$)", body_md, flags=re.S)
         if faqs:
             extra.append({"@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer",
@@ -728,7 +728,7 @@ def build_home():
       <li><strong><span data-count="3">3</span></strong><span>cities: Gurugram, New Delhi, Noida</span></li>
     </ul>
   </div>
-  <div class="marquee"><p class="marquee-label">In the media</p><div class="track"><div class="set"><span>ET LegalWorld</span><span>SuperLawyer</span><span>Bar &amp; Bench</span><span>HR Association of India</span><span>Salaam Namaste 90.4 FM</span><span>Creator IRL Podcast</span></div><div class="set" aria-hidden="true"><span>ET LegalWorld</span><span>SuperLawyer</span><span>Bar &amp; Bench</span><span>HR Association of India</span><span>Salaam Namaste 90.4 FM</span><span>Creator IRL Podcast</span></div></div></div>
+  <div class="marquee"><p class="marquee-label">In the media</p><div class="track"><div class="set"><span><a href="/varun-bhutani-advocate-gurugram#media-and-public-engagements">ET LegalWorld</a></span><span><a href="https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani" rel="noopener">SuperLawyer</a></span><span><a href="{BNB_COLUMN}" rel="noopener">Bar &amp; Bench</a></span><span><a href="https://www.linkedin.com/feed/update/urn:li:share:7434120848267104256/" rel="noopener">HR Association of India</a></span><span><a href="https://www.linkedin.com/posts/varun-bhutani-2862b3158_startuplaw-legalfundamentals-imsdiaopenday-ugcPost-7451224247168860161-v6Og" rel="noopener">Salaam Namaste 90.4 FM</a></span><span><a href="https://www.youtube.com/watch?v=9z-4HXI7N98" rel="noopener">Creator IRL Podcast</a></span></div><div class="set" aria-hidden="true"><span><a href="/varun-bhutani-advocate-gurugram#media-and-public-engagements" tabindex="-1">ET LegalWorld</a></span><span><a href="https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani" rel="noopener" tabindex="-1">SuperLawyer</a></span><span><a href="{BNB_COLUMN}" rel="noopener" tabindex="-1">Bar &amp; Bench</a></span><span><a href="https://www.linkedin.com/feed/update/urn:li:share:7434120848267104256/" rel="noopener" tabindex="-1">HR Association of India</a></span><span><a href="https://www.linkedin.com/posts/varun-bhutani-2862b3158_startuplaw-legalfundamentals-imsdiaopenday-ugcPost-7451224247168860161-v6Og" rel="noopener" tabindex="-1">Salaam Namaste 90.4 FM</a></span><span><a href="https://www.youtube.com/watch?v=9z-4HXI7N98" rel="noopener" tabindex="-1">Creator IRL Podcast</a></span></div></div></div>
 </section>
 
 <section class="band alt" aria-labelledby="col" style="padding:40px 0">
@@ -812,8 +812,9 @@ def build_home():
       <h2 id="md">In the media</h2>
       <p>Advocate Varun Bhutani was interviewed on camera by <strong>ET LegalWorld</strong>, The Economic Times' platform for the legal community, on startup law and in-house legal practice.</p>
       <p>His column on the data protection law, <a href="{BNB_COLUMN}" rel="noopener">{BNB_TITLE}</a>, was published in <strong>Bar &amp; Bench</strong> on 21 December 2026.</p>
-      <p>He has also been interviewed by SuperLawyer, featured by Bar &amp; Bench and the HR Association of India, and has appeared on Salaam Namaste 90.4 FM and the <a href="https://www.youtube.com/watch?v=9z-4HXI7N98" rel="noopener">Creator IRL Podcast</a>, where he spoke on digital scams and how victims can recover money.</p>
+      <p>He has also been interviewed by <a href="https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani" rel="noopener">SuperLawyer</a>, featured by <a href="https://www.barandbench.com/law-firms/corporate/varun-bhutani-joins-yesmadam-as-head-of-legal" rel="noopener">Bar &amp; Bench</a>, <a href="https://hrtoday.in/varun-bhutani-appointed-as-head-of-legal-at-yesmadam/" rel="noopener">HR Today</a> and the <a href="https://www.linkedin.com/feed/update/urn:li:share:7434120848267104256/" rel="noopener">HR Association of India</a>, and has appeared on <a href="https://www.linkedin.com/posts/varun-bhutani-2862b3158_startuplaw-legalfundamentals-imsdiaopenday-ugcPost-7451224247168860161-v6Og" rel="noopener">Salaam Namaste 90.4 FM</a> and the <a href="https://www.youtube.com/watch?v=9z-4HXI7N98" rel="noopener">Creator IRL Podcast</a>, where he spoke on digital scams and how victims can recover money.</p>
       <p><a class="more" href="https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani" rel="noopener">Read the SuperLawyer interview</a></p>
+      <p><a class="more" href="/varun-bhutani-articles-media">All articles, interviews and coverage</a></p>
       <p><a class="more" href="/varun-bhutani-advocate-gurugram#media-and-public-engagements">More photos and engagements</a></p>
     </div>
   </div>

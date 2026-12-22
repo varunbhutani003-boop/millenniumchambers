@@ -28,9 +28,21 @@ All his writing for the publication is on his [Bar & Bench author page](https://
 
 **ET LegalWorld:** an on-camera interview on startup law and in-house legal practice. Photographs are on [Varun Bhutani's profile page](/varun-bhutani-advocate-gurugram).
 
+**Salaam Namaste 90.4 FM (April 2026):** a guest on *Coffee with Corporates*, the community radio show of IMS Noida, alongside his session on startup legal fundamentals at the IMS Design & Innovation Academy Open Day. [Read his post on the session](<https://www.linkedin.com/posts/varun-bhutani-2862b3158_startuplaw-legalfundamentals-imsdiaopenday-ugcPost-7451224247168860161-v6Og>).
+
+## News coverage
+
+**Bar & Bench (27 February 2026):** [Varun Bhutani joins YesMadam as Head of Legal](https://www.barandbench.com/law-firms/corporate/varun-bhutani-joins-yesmadam-as-head-of-legal).
+
+**HR Today (February 2026):** [Varun Bhutani Appointed as Head of Legal at YesMadam](https://hrtoday.in/varun-bhutani-appointed-as-head-of-legal-at-yesmadam/).
+
+**HR Association of India (March 2026):** [Feature on his appointment as Head of Legal at YesMadam](https://www.linkedin.com/feed/update/urn:li:share:7434120848267104256/), on LinkedIn.
+
+These reports date from his earlier in-house role. He now practises from Millennium Chambers.
+
 ## Papers
 
-**Academia.edu:** [The Labour Codes at One Year: What Indian Startups Still Need to Check](https://www.academia.edu/181381452/The_Labour_Codes_at_One_Year_What_Indian_Startups_Still_Need_to_Check).
+**Academia.edu:** [The Labour Codes at One Year: What Indian Startups Still Need to Check](https://www.academia.edu/181381452/The_Labour_Codes_at_One_Year_What_Indian_Startups_Still_Need_to_Check). His papers are listed on his [Academia.edu profile](https://independentresearcher.academia.edu/VarunBhutani).
 
 ## Regular updates
 

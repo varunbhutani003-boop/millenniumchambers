@@ -90,7 +90,7 @@ Interviewed on camera by ET LegalWorld, The Economic Times' platform for the leg
 <figure><img src="/assets/img/et-legalworld-interview-4.webp" alt="Varun Bhutani answering questions from ET LegalWorld" loading="lazy" width="750" height="1000"></figure>
 </div>
 
-Interviewed by SuperLawyer (LawSikho) in "When Courtroom Strategy Meets Startup Innovation — The Journey of a Legal Leader"; featured by Bar & Bench and the HR Association of India; keynote on startup legal fundamentals at IMS Design & Innovation Academy, Noida; moot court judge at Maharishi Law School, MUIT; guest on Salaam Namaste 90.4 FM and the Creator IRL Podcast; guest lecturer at NCR law schools.
+Interviewed by SuperLawyer (LawSikho) in ["When Courtroom Strategy Meets Startup Innovation — The Journey of a Legal Leader"](https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani); featured by [Bar & Bench](https://www.barandbench.com/law-firms/corporate/varun-bhutani-joins-yesmadam-as-head-of-legal), [HR Today](https://hrtoday.in/varun-bhutani-appointed-as-head-of-legal-at-yesmadam/) and the [HR Association of India](https://www.linkedin.com/feed/update/urn:li:share:7434120848267104256/); keynote on startup legal fundamentals at IMS Design & Innovation Academy, Noida; moot court judge at Maharishi Law School, MUIT; guest on [Salaam Namaste 90.4 FM](https://www.linkedin.com/posts/varun-bhutani-2862b3158_startuplaw-legalfundamentals-imsdiaopenday-ugcPost-7451224247168860161-v6Og) and the [Creator IRL Podcast](https://www.youtube.com/watch?v=9z-4HXI7N98); guest lecturer at NCR law schools.
 
 **Video interview on digital scams (Creator IRL, May 2026):** in a 53-minute conversation with Sapna Sinha on the Creator IRL podcast, Varun explains how digital-arrest and WhatsApp frauds work, what a victim should do in the first hours (the 1930 cyber helpline and the National Cyber Crime Reporting Portal), when RBI rules on unauthorised transactions can make a bank refund the loss, escalation to the RBI Ombudsman and free legal aid, and the legal blind spots founders leave at inception. [Watch the episode on YouTube](https://www.youtube.com/watch?v=9z-4HXI7N98).
 
@@ -125,6 +125,12 @@ He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A.
 - Video interview: [Digital scams, the 1930 helpline and RBI refund rules (Creator IRL podcast, YouTube)](https://www.youtube.com/watch?v=9z-4HXI7N98)
 
 - Interview: [When Courtroom Strategy Meets Startup Innovation: The Journey of a Legal Leader (SuperLawyer)](https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani)
+
+- News report: [Varun Bhutani joins YesMadam as Head of Legal (Bar & Bench, February 2026)](https://www.barandbench.com/law-firms/corporate/varun-bhutani-joins-yesmadam-as-head-of-legal)
+
+- News report: [Varun Bhutani Appointed as Head of Legal at YesMadam (HR Today, February 2026)](https://hrtoday.in/varun-bhutani-appointed-as-head-of-legal-at-yesmadam/)
+
+- Papers: [Academia.edu profile](https://independentresearcher.academia.edu/VarunBhutani)
 
 - LinkedIn: [linkedin.com/in/varun-bhutani-2862b3158](https://www.linkedin.com/in/varun-bhutani-2862b3158)
 
