@@ -73,6 +73,7 @@
 - [DPDP Vendor Contracts: What to Put in a Data Processor Agreement](https://www.millenniumchambers.in/dpdp-vendor-contract-data-processor-agreement/): Section 8 of the DPDP Act keeps you liable for your vendors. Ten clauses for a data processor agreement, and what to do when a vendor will not negotiate.
 - [DPDP Act and Employee Data: What Employers Must Do](https://www.millenniumchambers.in/dpdp-act-employee-data-hr/): Employers do not need consent for ordinary HR work under section 7(i) of the DPDP Act. What still needs consent, how long to keep records, and vendors.
 - [Data Breach Under the DPDP Act: What to Do in the First 72 Hours](https://www.millenniumchambers.in/data-breach-72-hours-dpdp-act/): Who to tell after a data breach under the DPDP Act and Rules, what the 72-hour report contains, the CERT-In six-hour duty, and a plan for a small company.
+- [New e-commerce rules from 1 January 2027: what online sellers must change](https://www.millenniumchambers.in/startup-insights/2026-12-22/): From 1 January 2027 online sellers must show the 30-day lowest price with a discount, label sponsored listings and audit dark patterns yearly. What to change.
 
 ## Contact
 
