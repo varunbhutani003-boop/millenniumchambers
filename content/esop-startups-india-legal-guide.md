@@ -38,6 +38,6 @@ In general, the difference between the fair market value of the shares on the da
 
 ## Related reading
 
-[Practice areas: startup and corporate law](/startup-corporate-law-practice-areas-gurugram) · [India's Labour Codes: a startup guide](/labour-codes-startups-india-guide) · [Trademark registration for startups](/trademark-registration-startups-india) · [About Varun Bhutani, Advocate](/varun-bhutani-advocate-gurugram)
+[Startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) · [Corporate lawyer in Gurgaon](/corporate-lawyer-gurgaon) · [Practice areas: startup and corporate law](/startup-corporate-law-practice-areas-gurugram) · [India's Labour Codes: a startup guide](/labour-codes-startups-india-guide) · [Trademark registration for startups](/trademark-registration-startups-india) · [About Varun Bhutani, Advocate](/varun-bhutani-advocate-gurugram)
 
 This page is general information on Indian law as of November 2026. It is not legal or tax advice and is not a solicitation, in line with the Bar Council of India Rules.

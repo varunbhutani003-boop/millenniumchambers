@@ -116,4 +116,6 @@ These are filed on the MCA V3 portal through the company's or a director's own l
 
 - 30 June marked for DPT-3 and, in the applicable year, director KYC.
 
+For changes that need a resolution as well as a form, such as new shares, a change of directors or a shareholder exit, see [corporate lawyer in Gurgaon](/corporate-lawyer-gurgaon).
+
 Related guides: [Business registrations and licences in India](/business-registrations-licences-india) · [Licences a Gurugram startup needs in its first 90 days](/licences-gurugram-startup-first-90-days) · [Founders' agreements for startups](/founders-agreement-startups-india) · [ESOPs for startups in India](/esop-startups-india-legal-guide) · Written by [Varun Bhutani, Advocate, Gurugram](/varun-bhutani-advocate-gurugram)

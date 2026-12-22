@@ -109,6 +109,7 @@ GUIDES = [
     ("does-dpdp-act-apply-small-business-d2c", "Does the DPDP Act apply to a small business?", "No turnover or headcount limit. What a small brand must and need not do."),
     ("whatsapp-marketing-consent-dpdp-act", "WhatsApp marketing consent", "What the consent must say, sample wording and what to do with old lists."),
     ("dpdp-vendor-contract-data-processor-agreement", "DPDP vendor contracts", "Ten clauses for the vendors that handle your customers' data."),
+    ("dpdp-act-employee-data-hr", "DPDP Act and employee data", "When HR needs consent, what to delete and who answers for payroll vendors."),
     ("data-breach-72-hours-dpdp-act", "Data breach: the first 72 hours", "Who to tell, what the report contains and a plan for a small team."),
     ("founders-agreement-startups-india", "Founders' agreements", "Equity, vesting, IP, exits and disputes between co-founders."),
     ("term-sheet-startups-india", "Term sheets", "Valuation, liquidation preference, anti-dilution and control rights."),
@@ -297,7 +298,7 @@ def person_schema():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "13"
+CSS_VER = "14"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, image_alt=None, lead=None, crumbs=True, kind="page", lang="en"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
@@ -399,6 +400,7 @@ if(q)document.addEventListener('DOMContentLoaded',function(){{var d=document.cre
       Internships: <a href="mailto:{FIRM['internships']}">{FIRM['internships']}</a><br>
       Billing: <a href="mailto:{FIRM['invoice']}">{FIRM['invoice']}</a><br>
       <a href="tel:+919217648824">Call {FIRM['phone']}</a> · <a href="{FIRM['wa']}">WhatsApp</a><br>
+      <button type="button" class="linkbtn" onclick="mcShare(this)">Share contact</button> · <a href="/varun-bhutani.vcf" type="text/vcard">Save to phone</a><br>
       Serving clients in Gurugram, New Delhi and Noida</address>
     </div>
     <div>
@@ -437,6 +439,7 @@ if(q)document.addEventListener('DOMContentLoaded',function(){{var d=document.cre
   </div>
   <div class="wrap fine">{esc(BCI_SHORT)} Nothing on this site is legal advice, and viewing it or contacting us does not create an advocate-client relationship.</div>
 </footer>
+<button type="button" class="share-fab" onclick="mcShare(this)" aria-label="Share the contact details of Advocate Varun Bhutani">Share contact</button>
 <button type="button" class="help-fab" aria-controls="help" aria-expanded="false" onclick="mcHelp()">Need help?</button>
 <div class="help" id="help" role="dialog" aria-modal="false" aria-labelledby="help-h" hidden>
   <div class="help-top"><p id="help-h">How can we help?</p><button type="button" class="help-x" aria-label="Close" onclick="mcHelp(false)">&times;</button></div>
@@ -484,6 +487,11 @@ if(r&&!rm){{var w=r.dataset.words.split('|'),k=0;setInterval(function(){{r.class
 function mcHelp(o){{var d=document.getElementById('help'),b=document.querySelector('.help-fab');if(o===undefined)o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o);if(o)document.getElementById('h-topic').focus();}}
 document.addEventListener('change',function(e){{if(e.target.id==='h-topic')document.getElementById('h-to').textContent=e.target.value;}});
 document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(h.indexOf('https://wa.me/919217648824')===0)gtag('event','contact_whatsapp');else if(h.indexOf('tel:')===0)gtag('event','contact_call');}});
+function mcShare(b){{var t="Advocate Varun Bhutani\\nManaging Advocate, Millennium Chambers\\nPhone and WhatsApp: {FIRM['phone']}\\nEmail: {FIRM['email']}\\n{FIRM['street']}, {FIRM['city']}, {FIRM['region']} {FIRM['pin']}\\nSave contact: {DOMAIN}/varun-bhutani.vcf",o=b.textContent;
+function done(m){{b.textContent=m;setTimeout(function(){{b.textContent=o;}},2500);}}
+function old(){{var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();var k=false;try{{k=document.execCommand('copy');}}catch(e){{}}a.remove();if(k)done('Copied');else location.href='/varun-bhutani.vcf';}}
+if(navigator.share){{navigator.share({{title:'Advocate Varun Bhutani',text:t}}).catch(function(e){{if(e.name!=='AbortError')old();}});}}
+else if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){{done('Copied');}},old);else old();}}
 function mcSend(e){{e.preventDefault();if(document.getElementById('h-hp').value)return false;var t=document.getElementById('h-topic'),n=document.getElementById('h-name').value.trim(),c=document.getElementById('h-email').value.trim(),m=document.getElementById('h-msg').value.trim(),st=document.getElementById('h-status'),btn=document.getElementById('h-send');
 var sub=t.options[t.selectedIndex].text+' - website query from '+n;
 function fallback(){{location.href='mailto:'+t.value+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(m+'\\n\\n'+n+' ('+c+')');}}
@@ -888,6 +896,12 @@ def build_extras(pages, titles):
     lines += ["", "## Contact", "", f"- General enquiries: {FIRM['email']}", f"- Partnerships: {FIRM['partner']}", f"- Internships: {FIRM['internships']}", f"- Billing and invoices: {FIRM['invoice']}", f"- WhatsApp: {FIRM['phone']}"]
     open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines) + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
+    # contact card: opens the phone's "add contact" screen
+    open(os.path.join(OUT, "varun-bhutani.vcf"), "w", newline="").write("\r\n".join([
+        "BEGIN:VCARD", "VERSION:3.0", "N:Bhutani;Varun;;Adv.;", "FN:Adv. Varun Bhutani", f"ORG:{FIRM['name']}", "TITLE:Managing Advocate",
+        "TEL;TYPE=CELL,VOICE,PREF:" + FIRM["phone"].replace(" ", ""), f"EMAIL;TYPE=WORK:{FIRM['email']}",
+        f"ADR;TYPE=WORK:;;{FIRM['street'].replace(',', chr(92) + ',')};{FIRM['city']};{FIRM['region']};{FIRM['pin']};India",
+        f"URL:{DOMAIN}/", "END:VCARD", ""]))
     open(os.path.join(OUT, INDEXNOW_KEY + ".txt"), "w").write(INDEXNOW_KEY)
     json.dump(LASTMOD_NEW, open(LASTMOD_FILE, "w"), indent=1, sort_keys=True)
     # /home on the old Google Site -> redirect to /

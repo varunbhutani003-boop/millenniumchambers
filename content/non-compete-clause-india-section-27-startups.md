@@ -65,6 +65,6 @@ Yes. Confidential information and trade secrets can be protected by injunction, 
 **Do the new Labour Codes change the position on non-competes?**
 No. The four Labour Codes deal with wages, social security, industrial relations and working conditions; enforceability of restrictive covenants is still governed by Section 27 of the Indian Contract Act. See our [Labour Codes guide for startups](/labour-codes-startups-india-guide).
 
-Related: [founders' agreements](/founders-agreement-startups-india) | [term sheets](/term-sheet-startups-india) | [ESOPs for startups](/esop-startups-india-legal-guide) | [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
+Related: [startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) | [founders' agreements](/founders-agreement-startups-india) | [term sheets](/term-sheet-startups-india) | [ESOPs for startups](/esop-startups-india-legal-guide) | [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
 
 Written by [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram), Managing Advocate, Millennium Chambers, Gurugram.

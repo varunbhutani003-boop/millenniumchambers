@@ -38,4 +38,6 @@ Employers must provide a free annual health check-up to workers above 40 years o
 
 - Revisit standing orders, grievance and safety policies as headcount grows
 
+Related: [startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) · [employee data under the DPDP Act](/dpdp-act-employee-data-hr)
+
 This page is for general information only and does not constitute legal advice or solicitation. Sources: Press Information Bureau / Ministry of Labour and Employment release on the Labour Codes (November 2025). Readers should refer to the Codes, the Rules and State notifications for their specific facts.

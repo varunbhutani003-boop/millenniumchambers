@@ -61,6 +61,6 @@ If the plan is to raise equity investment or grant ESOPs, a private limited comp
 **What filings fall due after incorporation?**
 INC-20A, the auditor appointment, director KYC, and annual filings (AOC-4 and MGT-7A for small companies). See [MCA filings after incorporation](/mca-filings-after-company-incorporation-india).
 
-Related: [startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) | [business registrations and licences](/business-registrations-licences-india) | [ESOPs](/esop-startups-india-legal-guide)
+Related: [startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) | [corporate lawyer in Gurgaon](/corporate-lawyer-gurgaon) | [business registrations and licences](/business-registrations-licences-india) | [ESOPs](/esop-startups-india-legal-guide)
 
 Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is for general information only and is not legal advice or a solicitation.

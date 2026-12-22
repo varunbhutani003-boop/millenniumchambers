@@ -71,6 +71,7 @@
 - [Does the DPDP Act Apply to a Small Business or D2C Brand?](https://www.millenniumchambers.in/does-dpdp-act-apply-small-business-d2c/): Yes. The DPDP Act has no turnover or headcount limit. What it covers, the startup exemption in section 17(3), and what a small brand does not need.
 - [WhatsApp Marketing Consent Under the DPDP Act: What It Must Say](https://www.millenniumchambers.in/whatsapp-marketing-consent-dpdp-act/): What a WhatsApp marketing consent must say under the DPDP Act from 13 May 2027, with sample wording, opt-out rules and what to do with old lists.
 - [DPDP Vendor Contracts: What to Put in a Data Processor Agreement](https://www.millenniumchambers.in/dpdp-vendor-contract-data-processor-agreement/): Section 8 of the DPDP Act keeps you liable for your vendors. Ten clauses for a data processor agreement, and what to do when a vendor will not negotiate.
+- [DPDP Act and Employee Data: What Employers Must Do](https://www.millenniumchambers.in/dpdp-act-employee-data-hr/): Employers do not need consent for ordinary HR work under section 7(i) of the DPDP Act. What still needs consent, how long to keep records, and vendors.
 - [Data Breach Under the DPDP Act: What to Do in the First 72 Hours](https://www.millenniumchambers.in/data-breach-72-hours-dpdp-act/): Who to tell after a data breach under the DPDP Act and Rules, what the 72-hour report contains, the CERT-In six-hour duty, and a plan for a small company.
 
 ## Contact

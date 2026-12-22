@@ -341,3 +341,8 @@ figure.wide img,figure.portrait img,figure.poster img{height:auto}
 .prose blockquote{margin:16px 0 22px;padding:14px 20px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);font-size:.97em}
 .prose blockquote p{margin:0 0 .7em}.prose blockquote p:last-child{margin:0}
 @media(max-width:700px){.prose table{display:block;overflow-x:auto}}
+
+/* one-tap share of the contact details */
+.share-fab{position:fixed;left:20px;bottom:20px;z-index:40;background:#fff;color:var(--ink);border:1.5px solid var(--gold);border-radius:999px;padding:11px 18px;font:600 15.5px var(--sans);cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.share-fab:hover{background:var(--gold);color:#fff}
+@media print{.share-fab,.help-fab{display:none}}

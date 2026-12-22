@@ -65,6 +65,8 @@ No. Advisory and contract work is done remotely for companies across India. On-s
 
 [DPDP Act compliance for startups](/dpdp-act-compliance-startups-india)
 
+[Corporate lawyer in Gurgaon](/corporate-lawyer-gurgaon)
+
 About the advocate: [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram) | All [practice areas](/startup-corporate-law-practice-areas-gurugram)
 
 Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in) | WhatsApp +91 9217648824. This page is for general information only and is not legal advice or a solicitation.

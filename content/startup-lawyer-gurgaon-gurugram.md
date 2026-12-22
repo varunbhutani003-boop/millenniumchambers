@@ -18,6 +18,25 @@ Millennium Chambers is the practice of Advocate Varun Bhutani at 325H, Sector 38
 
 - **Getting paid and handling disputes.** Legal notices, MSME delayed-payment claims before the Facilitation Council, consumer complaints, arbitration and recovery matters.
 
+### Legal work by stage
+
+| Stage | What usually needs doing |
+| --- | --- |
+| Before incorporation | Founders' agreement, equity split and vesting, ownership of code, designs and brand name, choice of company or LLP |
+| First 180 days | First board meeting, auditor, share certificates, Form INC-20A within 180 days of incorporation, registrations for the business, trademark filing |
+| First customers and hires | Customer and vendor contract formats, employment and consultant agreements, website terms and privacy notice, POSH committee once there are 10 employees |
+| First funding round | Term sheet, due diligence, share subscription and shareholders' agreements, Form PAS-3 within 15 days of a private placement allotment, Form FC-GPR within 30 days of issuing shares to a foreign investor |
+| After the round | Investor consents, board process, ESOP grants, DPDP compliance, contract volume and disputes |
+
+More on each: [company registration](/company-registration-gurgaon), [licences in the first 90 days](/licences-gurugram-startup-first-90-days), [MCA filings](/mca-filings-after-company-incorporation-india), [contract drafting](/contract-drafting-lawyer-gurgaon) and [employment law](/employment-labour-lawyer-gurgaon).
+
+### What to have ready for a first conversation
+
+- The certificate of incorporation, or the names and shareholding you have in mind
+- The current cap table, including anything promised but not yet papered
+- The contract, notice or term sheet you are dealing with, and any date by which you must respond
+- The one decision you need to make next
+
 ### How the work is arranged
 
 Most startups do not need a full-time lawyer, and many cannot justify one before Series A. Work is taken either matter by matter, for example a funding round, a contract set or a single dispute, or on a monthly retainer where the practice acts as the company's outside legal team and handles whatever comes up. The first conversation is about what the business actually needs in the next six months, so that money is not spent on documents it does not need yet. See [legal retainer for startups and growing companies](/legal-retainer-outside-counsel-startups).
@@ -40,6 +59,9 @@ Yes. Advisory, contract and compliance work is done remotely for companies acros
 **Which regulated sectors does the practice have experience in?**
 Fintech and NBFC lending, logistics and electric mobility, home-services and gig platforms, and consumer brands including food and nutraceuticals, drawn from in-house roles at Oxyzo, Ecom Express, Zypp Electric and YesMadam.
 
+**Our co-founder is leaving. What should we look at first?**
+The founders' agreement and the articles of association: vesting, what happens to unvested shares, who can buy the rest and at what price, and whether intellectual property was assigned to the company. Then the resignation as a director and the filing that follows it. If nothing was signed, a negotiated separation agreement is usually quicker than a dispute.
+
 **Is Advocate Varun Bhutani enrolled with a Bar Council?**
 Yes. He is enrolled with the Bar Council of Delhi, Enrolment No. D/9450/2018.
 
@@ -52,6 +74,8 @@ Yes. He is enrolled with the Bar Council of Delhi, Enrolment No. D/9450/2018.
 [ESOPs for startups in India](/esop-startups-india-legal-guide)
 
 [DPDP Act compliance for startups in India](/dpdp-act-compliance-startups-india)
+
+[DPDP Act and employee data](/dpdp-act-employee-data-hr)
 
 [MSME delayed-payment recovery under the MSMED Act](/msme-delayed-payment-recovery-msmed-act)
 

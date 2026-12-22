@@ -36,7 +36,7 @@ The Schedule to the Act sets penalties of up to Rs 250 crore for failing to take
 Yes. There is no turnover or user threshold for the main obligations. The government can exempt notified startups from some duties, but until such a notification covers a business, the full Act applies to it.
 
 **Does it apply to employee data?**
-Yes. Personal data of employees and job applicants is covered. Processing for employment purposes is one of the legitimate uses, but notice, security, retention and breach duties still apply.
+Yes. Personal data of employees and job applicants is covered. Processing for the purposes of employment is one of the legitimate uses and does not need consent, but the security, breach and vendor duties still apply. See [DPDP Act and employee data](/dpdp-act-employee-data-hr).
 
 **We are a foreign company selling to Indian users. Are we covered?**
 Section 3 extends the Act to processing outside India where it is connected with offering goods or services to people in India. See also [India legal counsel for foreign companies](/india-legal-counsel-foreign-companies).
@@ -49,6 +49,8 @@ No. A policy is one document. The Act requires working consent, security, breach
 [DPDP Act compliance for startups: the full guide](/dpdp-act-compliance-startups-india)
 
 [DPDP website checklist for founders](/dpdp-website-checklist-founders)
+
+[DPDP Act and employee data: what employers must do](/dpdp-act-employee-data-hr)
 
 [Startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) | [Legal retainer for startups](/legal-retainer-outside-counsel-startups) | [Contract drafting and review](/contract-drafting-lawyer-gurgaon)
 
