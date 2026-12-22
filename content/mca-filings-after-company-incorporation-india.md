@@ -1,5 +1,19 @@
 # MCA Filings After Incorporating a Company in India
 
+## MCA filings at a glance
+
+MCA filings are the forms a company files with the Registrar of Companies on the Ministry of Corporate Affairs portal. For the financial year 2025-26 the MCA has allowed AOC-4 to be filed up to 31 December 2026, and MGT-7 or MGT-7A up to 31 January 2027, without additional fees (General Circular No. 05/2026). A form filed after those dates pays the additional fee counted from its original due date, and the relief does not extend the time for holding the AGM.
+
+| Form | What it is for | Due |
+| --- | --- | --- |
+| INC-20A | Declaration that business can commence | Within 180 days of incorporation |
+| ADT-1 | Appointment of auditor | Within 15 days of the AGM that appoints the auditor |
+| AOC-4 | Audited financial statements | Within 30 days of the AGM (FY 2025-26: up to 31 December 2026 without additional fee) |
+| MGT-7A or MGT-7 | Annual return | Within 60 days of the AGM (FY 2025-26: up to 31 January 2027 without additional fee) |
+| DPT-3 | Outstanding loans and money that is not a deposit | 30 June each year |
+| MSME-1 | Dues to micro and small suppliers beyond 45 days | Half-yearly |
+| DIR-3 KYC Web | Director's KYC | Once in three financial years, by 30 June |
+
 ## What a new private company has to file, and which forms it can file on its own
 
 The certificate of incorporation is the start of a company's filing life, not the end of it. A handful of forms fall due in the first six months and another set repeats every year, whether or not the company has earned anything. Missing them is expensive: most late filings attract an additional fee that grows by the day, and a company that does not file for long enough can be struck off and its directors disqualified.

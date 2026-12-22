@@ -106,6 +106,10 @@ GUIDES = [
     ("credit-guarantee-scheme-startups-cgss-2026", "Startup loan guarantee scheme", "The December 2026 revision: cover up to Rs 20 crore, fees from 0.37% and who qualifies."),
     ("dpdp-act-compliance-startups-india", "DPDP Act compliance for startups", "Phased deadlines to May 2027, consent, user rights and penalties."),
     ("dpdp-website-checklist-founders", "DPDP website checklist", "Twelve checks on your own privacy policy, forms and consent boxes."),
+    ("does-dpdp-act-apply-small-business-d2c", "Does the DPDP Act apply to a small business?", "No turnover or headcount limit. What a small brand must and need not do."),
+    ("whatsapp-marketing-consent-dpdp-act", "WhatsApp marketing consent", "What the consent must say, sample wording and what to do with old lists."),
+    ("dpdp-vendor-contract-data-processor-agreement", "DPDP vendor contracts", "Ten clauses for the vendors that handle your customers' data."),
+    ("data-breach-72-hours-dpdp-act", "Data breach: the first 72 hours", "Who to tell, what the report contains and a plan for a small team."),
     ("founders-agreement-startups-india", "Founders' agreements", "Equity, vesting, IP, exits and disputes between co-founders."),
     ("term-sheet-startups-india", "Term sheets", "Valuation, liquidation preference, anti-dilution and control rights."),
     ("esop-startups-india-legal-guide", "ESOPs for startups", "Rule 12, vesting, DPIIT relaxations and tax at a glance."),
@@ -255,7 +259,7 @@ def column_schema():
             "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
             "publisher": {"@type": "Organization", "name": "Bar and Bench", "url": "https://www.barandbench.com"}}
 
-COLUMN_PAGES = {"varun-bhutani-articles-media", "varun-bhutani-advocate-gurugram", "dpdp-act-compliance-startups-india", "dpdp-website-checklist-founders", "dpdp-lawyer-gurugram"}
+COLUMN_PAGES = {"varun-bhutani-articles-media", "varun-bhutani-advocate-gurugram", "dpdp-act-compliance-startups-india", "dpdp-website-checklist-founders", "dpdp-lawyer-gurugram", "does-dpdp-act-apply-small-business-d2c"}
 
 def person_schema():
     return {
@@ -292,7 +296,7 @@ def person_schema():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "12"
+CSS_VER = "13"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, image_alt=None, lead=None, crumbs=True, kind="page", lang="en"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)

@@ -1,5 +1,20 @@
 # Consumer Court in Gurgaon (Gurugram): How to File a Complaint Online
 
+## How to file a consumer court complaint, in short
+
+A consumer court complaint is filed online on e-Jagriti (e-jagriti.gov.in), within two years of the problem arising. There is no fee if you paid up to Rs 5 lakh for the goods or services, and you can file without a lawyer. In Gurugram the complaint goes to the District Consumer Disputes Redressal Commission at Vikas Sadan, for purchases up to Rs 50 lakh.
+
+| Amount paid for the goods or services | Fee | Where it is filed |
+| --- | --- | --- |
+| Up to Rs 5 lakh | Nil | District Commission |
+| Above Rs 5 lakh, up to Rs 10 lakh | Rs 200 | District Commission |
+| Above Rs 10 lakh, up to Rs 20 lakh | Rs 400 | District Commission |
+| Above Rs 20 lakh, up to Rs 50 lakh | Rs 1,000 | District Commission |
+| Above Rs 50 lakh, up to Rs 1 crore | Rs 2,000 | State Commission |
+| Above Rs 1 crore, up to Rs 2 crore | Rs 2,500 | State Commission |
+
+The fee follows the price paid, not the compensation claimed. It is set by rule 7 of the Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020.
+
 ## The District Consumer Commission, Gurugram
 
 Complaints about defective goods, deficient services, unfair trade practices and misleading advertisements are heard by consumer commissions under the Consumer Protection Act, 2019. For Gurugram (Gurgaon), the district-level forum is the District Consumer Disputes Redressal Commission, Gurugram, still widely called the "consumer court" or "consumer forum".

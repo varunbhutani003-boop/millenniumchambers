@@ -1,5 +1,17 @@
 # FSSAI Registration and Licence: The 2026 Turnover Limits
 
+## The FSSAI turnover limit in 2026
+
+From 1 April 2026 a food business with annual turnover up to Rs 1.5 crore needs FSSAI registration. Above Rs 1.5 crore and up to Rs 50 crore it needs a State Licence, and above Rs 50 crore a Central Licence. The old Rs 12 lakh limit for registration no longer applies.
+
+| Annual turnover | What you need now | Earlier limit |
+| --- | --- | --- |
+| Up to Rs 1.5 crore | FSSAI registration (Rs 100 a year) | Up to Rs 12 lakh |
+| Above Rs 1.5 crore, up to Rs 50 crore | State Licence | Rs 12 lakh to Rs 20 crore |
+| Above Rs 50 crore | Central Licence | Above Rs 20 crore |
+
+Some activities, such as importing food, need a Central Licence whatever the turnover.
+
 ## What changed
 
 Every food business in India needs an FSSAI registration or licence under the Food Safety and Standards Act, 2006. Which of the two it needs depends mainly on annual turnover, and those turnover bands were revised in 2026 for the first time in more than a decade.

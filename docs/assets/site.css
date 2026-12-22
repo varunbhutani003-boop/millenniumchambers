@@ -336,3 +336,8 @@ figure.poster img{border:1px solid var(--line);box-shadow:0 12px 28px rgba(0,0,0
 .prose .column-photo{max-width:560px;margin:14px 0 24px}
 @media(max-width:760px){.column-feature{grid-template-columns:1fr;gap:22px}}
 figure.wide img,figure.portrait img,figure.poster img{height:auto}
+
+/* quoted law and sample wording */
+.prose blockquote{margin:16px 0 22px;padding:14px 20px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);font-size:.97em}
+.prose blockquote p{margin:0 0 .7em}.prose blockquote p:last-child{margin:0}
+@media(max-width:700px){.prose table{display:block;overflow-x:auto}}

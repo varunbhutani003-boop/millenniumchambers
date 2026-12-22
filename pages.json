@@ -163,7 +163,11 @@
     "related": [
       "dpdp-website-checklist-founders",
       "dpdp-lawyer-gurugram",
-      "employment-labour-lawyer-gurgaon"
+      "employment-labour-lawyer-gurgaon",
+      "does-dpdp-act-apply-small-business-d2c",
+      "whatsapp-marketing-consent-dpdp-act",
+      "dpdp-vendor-contract-data-processor-agreement",
+      "data-breach-72-hours-dpdp-act"
     ]
   },
   "dpdp-website-checklist-founders": {
@@ -177,7 +181,11 @@
     "image_alt": "A laptop and papers on a desk",
     "related": [
       "dpdp-act-compliance-startups-india",
-      "dpdp-lawyer-gurugram"
+      "dpdp-lawyer-gurugram",
+      "does-dpdp-act-apply-small-business-d2c",
+      "whatsapp-marketing-consent-dpdp-act",
+      "dpdp-vendor-contract-data-processor-agreement",
+      "data-breach-72-hours-dpdp-act"
     ]
   },
   "founders-agreement-startups-india": {
@@ -273,8 +281,8 @@
     ]
   },
   "fssai-registration-licence-2026-turnover-limits": {
-    "title": "FSSAI Turnover Limit 2026: Registration vs State vs Central",
-    "description": "FSSAI turnover limits from 1 April 2026: registration up to Rs 1.5 crore, State Licence up to Rs 50 crore, Central Licence above that. Fees and next steps.",
+    "title": "FSSAI Turnover Limit 2026: ₹1.5 Cr, ₹50 Cr & Which Licence",
+    "description": "FSSAI turnover limit from 1 April 2026: registration up to Rs 1.5 crore, State Licence up to Rs 50 crore, Central above that. Old and new limits compared.",
     "type": "article",
     "image": "/assets/img/spice-market.webp",
     "image_alt": "A spice stall in a Delhi market",
@@ -284,8 +292,8 @@
     ]
   },
   "mca-filings-after-company-incorporation-india": {
-    "title": "MCA Filings Explained: Forms, Due Dates & What to Self-File",
-    "description": "The forms a company files with the MCA: INC-20A in 180 days, ADT-1, yearly AOC-4 and MGT-7A, DIR-3 KYC, and which of them you can self-file.",
+    "title": "MCA Filings: AOC-4 by 31 Dec 2026, Forms & Due Dates",
+    "description": "MCA filings in one table: AOC-4 up to 31 December 2026 and MGT-7A up to 31 January 2027 without additional fee, INC-20A, DPT-3, DIR-3 KYC and more.",
     "type": "article",
     "image": "/assets/img/desk-filings.webp",
     "image_alt": "A laptop on a desk ready for online filings",
@@ -438,8 +446,8 @@
     ]
   },
   "consumer-court-gurgaon-complaint": {
-    "title": "How to File a Consumer Court Complaint Online: Gurgaon Guide",
-    "description": "File a consumer court complaint online on e-Jagriti: no fee up to Rs 5 lakh, two-year time limit, documents needed and where the Gurugram commission sits.",
+    "title": "Consumer Court Complaint Online: Fees, Steps, Gurgaon Office",
+    "description": "No fee up to Rs 5 lakh, two years to file, no lawyer needed. Fee table, e-Jagriti steps, documents and the Gurugram consumer commission address.",
     "type": "page",
     "faq": true,
     "image": "/assets/img/scales-of-justice.webp",
@@ -488,7 +496,11 @@
       "dpdp-act-compliance-startups-india",
       "dpdp-website-checklist-founders",
       "contract-drafting-lawyer-gurgaon",
-      "nbfc-fintech-lawyer-gurgaon"
+      "nbfc-fintech-lawyer-gurgaon",
+      "does-dpdp-act-apply-small-business-d2c",
+      "whatsapp-marketing-consent-dpdp-act",
+      "dpdp-vendor-contract-data-processor-agreement",
+      "data-breach-72-hours-dpdp-act"
     ]
   },
   "corporate-lawyer-gurgaon": {
@@ -662,7 +674,7 @@
     ]
   },
   "consumer-complaint-ecommerce-insurance-company": {
-    "title": "Consumer Complaint Against Online Shopping or Insurance Company",
+    "title": "Consumer Complaint Against Online Seller or Insurance Company",
     "description": "How to complain against an e-commerce platform or insurer: the grievance officer, helpline 1915, the Insurance Ombudsman and the consumer commission.",
     "type": "article",
     "faq": true,
@@ -719,6 +731,66 @@
       "varun-bhutani-advocate-gurugram",
       "dpdp-website-checklist-founders",
       "dpdp-act-compliance-startups-india"
+    ]
+  },
+  "does-dpdp-act-apply-small-business-d2c": {
+    "title": "Does the DPDP Act Apply to Small Businesses and D2C Brands?",
+    "description": "Yes. The DPDP Act has no turnover or headcount limit. What it covers, the startup exemption in section 17(3), and what a small brand does not need.",
+    "type": "article",
+    "date": "2026-12-22",
+    "faq": true,
+    "nav": "Does the DPDP Act apply to a small business?",
+    "image": "/assets/img/founders-meeting.webp",
+    "image_alt": "Founders in a meeting",
+    "related": [
+      "dpdp-act-compliance-startups-india",
+      "dpdp-website-checklist-founders",
+      "dpdp-lawyer-gurugram"
+    ]
+  },
+  "whatsapp-marketing-consent-dpdp-act": {
+    "title": "WhatsApp Marketing Consent Under the DPDP Act: Sample Text",
+    "description": "What a WhatsApp marketing consent must say under the DPDP Act from 13 May 2027, with sample wording, opt-out rules and what to do with old lists.",
+    "type": "article",
+    "date": "2026-12-22",
+    "faq": true,
+    "nav": "WhatsApp marketing consent under the DPDP Act",
+    "image": "/assets/img/mobile-payment.webp",
+    "image_alt": "A person using a mobile phone",
+    "related": [
+      "dpdp-act-compliance-startups-india",
+      "dpdp-website-checklist-founders",
+      "dpdp-lawyer-gurugram"
+    ]
+  },
+  "dpdp-vendor-contract-data-processor-agreement": {
+    "title": "DPDP Vendor Contract: 10 Data Processor Agreement Clauses",
+    "description": "Section 8 of the DPDP Act keeps you liable for your vendors. Ten clauses for a data processor agreement, and what to do when a vendor will not negotiate.",
+    "type": "article",
+    "date": "2026-12-22",
+    "faq": true,
+    "nav": "DPDP vendor contracts: ten clauses",
+    "image": "/assets/img/signing-agreement.webp",
+    "image_alt": "Signing an agreement",
+    "related": [
+      "dpdp-act-compliance-startups-india",
+      "dpdp-website-checklist-founders",
+      "dpdp-lawyer-gurugram"
+    ]
+  },
+  "data-breach-72-hours-dpdp-act": {
+    "title": "Data Breach Under the DPDP Act: The First 72 Hours",
+    "description": "Who to tell after a data breach under the DPDP Act and Rules, what the 72-hour report contains, the CERT-In six-hour duty, and a plan for a small company.",
+    "type": "article",
+    "date": "2026-12-22",
+    "faq": true,
+    "nav": "Data breach: the first 72 hours",
+    "image": "/assets/img/padlock-keyboard.webp",
+    "image_alt": "A padlock on a keyboard",
+    "related": [
+      "dpdp-act-compliance-startups-india",
+      "dpdp-website-checklist-founders",
+      "dpdp-lawyer-gurugram"
     ]
   }
 }

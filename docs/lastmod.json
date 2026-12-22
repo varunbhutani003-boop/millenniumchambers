@@ -1,7 +1,7 @@
 {
  "/": {
   "date": "2026-12-22",
-  "hash": "6e190665f917"
+  "hash": "05bf316a841b"
  },
  "business-registrations-licences-india": {
   "date": "2026-12-16",
@@ -28,8 +28,8 @@
   "hash": "4512c3c0fc33"
  },
  "consumer-court-gurgaon-complaint": {
-  "date": "2026-12-21",
-  "hash": "7c8556a38a89"
+  "date": "2026-12-22",
+  "hash": "762ec6a92831"
  },
  "contract-drafting-lawyer-gurgaon": {
   "date": "2026-12-16",
@@ -47,6 +47,10 @@
   "date": "2026-12-21",
   "hash": "d9ba9fdcdbc8"
  },
+ "data-breach-72-hours-dpdp-act": {
+  "date": "2026-12-22",
+  "hash": "22715a50deca"
+ },
  "debt-recovery-lawyer-gurgaon": {
   "date": "2026-12-16",
   "hash": "3ef0c7611409"
@@ -55,6 +59,10 @@
   "date": "2026-12-22",
   "hash": "cd7c515c30ec"
  },
+ "does-dpdp-act-apply-small-business-d2c": {
+  "date": "2026-12-22",
+  "hash": "632ca3fbb317"
+ },
  "dpdp-act-compliance-startups-india": {
   "date": "2026-12-21",
   "hash": "47acc9f970d5"
@@ -62,6 +70,10 @@
  "dpdp-lawyer-gurugram": {
   "date": "2026-12-21",
   "hash": "98fde5680b36"
+ },
+ "dpdp-vendor-contract-data-processor-agreement": {
+  "date": "2026-12-22",
+  "hash": "906424f1680a"
  },
  "dpdp-website-checklist-founders": {
   "date": "2026-12-21",
@@ -84,8 +96,8 @@
   "hash": "2549eddb67b6"
  },
  "fssai-registration-licence-2026-turnover-limits": {
-  "date": "2026-11-19",
-  "hash": "afa4abff5c2a"
+  "date": "2026-12-22",
+  "hash": "862fb20c6f54"
  },
  "homebuyer-rwa-rights-gurugram": {
   "date": "2026-12-01",
@@ -116,8 +128,8 @@
   "hash": "ae0093930d0c"
  },
  "mca-filings-after-company-incorporation-india": {
-  "date": "2026-11-19",
-  "hash": "29f6dcc8f6d0"
+  "date": "2026-12-22",
+  "hash": "6c4b71d776ad"
  },
  "msme-delayed-payment-lawyer-gurgaon": {
   "date": "2026-12-16",
@@ -258,5 +270,9 @@
  "weave-women-entrepreneurs-workshop-ims-noida": {
   "date": "2026-12-15",
   "hash": "f240564fb497"
+ },
+ "whatsapp-marketing-consent-dpdp-act": {
+  "date": "2026-12-22",
+  "hash": "4a6c8983f50a"
  }
 }
