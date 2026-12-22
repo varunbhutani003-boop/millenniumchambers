@@ -232,7 +232,7 @@ def org_schema():
                        "Arbitration", "NBFC and fintech regulation", "Non-convertible debentures and structured finance", "MSME payment recovery",
                        "Cross-border debt recovery in India", "Enforcement of foreign judgments and arbitral awards in India", "FEMA and foreign investment", "India market entry and licences"],
         "founder": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
-        "sameAs": [FIRM["linkedin_firm"], FIRM["youtube"], "https://www.crunchbase.com/organization/millennium-chambers-1c85"],
+        "sameAs": [FIRM["linkedin_firm"], FIRM["youtube"], "https://www.crunchbase.com/organization/millennium-chambers-1c85", "https://www.f6s.com/company/millennium-chambers"],
     }
 
 BNB_COLUMN = "https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders"
@@ -278,7 +278,8 @@ def person_schema():
                        "Road safety SOPs and motor accident claims", "Corporate governance"],
         "sameAs": [FIRM["linkedin_varun"], FIRM["superlawyer"], FIRM["youtube"], "https://lawrato.com/advocate-varun-bhutani", "https://lawtribe.com/community/varunbhutani", "https://www.startupindia.gov.in/bhaskar/profile?bhaskarid=IN-1126-9572LF",
                    "https://ecourtsindia.com/advocate/varun-bhutani-3233", "https://lawyers.justia.com/lawyer/varun-bhutani-2508542",
-                   "https://sessionize.com/varunbhutani", "https://www.barandbench.com/author/varun-bhutani"],
+                   "https://sessionize.com/varunbhutani", "https://www.barandbench.com/author/varun-bhutani",
+                   "https://www.f6s.com/member/varun-bhutani"],
         "subjectOf": [{
             "@type": "VideoObject",
             "name": "Multi-Crore Chairman & a Padma Bhushan awardee Lost ₹7Cr to 1 WhatsApp Call (Yes Madam’s Legal Head)",
