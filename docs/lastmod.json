@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "b440d493a257"
+  "hash": "3d5ffedb0255"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -142,6 +142,10 @@
  "law-by-industry/co-working-flexible-office-operators": {
   "date": "2026-12-23",
   "hash": "5617e82dc41a"
+ },
+ "law-by-industry/consumer-electronics-hardware": {
+  "date": "2026-12-23",
+  "hash": "1e1552fd1dfb"
  },
  "law-by-industry/creators-influencers-digital-media": {
   "date": "2026-12-23",
