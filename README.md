@@ -17,6 +17,19 @@ Each issue is its own page. To add one:
 2. Add `"startup-insights/<YYYY-MM-DD>"` to `pages.json` with `title` (60 characters or fewer), `description`, `"type": "article"` and `"date": "<YYYY-MM-DD>"`.
 3. Add one line for the issue at the top of the list in `content/startup-insights.md`. Do not paste the issue itself into that file.
 
+## Law in the News
+
+A daily page on the law behind a trending search, one for India and one for the United States. At most three pages for each country; a page is removed on the third day after its date.
+
+To add a topic:
+
+1. Create `content/law-in-the-news/<region>-<YYYY-MM-DD>-<short-slug>.md`, where `<region>` is `india` or `us`. First line `# Headline`, then `## Law in the News, India, <date>` (or `United States`), a short opening paragraph that stays visible, then `### What happened`, `### What the law says`, `### What it means for a business or founder`, `### Text of the law` and `### Sources`. End with a link line back to `/law-in-the-news`.
+2. Add the slug to `pages.json` with `title` (60 characters or fewer), `description`, `"type": "article"` and `"date"`.
+3. In `content/law-in-the-news.md`, add one line at the top of the list under `### India` or `### United States`, in the same form as the Startup Insights list, and delete the line `No topics at present.` in that section.
+4. If `"law-in-the-news"` is not yet in `pages.json`, add it (`title`, `description`, `"type": "article"`, `"nav": "Law in the News"`). The menu link appears by itself once it is listed.
+
+To remove a topic: delete its content file, its `pages.json` entry and its line in `content/law-in-the-news.md`; search `content/` and `pages.json` (`related` lists) for its slug and remove any other link to it. If a country's list becomes empty, put back `No topics at present.`
+
 `docs/assets/` holds the stylesheet, favicon and images. Photos are from Unsplash, free under the Unsplash License.
 
 ## Photo credits (Unsplash License)

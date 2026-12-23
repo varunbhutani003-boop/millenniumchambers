@@ -90,6 +90,12 @@ NAV = [
     ("/varun-bhutani-articles-media", "Articles"),
     ("/#guides", "Guides"),
 ]
+# "Law in the News" joins the menu only once its hub page is listed in pages.json.
+try:
+    if "law-in-the-news" in json.load(open(os.path.join(ROOT, "pages.json"))):
+        NAV.insert(7, ("/law-in-the-news", "Law in the News"))
+except Exception:
+    pass
 
 REVIEWS_URL = "https://g.page/r/CW2Gd4iYXakHEBM"
 # Reviews posted publicly on the firm's Google Business Profile, reproduced as written.
@@ -521,7 +527,7 @@ var g={{}};els.forEach(function(el){{var p=el.parentElement,k=p?([].indexOf.call
 
 MD = markdown.Markdown(extensions=["extra", "sane_lists", "toc"], extension_configs={"toc": {"permalink": False}})
 
-NO_FOLD = {"varun-bhutani-articles-media", "disclaimer", "privacy-policy", "terms-of-use"}
+NO_FOLD = {"varun-bhutani-articles-media", "disclaimer", "privacy-policy", "terms-of-use", "law-in-the-news"}
 
 
 def _fold_level(html, tag, cls):
@@ -925,11 +931,13 @@ def build_extras(pages, titles):
     def group(s, m):
         if s in policies: return "Optional"
         if s.startswith("startup-insights"): return "Startup Insights (dated issues)"
+        if s.startswith("law-in-the-news"): return "Law in the News (current topics)"
         if m.get("type") == "person" or s in ("varun-bhutani-articles-media", "startup-corporate-law-practice-areas-gurugram", "startup-msme-help-desk"): return "About the practice"
         return "Guides" if m.get("type") == "article" else "Practice pages"
-    for head in ("About the practice", "Guides", "Practice pages", "Startup Insights (dated issues)", "Optional"):
-        lines += ["", f"## {head}", ""]
-        lines += [f"- [{titles[s]}]({DOMAIN}/{s}): {m['description']}" for s, m in pages.items() if group(s, m) == head]
+    for head in ("About the practice", "Guides", "Practice pages", "Startup Insights (dated issues)", "Law in the News (current topics)", "Optional"):
+        items = [f"- [{titles[s]}]({DOMAIN}/{s}): {m['description']}" for s, m in pages.items() if group(s, m) == head]
+        if items:
+            lines += ["", f"## {head}", ""] + items
     lines += ["", "## Contact", "", f"- General enquiries: {FIRM['email']}", f"- Partnerships: {FIRM['partner']}", f"- Internships: {FIRM['internships']}", f"- Billing and invoices: {FIRM['invoice']}", f"- WhatsApp: {FIRM['phone']}"]
     open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines) + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")

@@ -1,0 +1,17 @@
+# Law in the News
+
+## The law behind what India and the United States are searching for
+
+Each day we take one subject that people are searching for and explain the law behind it in plain words, with the sources. One page is added for India and one for the United States. A page stays here for three days, so there are never more than three for each country.
+
+The United States pages explain what has happened there and what it means for Indian companies and founders who deal with that market. They are not advice on United States law.
+
+### India
+
+No topics at present.
+
+### United States
+
+No topics at present.
+
+More from the practice: [Startup Insights](/startup-insights), weekly funding and regulatory updates for Indian founders.
