@@ -106,7 +106,7 @@ European Union. The switching rules of the Data Act, Regulation (EU) 2023/2854, 
 
 United States, research costs. The One Big Beautiful Bill Act, signed on 4 July 2025, added section 174A to the tax code. Research carried out in the United States can again be deducted in the year it is incurred. Research carried out abroad must still be capitalised. For a US company choosing where to place an engineering team, work done in India is now less favourable in tax terms than work done at home.
 
-United States, outsourcing payments. The Halting International Relocation of Employment (HIRE) Bill was introduced in the US Senate on 5 September 2025. It proposes a 25 per cent excise tax on payments by US companies to foreign persons for services performed abroad for the benefit of US consumers. The sources read for this page do not show that it has become law. If enacted, the cost would fall on the US buyer of Indian services.
+United States, outsourcing payments. The Halting International Relocation of Employment (HIRE) Bill, announced on 5 September 2025, was introduced in the US Senate as S. 2976 on 6 October 2025. It proposes a 25 per cent excise tax on payments by US companies to foreign persons for services performed abroad for the benefit of US consumers. The sources read for this page do not show that it has become law. If enacted, the cost would fall on the US buyer of Indian services.
 
 ### What founders are worried about now
 
@@ -164,6 +164,7 @@ Before the 2026 Budget, Nasscom had also asked that foreign tax which cannot be 
 - [IT industry asks before Budget 2026, 13 January 2026](https://www.outlookbusiness.com/budget/budget-2026-it-industry-seeks-higher-tax-breaks-for-hiring-clarity-on-foreign-tax-treaties) (Outlook Business)
 - [EU Data Act switching requirements, August 2025](https://www.lw.com/en/insights/2025/08/EU-Data-Act-Significant-New-Switching-Requirements-Due-to-Take-Effect-for-Data-Processing-Services) (Latham & Watkins)
 - [Section 174A and research expenditure, July 2025](https://www.morganlewis.com/pubs/2025/07/new-section-174a-restores-domestic-r-and-e-deductibility-but-other-changes-bring-mixed-results) (Morgan Lewis)
+- [US Government Publishing Office, S. 2976, 6 October 2025](https://www.govinfo.gov/app/details/BILLS-119s2976is)
 - [The HIRE proposal and outsourcing payments](https://www.rsmus.com/insights/services/business-tax/hire-act-proposes-reshape-outsourcing-excise-tax) (RSM US)
 
 This page is general information and is not legal advice.
