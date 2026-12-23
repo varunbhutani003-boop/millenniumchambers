@@ -61,6 +61,82 @@ To remove a topic: delete its content file, its `pages.json` entry and its line 
 - `robot-hand.webp` (physical-ai-robot-training-data-india-law): Franck V.
 - `industrial-robot-arms.webp` (robotics-law-india-robot-makers): Simon Kadula
 
+## Law by Industry
+
+One page for each industry, written for founders in that industry: where they get stuck, the law behind each problem, what must be in place, what other countries are doing, what founders are worried about now, what the industry is asking for, and where the law could do more. One industry is added on each run, in the order of the list below. When every industry on the list has a page, each run instead brings the oldest page up to date.
+
+To add an industry:
+
+1. Create `content/law-by-industry/<industry-slug>.md`. First line `# <Industry> in India: the law founders run into` (or a plainer headline of the same kind), then `## Law by Industry, <Industry>, updated <D Month YYYY>`, an opening paragraph that stays visible, a line starting `**In short:**`, then these sections in this order:
+   - `### Where founders get stuck`
+   - `### The law behind each problem`
+   - `### What a business in this industry must have in place`
+   - `### What other countries are doing`
+   - `### What founders are worried about now`
+   - `### What the industry is asking for`
+   - `### Where the law could do more`
+   - `### Sources`
+
+   End with a link line back to `/law-by-industry`.
+2. Add `"law-by-industry/<industry-slug>"` to `pages.json` with `title` (60 characters or fewer), `description` (one sentence), `"type": "article"`, `"date": "<YYYY-MM-DD>"`, an `image` and `image_alt` only if a picture already in `docs/assets/img/` fits, and `related` (two to four existing slugs on the same subject).
+3. In `content/law-by-industry.md`, add one line at the top of the list, in the same form as the Startup Insights list: `- **[<Industry>](/law-by-industry/<industry-slug>)** (updated <D Month YYYY>). <One sentence on the main problem and the main law.>`
+4. If `content/law-by-industry.md` does not exist yet, create it (`# Law by Industry`, `## The law founders run into, one industry at a time`, two short paragraphs on what the pages cover and that they are general information, then the list) and add `"law-by-industry"` to `pages.json` (`title`, `description`, `"type": "article"`, `"nav": "Law by Industry"`). The menu link appears by itself once it is listed.
+
+To bring a page up to date: change the sections that have moved, change the date in the sub-title, in `pages.json` and in the hub line, and move the hub line to the top.
+
+Order of industries (take the first one that has no page; a newer instruction from Varun on which industry comes next wins over this order):
+
+1. Textiles, apparel and fashion brands
+2. Beauty and personal care (D2C cosmetics)
+3. Packaged food, beverages and cloud kitchens
+4. Nutraceuticals and health supplements
+5. E-commerce sellers and marketplaces
+6. Quick commerce and dark stores
+7. Home services and gig-work platforms
+8. Logistics, courier and last-mile delivery
+9. Electric vehicles, batteries and EV fleets
+10. Digital lending and NBFCs
+11. Payments and fintech
+12. SaaS and software exporters
+13. Artificial intelligence products
+14. Edtech and coaching
+15. Healthtech and telemedicine
+16. Online pharmacies
+17. Medical devices and diagnostics
+18. Medical tourism and hospitals serving foreign patients
+19. Real estate developers, brokers and proptech
+20. Co-working and flexible office operators
+21. Online gaming
+22. Creators, influencers and digital media
+23. Agritech and food processing
+24. Drones
+25. Space technology
+26. Solar and renewable energy
+27. Auto components and contract manufacturing
+28. Consumer electronics and hardware
+29. Staffing, recruitment and HR technology
+30. Global capability centres and IT services
+31. Travel, hotels and homestays
+32. Restaurants, QSR chains and franchising
+33. Insurance distribution and insurtech
+34. Wealth management and investment advice
+35. Crypto and virtual digital assets
+36. Ride-hailing and mobility aggregators
+37. Jewellery
+38. Alcoholic beverages
+39. Merchandise exporters and importers
+40. Pharmaceutical manufacturing
+41. Recycling, waste management and EPR
+42. Toys and children's products
+43. Furniture and home decor
+44. Fitness, wellness and salons
+45. Pet care
+46. Semiconductors and deep technology
+47. Telecom, internet service and IoT devices
+48. Private schools, colleges and skilling institutes
+
+Robotics already has two guides (`robotics-law-india-robot-makers`, `physical-ai-robot-training-data-india-law`); link to them where relevant and do not write a third.
+
 ## Bar & Bench column picture
 
 The picture beside the column on the home page and the articles page belongs to Bar & Bench. It is loaded from their server with credit and a link (`column_figure()` in `build.py`); do not copy the file into this repo. In a content file, `{{bar-and-bench-column-image}}` on its own line inserts it.
