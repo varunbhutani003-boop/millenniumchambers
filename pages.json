@@ -867,5 +867,17 @@
       "india-legal-counsel-foreign-companies",
       "labour-codes-startups-india-guide"
     ]
+  },
+  "law-in-the-news": {
+    "title": "Law in the News: India and United States",
+    "description": "The law behind what India and the United States are searching for, explained in plain words with sources. One topic a day for each country, kept for three days.",
+    "type": "article",
+    "nav": "Law in the News"
+  },
+  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
+    "title": "Fog Delays at Delhi Airport: What Airlines Owe You",
+    "description": "What the DGCA rule gives a passenger when fog delays a flight: meals after two hours, a refund option after six, and the weather exception.",
+    "type": "article",
+    "date": "2026-12-24"
   }
 }

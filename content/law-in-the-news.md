@@ -8,7 +8,7 @@ The United States pages explain what has happened there and what it means for In
 
 ### India
 
-No topics at present.
+- **[Fog delays at Delhi airport: what an airline owes a passenger](/law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights)** (24 December 2026). The DGCA rule gives meals after a two-hour delay and a refund option after six hours, but excuses the airline from meals and hotel when the cause is weather.
 
 ### United States
 
