@@ -991,5 +991,19 @@
     "description": "How a car with no steering wheel can be sold in the United States: the maker certifies its own compliance, and what that means for Indian exporters of vehicles and parts.",
     "type": "article",
     "date": "2026-12-24"
+  },
+  "law-by-industry/ecommerce-sellers-marketplaces": {
+    "title": "E-commerce Seller and Marketplace Law in India",
+    "description": "New e-commerce rules from 1 January 2027, BIS marks, label declarations, GST and marketplace terms for online sellers, with the text of the law.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/laptop-and-papers.webp",
+    "image_alt": "A laptop beside printed planning sheets on a wooden desk",
+    "related": [
+      "consumer-complaint-ecommerce-insurance-company",
+      "does-dpdp-act-apply-small-business-d2c",
+      "business-registrations-licences-india",
+      "trademark-registration-startups-india"
+    ]
   }
 }

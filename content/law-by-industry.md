@@ -21,3 +21,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Home services and gig-work platforms](/law-by-industry/home-services-gig-work-platforms)** (updated 24 December 2026). Platforms must register workers on the Central portal and face a turnover-linked contribution under section 114 of the Code on Social Security, 2020, with State welfare fees on top.
 
 - **[SaaS and software exporters](/law-by-industry/saas-software-exporters)** (updated 24 December 2026). Export money must be declared to the bank each month and brought home within nine months under the RBI's Export and Import Regulations, 2026, while GST refunds turn on the definition of export of services in the IGST Act, 2017.
+
+- **[E-commerce sellers and marketplaces](/law-by-industry/ecommerce-sellers-marketplaces)** (updated 24 December 2026). Online sellers and platforms face new display, price-cut and dark-pattern audit duties from 1 January 2027 under the amended Consumer Protection (E-Commerce) Rules, 2020, alongside BIS, Legal Metrology and GST registration rules.
