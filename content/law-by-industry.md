@@ -89,3 +89,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Private schools, colleges and skilling institutes](/law-by-industry/private-schools-colleges-skilling)** (updated 24 December 2026). Lapsed recognition and unapproved fee increases put a school at risk under section 18 of the RTE Act, 2009, rule 158 of the Haryana School Education Rules, 2003 and Delhi's fee Act of 2025.
 
 - **[Telecom, internet service and IoT devices](/law-by-industry/telecom-internet-iot)** (updated 24 December 2026). Older telecom and internet licences must be put up for migration at least twelve months before they expire, and running a service without an authorisation is an offence under section 42 of the Telecommunications Act, 2023.
+
+- **[Furniture and home decor](/law-by-industry/furniture-home-decor)** (updated 24 December 2026). Beds, tables, chairs and storage units now need the BIS mark, and unmarked stock or a late shipment can stop a sale, under the Furniture (Quality Control) Order, 2025 and section 17 of the Bureau of Indian Standards Act, 2016.

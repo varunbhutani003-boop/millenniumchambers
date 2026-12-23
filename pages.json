@@ -1449,5 +1449,19 @@
       "data-breach-72-hours-dpdp-act",
       "dpdp-act-compliance-startups-india"
     ]
+  },
+  "law-by-industry/furniture-home-decor": {
+    "title": "Furniture Law in India: BIS Mark, Imports and Timber",
+    "description": "What furniture makers, importers and interior brands face in India: the BIS mark, port hold-ups, refunds, copied designs and timber proof, with the law quoted.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/papers-and-pen.webp",
+    "image_alt": "Printed papers, a pen and small potted plants on a wooden table",
+    "related": [
+      "trademark-registration-startups-india",
+      "msme-delayed-payment-recovery-msmed-act",
+      "consumer-complaint-ecommerce-insurance-company",
+      "business-registrations-licences-india"
+    ]
   }
 }
