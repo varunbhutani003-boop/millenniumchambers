@@ -12,7 +12,7 @@ For unlisted companies, ESOPs are issued under Section 62(1)(b) of the Companies
 
 ### Key requirements under Rule 12
 
-- Shareholder approval: the ESOP scheme must be approved by a special resolution of the shareholders.
+- Shareholder approval: Section 62(1)(b) and Rule 12 speak of a special resolution. For private companies, the Ministry of Corporate Affairs notification G.S.R. 464(E) dated 5 June 2015 replaced this with an ordinary resolution in Section 62(1)(b). Since June 2017 a private company can rely on this only if it has not defaulted in filing its financial statements or annual return with the Registrar. Rule 12 was not changed to match, so many private companies still pass a special resolution as a precaution. Check your articles and shareholders' agreement too, as they may ask for a higher approval.
 
 - Minimum vesting period: there must be at least one year between the grant of options and their vesting.
 
@@ -32,7 +32,7 @@ In general, the difference between the fair market value of the shares on the da
 
 - Adopt a written ESOP scheme covering eligibility, vesting, exercise price and period, and what happens on exit or termination.
 
-- Pass the board resolution and the shareholders' special resolution, and file the resolution with the Registrar where required.
+- Pass the board resolution and the shareholders' resolution, and file with the Registrar where required.
 
 - Issue clear grant letters and keep the SH-6 register up to date.
 
@@ -56,6 +56,7 @@ No. Rule 12 allows options for permanent employees and directors, but not indepe
 
 - Companies Act, 2013, Section 62(1)(b)
 - Companies (Share Capital and Debentures) Rules, 2014, Rule 12
+- Ministry of Corporate Affairs notification G.S.R. 464(E), 5 June 2015 (exemptions for private companies), as amended by G.S.R. 583(E), 13 June 2017
 
 ## Related reading
 
