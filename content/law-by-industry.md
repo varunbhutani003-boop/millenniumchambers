@@ -35,3 +35,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Artificial intelligence products](/law-by-industry/artificial-intelligence-products)** (updated 24 December 2026). AI companies must block and label realistic generated content under rule 3(3) of the IT Rules, 2021, while the right to train on copyright works under section 52 of the Copyright Act, 1957 is still under appeal.
 
 - **[Edtech and coaching](/law-by-industry/edtech-coaching)** (updated 24 December 2026). Result advertisements and fee refunds bring most of the penalties, under the Consumer Protection Act, 2019, and section 9 of the DPDP Act will require parental consent for users under 18 from 13 May 2027.
+
+- **[Online gaming](/law-by-industry/online-gaming)** (updated 24 December 2026). Online money games have been banned since 1 May 2026 whether they turn on skill or chance, and section 5 of the Promotion and Regulation of Online Gaming Act, 2025 with its definitions decides which games a studio may still offer.

@@ -1104,5 +1104,17 @@
       "labour-codes-startups-india-guide"
     ],
     "faq": true
+  },
+  "law-by-industry/online-gaming": {
+    "title": "Online Gaming Law in India for Founders",
+    "description": "The 2026 ban on online money games, e-sports registration, GST demands, advertising and children's data in India, with the text of the law.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "dpdp-act-compliance-startups-india",
+      "dpdp-website-checklist-founders",
+      "whatsapp-marketing-consent-dpdp-act",
+      "startup-legal-guides-india"
+    ]
   }
 }
