@@ -140,6 +140,84 @@ GUIDES = [
     ("cyber-fraud-complaint-1930-bank-refund", "Cyber fraud and bank refunds", "The 1930 helpline and the RBI rules changing on 1 January 2027."),
 ]
 
+# Guides grouped by topic, so no page has to print all of them in one long list.
+GUIDE_CATS = [
+    ("Funding and founders", ["credit-guarantee-scheme-startups-cgss-2026", "founders-agreement-startups-india",
+                              "term-sheet-startups-india", "esop-startups-india-legal-guide"]),
+    ("Data protection (DPDP Act)", ["dpdp-act-compliance-startups-india", "dpdp-website-checklist-founders",
+                                    "does-dpdp-act-apply-small-business-d2c", "whatsapp-marketing-consent-dpdp-act",
+                                    "dpdp-vendor-contract-data-processor-agreement", "dpdp-act-employee-data-hr",
+                                    "data-breach-72-hours-dpdp-act"]),
+    ("Registrations and licences", ["licences-gurugram-startup-first-90-days", "mca-filings-after-company-incorporation-india",
+                                    "trademark-registration-startups-india", "fssai-registration-licence-2026-turnover-limits"]),
+    ("Employment", ["labour-codes-startups-india-guide", "non-compete-clause-india-section-27-startups",
+                    "salary-not-paid-full-and-final-settlement-india"]),
+    ("Recovery and legal notices", ["msme-delayed-payment-recovery-msmed-act", "send-legal-notice-recovery-of-money-india",
+                                    "reply-to-legal-notice-gurugram"]),
+    ("Consumer and cyber complaints", ["consumer-complaint-ecommerce-insurance-company", "cyber-fraud-complaint-1930-bank-refund"]),
+]
+_G = {s_: (s_, t_, d_) for s_, t_, d_ in GUIDES}
+_seen = [x for _, l in GUIDE_CATS for x in l]
+assert sorted(_seen) == sorted(_G), "every guide must sit in exactly one category: " + str(set(_G) ^ set(_seen))
+
+
+def guide_cat(slug):
+    """Name of the category a guide belongs to, or None."""
+    for name, slugs in GUIDE_CATS:
+        if slug in slugs:
+            return name
+    return None
+
+
+def guide_folds(cls, cards=False, skip=None, open_cat=None):
+    """The guides as one collapsed heading per category."""
+    out = []
+    for name, slugs in GUIDE_CATS:
+        rows = [_G[x] for x in slugs if x != skip]
+        if not rows:
+            continue
+        if cards:
+            inner = '<ul class="cards">' + "".join(
+                f'<li><a href="/{s_}"><strong>{esc(t_)}</strong><span>{esc(d_)}</span></a></li>' for s_, t_, d_ in rows) + '</ul>'
+        else:
+            inner = '<ul>' + "".join(f'<li><a href="/{s_}">{esc(t_)}</a></li>' for s_, t_, _ in rows) + '</ul>'
+        out.append(f'<details class="{cls}"{" open" if name == open_cat else ""}><summary>{esc(name)} '
+                   f'<span class="n">{len(rows)}</span></summary>{inner}</details>')
+    return "".join(out)
+
+
+# Footer "About" links, grouped the same way.
+ABOUT_CATS = [
+    ("The practice", [
+        '<a href="/varun-bhutani-advocate-gurugram">Advocate Varun Bhutani</a>',
+        '<a href="/startup-corporate-law-practice-areas-gurugram">Practice areas</a>',
+        '<a href="/legal-retainer-outside-counsel-startups">Legal retainer for startups</a>',
+        '<a href="/startup-insights">Startup Insights</a>',
+        '<a href="/varun-bhutani-articles-media">Articles and interviews</a>',
+        'In Bar &amp; Bench: <a href="{BNB_COLUMN}" rel="noopener">{BNB_TITLE}</a>',
+    ]),
+    ("Lawyer in Gurgaon, by matter", [
+        '<a href="/startup-lawyer-gurgaon-gurugram">Startup lawyer in Gurgaon</a>',
+        '<a href="/corporate-lawyer-gurgaon">Corporate lawyer in Gurgaon</a>',
+        '<a href="/contract-drafting-lawyer-gurgaon">Contract drafting &amp; review</a>',
+        '<a href="/dpdp-lawyer-gurugram">DPDP lawyer in Gurugram</a>',
+        '<a href="/nbfc-fintech-lawyer-gurgaon">NBFC &amp; fintech lawyer in Gurgaon</a>',
+        '<a href="/employment-labour-lawyer-gurgaon">Employment &amp; labour lawyer</a>',
+    ]),
+    ("Recovery and disputes", [
+        '<a href="/debt-recovery-lawyer-gurgaon">Debt recovery lawyer in Gurgaon</a>',
+        '<a href="/msme-delayed-payment-lawyer-gurgaon">MSME delayed payment lawyer</a>',
+        '<a href="/cheque-bounce-lawyer-gurgaon">Cheque bounce lawyer in Gurgaon</a>',
+        '<a href="/hrera-advocate-gurugram">HRERA advocate in Gurugram</a>',
+        '<a href="/consumer-court-gurgaon-complaint">Consumer court, Gurgaon</a>',
+    ]),
+    ("Registrations", [
+        '<a href="/company-registration-gurgaon">Company registration in Gurgaon</a>',
+        '<a href="/trademark-registration-gurgaon">Trademark registration in Gurgaon</a>',
+        '<a href="/business-registrations-licences-india">Registrations &amp; licences</a>',
+    ]),
+]
+
 BCI_SHORT = ("As per Bar Council of India rules, this website is for information only and is not a "
              "solicitation or advertisement.")
 
@@ -329,10 +407,17 @@ def person_schema():
         }],
     }
 
+def about_folds():
+    return "".join(
+        f'<details class="fcat"><summary>{esc(n)} <span class="n">{len(l)}</span></summary><ul>'
+        + "".join("<li>" + x.replace("{BNB_COLUMN}", BNB_COLUMN).replace("{BNB_TITLE}", esc(BNB_TITLE)) + "</li>" for x in l)
+        + "</ul></details>" for n, l in ABOUT_CATS)
+
+
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "14"
+CSS_VER = "15"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, image_alt=None, lead=None, crumbs=True, kind="page", lang="en"):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
@@ -439,32 +524,13 @@ if(q)document.addEventListener('DOMContentLoaded',function(){{var d=document.cre
     </div>
     <div>
       <p class="fhead">Guides for founders</p>
-      <ul>{''.join(f'<li><a href="/{s}">{esc(t)}</a></li>' for s, t, _ in GUIDES)}</ul>
+      {guide_folds("fcat")}
     </div>
     <div>
       <p class="fhead">About</p>
+      {about_folds()}
       <ul>
-        <li><a href="/varun-bhutani-advocate-gurugram">Advocate Varun Bhutani</a></li>
-        <li><a href="/startup-corporate-law-practice-areas-gurugram">Practice areas</a></li>
-        <li><a href="/startup-lawyer-gurgaon-gurugram">Startup lawyer in Gurgaon</a></li>
-        <li><a href="/corporate-lawyer-gurgaon">Corporate lawyer in Gurgaon</a></li>
-        <li><a href="/debt-recovery-lawyer-gurgaon">Debt recovery lawyer in Gurgaon</a></li>
-        <li><a href="/msme-delayed-payment-lawyer-gurgaon">MSME delayed payment lawyer</a></li>
-        <li><a href="/cheque-bounce-lawyer-gurgaon">Cheque bounce lawyer in Gurgaon</a></li>
-        <li><a href="/dpdp-lawyer-gurugram">DPDP lawyer in Gurugram</a></li>
-        <li><a href="/nbfc-fintech-lawyer-gurgaon">NBFC &amp; fintech lawyer in Gurgaon</a></li>
-        <li><a href="/legal-retainer-outside-counsel-startups">Legal retainer for startups</a></li>
-        <li><a href="/hrera-advocate-gurugram">HRERA advocate in Gurugram</a></li>
-        <li><a href="/company-registration-gurgaon">Company registration in Gurgaon</a></li>
-        <li><a href="/trademark-registration-gurgaon">Trademark registration in Gurgaon</a></li>
-        <li><a href="/employment-labour-lawyer-gurgaon">Employment &amp; labour lawyer</a></li>
-        <li><a href="/contract-drafting-lawyer-gurgaon">Contract drafting &amp; review</a></li>
-        <li><a href="/consumer-court-gurgaon-complaint">Consumer court, Gurgaon</a></li>
         <li><a href="/startup-lawyer-delhi">Startup lawyer, Delhi</a> · <a href="/startup-lawyer-noida">Noida</a></li>
-        <li><a href="/business-registrations-licences-india">Registrations &amp; licences</a></li>
-        <li><a href="/startup-insights">Startup Insights</a></li>
-        <li><a href="/varun-bhutani-articles-media">Articles and interviews</a></li>
-        <li>In Bar &amp; Bench: <a href="{BNB_COLUMN}" rel="noopener">{BNB_TITLE}</a></li>
         <li lang="hi">हिंदी में: <a href="/paisa-vasooli-vakil-gurgaon">पैसा वसूली</a> · <a href="/cheque-bounce-vakil-gurgaon">चेक बाउंस</a> · <a href="/legal-notice-jawab-vakil-gurgaon">लीगल नोटिस का जवाब</a> · <a href="/rera-shikayat-vakil-gurugram">RERA शिकायत</a></li>
         <li><a href="{FIRM['linkedin_firm']}">LinkedIn</a> · <a href="{FIRM['youtube']}">YouTube</a></li>
         <li><a href="/disclaimer">Disclaimer</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms-of-use">Terms</a> · <button type="button" class="linkbtn" onclick="mcGate(true)">Cookie settings</button></li>
@@ -676,9 +742,9 @@ def build_inner(slug, meta):
                       for w, d in (("Published", meta.get("date")), ("Updated", pdate)) if d and not (w == "Updated" and d == meta.get("date"))) + '</p>')
     related = ""
     if kind == "article":
-        items = "".join(f'<li><a href="/{s}"><strong>{esc(t)}</strong><span>{esc(d)}</span></a></li>'
-                        for s, t, d in GUIDES if s != slug)
-        related = f'<aside class="related" aria-labelledby="rel"><h2 id="rel">More guides for founders</h2><ul class="cards">{items}</ul></aside>'
+        cat = guide_cat(slug)
+        related = (f'<aside class="related" aria-labelledby="rel"><h2 id="rel">More guides for founders</h2>'
+                   f'{guide_folds("fold gcat", cards=True, skip=slug, open_cat=cat)}</aside>')
     rel = meta.get("related") or []
     if rel:
         hi = meta.get("lang") == "hi"
@@ -708,7 +774,7 @@ def build_inner(slug, meta):
   </div>
   <div class="sidecard light">
     <p class="fhead">Guides for founders</p>
-    <ul>{''.join(f'<li><a href="/{s}">{esc(t)}</a></li>' for s, t, _ in GUIDES if s != slug)}</ul>
+    {guide_folds("scat", skip=slug, open_cat=guide_cat(slug))}
   </div>
 </aside>
 </div>
@@ -839,7 +905,7 @@ def build_home():
   <div class="wrap">
     <h2 id="gd">Guides for founders</h2>
     <p class="sub">Plain-English notes on the legal questions Indian startups ask most. General information only.</p>
-    <ul class="cards">{guides}</ul>
+    {guide_folds("fold gcat", cards=True)}
   </div>
 </section>
 

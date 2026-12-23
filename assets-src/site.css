@@ -346,3 +346,16 @@ figure.wide img,figure.portrait img,figure.poster img{height:auto}
 .share-fab{position:fixed;left:20px;bottom:20px;z-index:40;background:#fff;color:var(--ink);border:1.5px solid var(--gold);border-radius:999px;padding:11px 18px;font:600 15.5px var(--sans);cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .share-fab:hover{background:var(--gold);color:#fff}
 @media print{.share-fab,.help-fab{display:none}}
+
+/* guides and footer links grouped under headings that open on a tap */
+details.gcat>summary{font-family:var(--serif);font-size:20px}
+details.gcat .cards{margin:0;padding:4px 18px 18px}
+.n{display:inline-block;margin-left:8px;font:600 12.5px/1 var(--sans,system-ui,sans-serif);color:var(--gold-d);border:1px solid currentColor;border-radius:20px;padding:3px 8px;vertical-align:middle}
+details.fcat,details.scat{border:0;border-bottom:1px solid rgba(255,255,255,.12);padding:9px 0}
+details.scat{border-bottom-color:var(--line)}
+details.fcat>summary,details.scat>summary{font-size:15.5px;font-weight:600}
+details.fcat>summary{color:#e9e5dc}
+details.fcat>summary::after,details.scat>summary::after{font-size:20px;top:-4px}
+details.fcat .n{color:#cdb47c}
+details.fcat ul,details.scat ul{margin:8px 0 4px}
+footer details.fcat+ul{margin-top:12px}
