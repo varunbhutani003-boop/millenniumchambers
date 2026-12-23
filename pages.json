@@ -1231,5 +1231,19 @@
       "business-registrations-licences-india",
       "dpdp-act-compliance-startups-india"
     ]
+  },
+  "law-by-industry/global-capability-centres-it-services": {
+    "title": "Global Capability Centres and IT Services: Indian Law",
+    "description": "Transfer pricing margins, secondments, GST refunds, job cuts and SEZ space: the Indian law that GCCs and IT services companies run into, with the text.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/gurugram-night.webp",
+    "image_alt": "An office tower and highway in Gurugram at night",
+    "related": [
+      "labour-codes-startups-india-guide",
+      "dpdp-act-employee-data-hr",
+      "india-legal-counsel-foreign-companies",
+      "posh-external-member-internal-committee"
+    ]
   }
 }

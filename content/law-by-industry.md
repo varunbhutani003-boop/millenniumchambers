@@ -55,3 +55,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Healthtech and telemedicine](/law-by-industry/healthtech-telemedicine)** (updated 24 December 2026). Fees tied to each patient, rushed prescriptions and unlicensed health software put doctors and founders at risk under the NMC guidelines of October 2026 and section 27 of the Drugs and Cosmetics Act, 1940.
 
 - **[Agritech and food processing](/law-by-industry/agritech-food-processing)** (updated 24 December 2026). Unlisted farm inputs, failed seed, unlicensed buying and stopped exports cost founders most, under the Fertiliser Control Order, 1985 and section 7 of the Essential Commodities Act, 1955.
+
+- **[Global capability centres and IT services](/law-by-industry/global-capability-centres-it-services)** (updated 24 December 2026). Payments for staff seconded from headquarters are in dispute before the Supreme Court, and job cuts must follow section 70 of the Industrial Relations Code, 2020 even for well-paid technical staff.
