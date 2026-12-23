@@ -97,3 +97,7 @@ The pages are general information as on the date shown on each and are not legal
 - **[Space technology](/law-by-industry/space-technology)** (updated 24 December 2026). There is no Space Act yet, so nearly every activity runs on an IN-SPACe authorisation under the Indian Space Policy, 2023, and its terms let the Government recover liability claims from the operator in full.
 
 - **[Jewellery](/law-by-industry/jewellery)** (updated 24 December 2026). Selling gold without a valid hallmark is the first risk to check, under sections 15 and 29 of the Bureau of Indian Standards Act, 2016, followed by savings schemes that can become unlawful deposits and by large cash dealings.
+
+- **[Insurance distribution and insurtech](/law-by-industry/insurance-distribution-insurtech)** (updated 24 December 2026). Selling insurance needs an IRDAI certificate under section 42D of the Insurance Act, 1938, and existing registrants must apply for a fresh one by 31 January 2027.
+
+- **[Semiconductors and deep technology](/law-by-industry/semiconductors-deep-technology)** (updated 24 December 2026). An unregistered chip layout cannot be defended in court under section 16 of the Semiconductor Integrated Circuits Layout-Design Act, 2000, and design files sent abroad can be controlled exports.

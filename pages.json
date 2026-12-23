@@ -1500,5 +1500,30 @@
       "does-dpdp-act-apply-small-business-d2c",
       "business-registrations-licences-india"
     ]
+  },
+  "law-by-industry/insurance-distribution-insurtech": {
+    "title": "Insurance Distribution and Insurtech Law in India",
+    "description": "IRDAI registration, seller tagging, commission, premium handling, dark patterns and calls for insurance sellers in India, with the text of the law.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/papers-and-pen.webp",
+    "image_alt": "Printed forms and a pen on a wooden desk",
+    "related": [
+      "dpdp-act-compliance-startups-india",
+      "whatsapp-marketing-consent-dpdp-act",
+      "consumer-complaint-ecommerce-insurance-company"
+    ]
+  },
+  "law-by-industry/semiconductors-deep-technology": {
+    "title": "Semiconductor and Deep Tech Law in India: Founder Guide",
+    "description": "What chip and deep-tech founders face in India: Semicon 2.0 ownership terms, layout registration, SCOMET export control, patent filing and import checks.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "robotics-law-india-robot-makers",
+      "term-sheet-startups-india",
+      "esop-startups-india-legal-guide",
+      "founders-agreement-startups-india"
+    ]
   }
 }
