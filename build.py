@@ -88,7 +88,7 @@ NAV = [
     ("/labour-codes-startups-india-guide", "Labour Codes"),
     ("/startup-insights", "Insights"),
     ("/varun-bhutani-articles-media", "Articles"),
-    ("/#guides", "Guides"),
+    ("/startup-legal-guides-india", "Guides"),
 ]
 # "Law in the News" joins the menu only once its hub page is listed in pages.json.
 try:
@@ -159,6 +159,35 @@ GUIDE_CATS = [
 _G = {s_: (s_, t_, d_) for s_, t_, d_ in GUIDES}
 _seen = [x for _, l in GUIDE_CATS for x in l]
 assert sorted(_seen) == sorted(_G), "every guide must sit in exactly one category: " + str(set(_G) ^ set(_seen))
+
+
+GUIDES_HUB = "startup-legal-guides-india"
+GUIDE_CAT_BLURB = {
+    "Funding and founders": "Raising money and splitting ownership: the startup loan guarantee scheme, founders' agreements, term sheets and ESOPs.",
+    "Data protection (DPDP Act)": "The Digital Personal Data Protection Act, 2023 for a small team: deadlines, website checks, consent, vendors, employee data and breaches.",
+    "Registrations and licences": "What a new company must register for and file: first licences, MCA filings, trademarks and FSSAI.",
+    "Employment": "Hiring and exits under Indian law: the Labour Codes, non-compete clauses and unpaid salary or full and final dues.",
+    "Recovery and legal notices": "Getting paid and answering claims: MSME delayed payments, sending a legal notice for money and replying to one.",
+    "Consumer and cyber complaints": "Complaints against online sellers and insurers, and what to do after a cyber fraud.",
+}
+
+
+def cat_id(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def guide_hub_sections():
+    """Hub page body: one section per category, each a heading that opens to its guides."""
+    out = []
+    for name, slugs in GUIDE_CATS:
+        cards = "".join(f'<li><a href="/{s_}"><strong>{esc(t_)}</strong><span>{esc(d_)}</span></a></li>'
+                        for s_, t_, d_ in (_G[x] for x in slugs))
+        out.append(f'<details class="fold gcat" id="{cat_id(name)}"><summary><h2>{esc(name)}</h2> <span class="n">{len(slugs)}</span></summary>'
+                   f'<div class="fold-body"><p>{esc(GUIDE_CAT_BLURB[name])}</p><ul class="cards">{cards}</ul></div></details>')
+    # a link to /guides#category opens that category
+    out.append("<script>(function(){function o(){var e=location.hash&&document.getElementById(location.hash.slice(1));"
+               "if(e&&e.tagName==='DETAILS'){e.open=true;e.scrollIntoView();}}o();addEventListener('hashchange',o);})();</script>")
+    return "".join(out)
 
 
 def guide_cat(slug):
@@ -417,17 +446,17 @@ def about_folds():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "15"
+CSS_VER = "16"
 
-def page(slug, title, description, body, h1, *, schema_extra=None, image=None, image_alt=None, lead=None, crumbs=True, kind="page", lang="en"):
+def page(slug, title, description, body, h1, *, schema_extra=None, image=None, image_alt=None, lead=None, crumbs=True, kind="page", lang="en", trail=None):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)
     graph = [org_schema()]
     if schema_extra:
         graph += schema_extra
     if crumbs and slug:
+        steps = [("Home", DOMAIN + "/")] + [(n, DOMAIN + u) for n, u in (trail or [])] + [(h1, url)]
         graph.append({"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
-            {"@type": "ListItem", "position": 2, "name": h1, "item": url}]})
+            {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(steps, 1)]})
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
     nav = "".join(
         f'<a href="{h}"{" aria-current=\"page\"" if (h == "/" + slug or (h == "/" and slug == "")) else ""}>{esc(t)}</a>'
@@ -436,8 +465,9 @@ def page(slug, title, description, body, h1, *, schema_extra=None, image=None, i
     og_alt = image_alt if image and image_alt else (h1 if image else "Millennium Chambers, Gurugram")
     og_dim = img_size(og_img[len(DOMAIN):]) if og_img.startswith(DOMAIN) else None
     og_size = (f'<meta property="og:image:width" content="{og_dim[0]}">\n<meta property="og:image:height" content="{og_dim[1]}">\n') if og_dim else ""
+    mid = "".join(f'<a href="{u}">{esc(n)}</a> <span aria-hidden="true">/</span> ' for n, u in (trail or []))
     crumb_html = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> '
-                  f'<span>{esc(h1)}</span></nav>') if (crumbs and slug) else ""
+                  f'{mid}<span>{esc(h1)}</span></nav>') if (crumbs and slug) else ""
     hero = "" if slug == "" else f"""
 <header class="pagehead">
   <div class="wrap">
@@ -523,7 +553,7 @@ if(q)document.addEventListener('DOMContentLoaded',function(){{var d=document.cre
       Serving clients in Gurugram, New Delhi and Noida</address>
     </div>
     <div>
-      <p class="fhead">Guides for founders</p>
+      <p class="fhead"><a href="/{GUIDES_HUB}">Guides for founders</a></p>
       {guide_folds("fcat")}
     </div>
     <div>
@@ -699,6 +729,19 @@ def build_inner(slug, meta):
     pdate = page_date(slug, meta)
     extra = []
     kind = meta.get("type", "page")
+    cat = guide_cat(slug)
+    trail = [("Guides", "/" + GUIDES_HUB), (cat, "/" + GUIDES_HUB + "#" + cat_id(cat))] if cat else None
+    if slug == GUIDES_HUB:
+        article = article.replace("<p>{{guide-categories}}</p>", guide_hub_sections())
+        extra.append({"@type": "CollectionPage", "@id": DOMAIN + "/" + slug + "#page", "url": DOMAIN + "/" + slug,
+                      "name": h1, "description": meta["description"], "inLanguage": "en-IN", "dateModified": pdate,
+                      "publisher": {"@id": DOMAIN + "/#firm"},
+                      "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
+                      "hasPart": [{"@type": "ItemList", "name": name, "description": GUIDE_CAT_BLURB[name],
+                                   "url": DOMAIN + "/" + slug + "#" + cat_id(name), "numberOfItems": len(slugs),
+                                   "itemListElement": [{"@type": "ListItem", "position": i, "name": _G[x][1], "url": DOMAIN + "/" + x}
+                                                       for i, x in enumerate(slugs, 1)]} for name, slugs in GUIDE_CATS]})
+        extra.append(person_schema())
     short = re.search(r"\*\*In short:\*\* (.+)", body_md)
     sources = re.search(r"^## Sources\n\n((?:- .+\n?)+)", body_md, flags=re.M)
     if kind == "article":
@@ -710,6 +753,7 @@ def build_inner(slug, meta):
                       **({"citation": cites} if cites else {}), "description": meta["description"],
                       "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
                       "publisher": {"@id": DOMAIN + "/#firm"}, "dateModified": pdate, "inLanguage": "en-IN",
+                      **({"articleSection": cat, "isPartOf": {"@id": DOMAIN + "/" + GUIDES_HUB + "#page"}} if cat else {}),
                       **({"datePublished": meta["date"]} if meta.get("date") else {}),
                       "mainEntityOfPage": DOMAIN + "/" + slug, **({"image": img_abs} if img else {})})
         extra.append(person_schema())
@@ -742,8 +786,7 @@ def build_inner(slug, meta):
                       for w, d in (("Published", meta.get("date")), ("Updated", pdate)) if d and not (w == "Updated" and d == meta.get("date"))) + '</p>')
     related = ""
     if kind == "article":
-        cat = guide_cat(slug)
-        related = (f'<aside class="related" aria-labelledby="rel"><h2 id="rel">More guides for founders</h2>'
+        related = (f'<aside class="related" aria-labelledby="rel"><h2 id="rel"><a href="/{GUIDES_HUB}">More guides for founders</a></h2>'
                    f'{guide_folds("fold gcat", cards=True, skip=slug, open_cat=cat)}</aside>')
     rel = meta.get("related") or []
     if rel:
@@ -772,14 +815,14 @@ def build_inner(slug, meta):
     <p class="fhead">Startup &amp; MSME Help Desk</p>
     <p>Founders and MSME owners with a question on funding, unpaid dues, notices, licences or contracts: <a href="/startup-msme-help-desk">see the Help Desk</a> or call <a href="tel:+919217648824">{FIRM['phone']}</a>.</p>
   </div>
-  <div class="sidecard light">
-    <p class="fhead">Guides for founders</p>
+  {'' if slug == GUIDES_HUB else f'''<div class="sidecard light">
+    <p class="fhead"><a href="/{GUIDES_HUB}">Guides for founders</a></p>
     {guide_folds("scat", skip=slug, open_cat=guide_cat(slug))}
-  </div>
+  </div>'''}
 </aside>
 </div>
 {f'<div class="wrap">{related}</div>' if related else ''}"""
-    html_out = page(slug, meta["title"], meta["description"], body, h1, schema_extra=extra, image=img_abs, image_alt=meta.get("image_alt"), kind=kind, lang=meta.get("lang", "en"))
+    html_out = page(slug, meta["title"], meta["description"], body, h1, schema_extra=extra, image=img_abs, image_alt=meta.get("image_alt"), kind=kind, lang=meta.get("lang", "en"), trail=trail)
     if kind == "article":
         dates = f'<meta property="article:modified_time" content="{pdate}">\n<meta property="article:author" content="{DOMAIN}/varun-bhutani-advocate-gurugram">\n'
         if meta.get("date"):
@@ -906,6 +949,7 @@ def build_home():
     <h2 id="gd">Guides for founders</h2>
     <p class="sub">Plain-English notes on the legal questions Indian startups ask most. General information only.</p>
     {guide_folds("fold gcat", cards=True)}
+    <p><a class="more" href="/{GUIDES_HUB}">All guides on one page, by topic</a></p>
   </div>
 </section>
 
@@ -993,7 +1037,7 @@ def build_home():
     return title, desc
 
 def build_extras(pages, titles):
-    urls = [("", "1.0")] + [(s, "0.8" if m.get("type") in ("article", "person") else "0.5") for s, m in pages.items()]
+    urls = [("", "1.0")] + [(s, "0.8" if (m.get("type") in ("article", "person") or s == GUIDES_HUB) else "0.5") for s, m in pages.items()]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for s, pr in urls:
         d = LASTMOD_NEW.get(s or "/", {}).get("date") or page_date(s, pages.get(s) if s else None)
@@ -1021,8 +1065,10 @@ def build_extras(pages, titles):
         if s.startswith("law-in-the-news"): return "Law in the News (current topics)"
         if s.startswith("law-by-industry"): return "Law by Industry"
         if m.get("type") == "person" or s in ("varun-bhutani-articles-media", "startup-corporate-law-practice-areas-gurugram", "startup-msme-help-desk"): return "About the practice"
+        if s == GUIDES_HUB: return "Guides"
+        if guide_cat(s): return "Guides: " + guide_cat(s)
         return "Guides" if m.get("type") == "article" else "Practice pages"
-    for head in ("About the practice", "Guides", "Practice pages", "Law by Industry", "Startup Insights (dated issues)", "Law in the News (current topics)", "Optional"):
+    for head in ("About the practice", "Guides", *("Guides: " + n for n, _ in GUIDE_CATS), "Practice pages", "Law by Industry", "Startup Insights (dated issues)", "Law in the News (current topics)", "Optional"):
         items = [f"- [{titles[s]}]({DOMAIN}/{s}): {m['description']}" for s, m in pages.items() if group(s, m) == head]
         if items:
             lines += ["", f"## {head}", ""] + items
@@ -1044,7 +1090,7 @@ def build_extras(pages, titles):
         f'<meta http-equiv="refresh" content="0; url={DOMAIN}/"><script>location.replace("/")</script><a href="/">Continue to Millennium Chambers</a>')
     nf = page("404", "Page not found | Millennium Chambers", "This page could not be found.",
               '<div class="wrap prose"><p>The page you were looking for has moved or does not exist. '
-              'Try the <a href="/">home page</a>, our <a href="/#guides">guides for founders</a> or '
+              'Try the <a href="/">home page</a>, our <a href="/startup-legal-guides-india">guides for founders</a> or '
               '<a href="/startup-insights">Startup Insights</a>.</p></div>', "Page not found", crumbs=False)
     nf = nf.replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex">')
     open(os.path.join(OUT, "404.html"), "w").write(rebase(nf))

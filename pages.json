@@ -119,6 +119,14 @@
     ],
     "faq": true
   },
+  "startup-legal-guides-india": {
+    "title": "Startup Legal Guides India: DPDP, Funding, Licences",
+    "description": "Plain-English legal guides for Indian startups and founders, grouped by topic: funding, DPDP Act, registrations and licences, employment, recovery and complaints.",
+    "type": "page",
+    "nav": "Guides for founders",
+    "image": "/assets/img/founders-meeting.webp",
+    "image_alt": "Founders in a meeting"
+  },
   "startup-insights": {
     "title": "Startup Insights: Indian Funding & Legal Updates Weekly",
     "description": "Weekly issues on Indian startup funding rounds and the regulatory changes founders should know, with the legal angle explained. One page per issue.",

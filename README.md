@@ -9,6 +9,10 @@ Source for the Millennium Chambers website, served free by GitHub Pages from the
 3. Run `python3 build.py` (needs `pip install markdown`). This regenerates `docs/`, including `sitemap.xml` and `llms.txt`.
 4. Commit and push to `main`. GitHub Pages publishes in about a minute.
 
+## Guides for founders
+
+The guides are listed in `GUIDES` in `build.py` and grouped in `GUIDE_CATS`. A new guide needs a line in `GUIDES` and its slug in one category of `GUIDE_CATS` (the build stops if a guide is in no category). The grouping drives the home page section, the footer, the sidebar, the hub page `/startup-legal-guides-india`, the breadcrumb on each guide (Home / Guides / Category / Guide), the `articleSection` in its schema and the `Guides: <category>` sections of `llms.txt`.
+
 ## Startup Insights
 
 Each issue is its own page. To add one:

@@ -1,7 +1,7 @@
 {
  "/": {
   "date": "2026-12-24",
-  "hash": "dea9d3db1530"
+  "hash": "4b224dbc8d17"
  },
  "business-registrations-licences-india": {
   "date": "2026-12-16",
@@ -254,6 +254,10 @@
  "startup-lawyer-noida": {
   "date": "2026-12-16",
   "hash": "429dbcfc1981"
+ },
+ "startup-legal-guides-india": {
+  "date": "2026-12-24",
+  "hash": "d2d67e49ecf5"
  },
  "startup-msme-help-desk": {
   "date": "2026-12-16",
