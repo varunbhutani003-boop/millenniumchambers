@@ -1219,5 +1219,17 @@
       "data-breach-72-hours-dpdp-act",
       "dpdp-vendor-contract-data-processor-agreement"
     ]
+  },
+  "law-by-industry/agritech-food-processing": {
+    "title": "Agritech and Food Processing: The Law Founders Face",
+    "description": "Where agritech and food processing founders in India get stuck on inputs, online sales, farm buying, residues and exports, and the law behind it.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "fssai-registration-licence-2026-turnover-limits",
+      "msme-delayed-payment-recovery-msmed-act",
+      "business-registrations-licences-india",
+      "dpdp-act-compliance-startups-india"
+    ]
   }
 }

@@ -53,3 +53,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Solar and renewable energy](/law-by-industry/solar-renewable-energy)** (updated 24 December 2026). Net metering and open access projects commissioned after 31 December 2026 must use approved solar cells, and late financing papers can cost a project its connectivity under Regulation 11B of the CERC network access regulations.
 
 - **[Healthtech and telemedicine](/law-by-industry/healthtech-telemedicine)** (updated 24 December 2026). Fees tied to each patient, rushed prescriptions and unlicensed health software put doctors and founders at risk under the NMC guidelines of October 2026 and section 27 of the Drugs and Cosmetics Act, 1940.
+
+- **[Agritech and food processing](/law-by-industry/agritech-food-processing)** (updated 24 December 2026). Unlisted farm inputs, failed seed, unlicensed buying and stopped exports cost founders most, under the Fertiliser Control Order, 1985 and section 7 of the Essential Commodities Act, 1955.
