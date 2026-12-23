@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-24",
-  "hash": "4b224dbc8d17"
+  "date": "2026-12-23",
+  "hash": "05e38ed2ec12"
  },
  "business-registrations-licences-india": {
   "date": "2026-12-16",
@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "c5da72b2c186"
+  "hash": "34d92c803b21"
  },
  "law-by-industry/artificial-intelligence-products": {
   "date": "2026-12-23",
@@ -159,6 +159,10 @@
   "date": "2026-12-23",
   "hash": "38b4e1d63c6c"
  },
+ "law-by-industry/online-gaming": {
+  "date": "2026-12-23",
+  "hash": "d0d3d72ec561"
+ },
  "law-by-industry/packaged-food-beverages-cloud-kitchens": {
   "date": "2026-12-23",
   "hash": "6c8b1ef24cc5"
@@ -177,7 +181,7 @@
  },
  "law-by-industry/textiles-apparel-fashion-brands": {
   "date": "2026-12-23",
-  "hash": "86fe07875e6e"
+  "hash": "ef8262710dd1"
  },
  "law-in-the-news": {
   "date": "2026-12-23",
@@ -347,6 +351,10 @@
   "date": "2026-12-22",
   "hash": "5a7dfb69b788"
  },
+ "textile-law-changes-2026-tsrs-returns": {
+  "date": "2026-12-23",
+  "hash": "d8ffb785c759"
+ },
  "trademark-registration-gurgaon": {
   "date": "2026-12-16",
   "hash": "f6f3856178ab"
@@ -356,16 +364,16 @@
   "hash": "e562056a177e"
  },
  "varun-bhutani-advocate-gurugram": {
-  "date": "2026-12-22",
-  "hash": "a8ac0098bb7e"
+  "date": "2026-12-23",
+  "hash": "a5e5462611d4"
  },
  "varun-bhutani-articles-media": {
   "date": "2026-12-24",
   "hash": "e9d901981f85"
  },
  "weave-women-entrepreneurs-workshop-ims-noida": {
-  "date": "2026-12-15",
-  "hash": "f240564fb497"
+  "date": "2026-12-23",
+  "hash": "6f8f34a9b170"
  },
  "whatsapp-marketing-consent-dpdp-act": {
   "date": "2026-12-22",

@@ -22,7 +22,7 @@
 
 ## Guides
 
-- [Legal guides for Indian startups and founders](https://www.millenniumchambers.in/startup-legal-guides-india/): Plain-English legal guides for Indian startups and founders, grouped by topic: funding, DPDP Act, registrations and licences, employment, recovery and complaints.
+- [Legal guides for Indian startups and founders](https://www.millenniumchambers.in/startup-legal-guides-india/): Plain-English legal guides for Indian startups, by topic: funding, DPDP Act, registrations and licences, employment, recovery and complaints.
 - [Cheque Bounce Under Section 138: A Guide for Businesses Owed Money](https://www.millenniumchambers.in/cheque-bounce-section-138-guide-businesses/): Cheque bounce under Section 138 NI Act: 30-day notice, 15-day wait, 1-month filing window, interim compensation and settlement, explained for businesses.
 - [Homebuyer and RWA Rights in Gurugram: Possession, Maintenance Charges, Handover and Conveyance](https://www.millenniumchambers.in/homebuyer-rwa-rights-gurugram/): Rights of Gurugram homebuyers and RWAs: maintenance charges, handover of common areas, conveyance deed and where to complain.
 - [Physical AI Training Data from India: What the Law Requires](https://www.millenniumchambers.in/physical-ai-robot-training-data-india-law/): Robots are trained on first-person video of Indian workers. How the DPDP Act, labour law and contracts apply to data buyers, collectors and host factories.
@@ -51,6 +51,7 @@
 - [Licences a Gurugram Startup Needs in Its First 90 Days](https://www.millenniumchambers.in/licences-gurugram-startup-first-90-days/): Checklist of registrations and licences for a new Gurugram startup in its first 90 days: GST, Shops Act, professional tax, PF/ESI and more.
 - [FSSAI Registration and Licence: The 2026 Turnover Limits](https://www.millenniumchambers.in/fssai-registration-licence-2026-turnover-limits/): FSSAI turnover limit from 1 April 2026: registration up to Rs 1.5 crore, State Licence up to Rs 50 crore, Central above that. Old and new limits compared.
 - [MCA Filings After Incorporating a Company in India](https://www.millenniumchambers.in/mca-filings-after-company-incorporation-india/): MCA filings in one table: AOC-4 up to 31 December 2026 and MGT-7A up to 31 January 2027 without additional fee, INC-20A, DPT-3, DIR-3 KYC and more.
+- [Textile Law Changes 2026: New Returns, Discount Rules and Label Penalties](https://www.millenniumchambers.in/textile-law-changes-2026-tsrs-returns/): GST-registered textile makers must now file returns with the Textile Commissioner. What else changes: discounts from 1 January 2027, labels, designs, night shifts.
 
 ## Guides: Employment
 
@@ -114,6 +115,7 @@
 - [Textiles, Apparel and Fashion Brands in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/textiles-apparel-fashion-brands/): Garment labels, copied designs, late-paying buyers, handloom and organic claims, and labour duties: the Indian law behind each problem for fashion brands.
 - [Artificial Intelligence Products in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/artificial-intelligence-products/): Training data, labels on generated content, personal data, RBI vendor terms and AI claims: the law Indian AI founders run into, with the text.
 - [Edtech and Coaching in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/edtech-coaching/): Topper ads, fee refunds, dark patterns, State registration and children's data rules for edtech and coaching in India, with the text of the law.
+- [Online Gaming in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/online-gaming/): The 2026 ban on online money games, e-sports registration, GST demands, advertising and children's data in India, with the text of the law.
 
 ## Startup Insights (dated issues)
 
