@@ -43,3 +43,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Online pharmacies](/law-by-industry/online-pharmacies)** (updated 24 December 2026). With no final e-pharmacy rules, every online medicine order must meet the shop licence under section 18(c) of the Drugs and Cosmetics Act, 1940 and the district-only delivery order of March 2020.
 
 - **[Real estate developers, brokers and proptech](/law-by-industry/real-estate-developers-brokers-proptech)** (updated 24 December 2026). Selling before registration and handing over late bring penalties and monthly interest, under sections 3, 18 and 59 of the Real Estate (Regulation and Development) Act, 2016 and Haryana's 2017 Rules.
+
+- **[Co-working and flexible office operators](/law-by-industry/co-working-flexible-office-operators)** (updated 24 December 2026). Since October 2026 a member's GST registration at a rented centre needs the operator's registered lease, while section 17(5) of the CGST Act, 2017 blocks much of the tax credit on fit-outs.

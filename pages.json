@@ -1153,5 +1153,19 @@
       "whatsapp-marketing-consent-dpdp-act",
       "labour-codes-startups-india-guide"
     ]
+  },
+  "law-by-industry/co-working-flexible-office-operators": {
+    "title": "Co-working and Flexible Offices in India: The Law",
+    "description": "GST registration at shared addresses, blocked credit on fit-outs, head leases, lock-in dues and fire rules for co-working operators in India.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/gurgaon-city.webp",
+    "image_alt": "Office towers in Gurugram",
+    "related": [
+      "business-registrations-licences-india",
+      "licences-gurugram-startup-first-90-days",
+      "contract-drafting-lawyer-gurgaon",
+      "dpdp-act-compliance-startups-india"
+    ]
   }
 }
