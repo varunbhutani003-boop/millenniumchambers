@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "3b4c37d1a2f9"
+  "hash": "3ce8a3b43a2d"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -145,7 +145,7 @@
  },
  "law-by-industry/creators-influencers-digital-media": {
   "date": "2026-12-23",
-  "hash": "49b34c58d127"
+  "hash": "13c8ab8a8dcb"
  },
  "law-by-industry/digital-lending-nbfcs": {
   "date": "2026-12-23",
@@ -242,6 +242,10 @@
  "law-by-industry/travel-hotels-homestays": {
   "date": "2026-12-23",
   "hash": "495461957d0d"
+ },
+ "law-by-industry/wealth-management-investment-advice": {
+  "date": "2026-12-23",
+  "hash": "e3bba94503c8"
  },
  "law-in-the-news": {
   "date": "2026-12-23",
