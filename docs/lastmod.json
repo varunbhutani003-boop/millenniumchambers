@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "0afb3876a643"
+  "hash": "04149b4bb750"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -130,6 +130,10 @@
  "law-by-industry/artificial-intelligence-products": {
   "date": "2026-12-23",
   "hash": "e56b4ffd4c09"
+ },
+ "law-by-industry/auto-components-contract-manufacturing": {
+  "date": "2026-12-23",
+  "hash": "2314954e4751"
  },
  "law-by-industry/beauty-personal-care-cosmetics": {
   "date": "2026-12-23",
