@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "cb344eeceaf9"
+  "hash": "8242f79fdd97"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -174,6 +174,10 @@
  "law-by-industry/electric-vehicles-batteries-ev-fleets": {
   "date": "2026-12-23",
   "hash": "70c4aba4a048"
+ },
+ "law-by-industry/fitness-wellness-salons": {
+  "date": "2026-12-23",
+  "hash": "3c6f43fca483"
  },
  "law-by-industry/global-capability-centres-it-services": {
   "date": "2026-12-23",
