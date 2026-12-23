@@ -28,6 +28,8 @@ To add a topic:
 3. In `content/law-in-the-news.md`, add one line at the top of the list under `### India` or `### United States`, in the same form as the Startup Insights list, and delete the line `No topics at present.` in that section.
 4. If `"law-in-the-news"` is not yet in `pages.json`, add it (`title`, `description`, `"type": "article"`, `"nav": "Law in the News"`). The menu link appears by itself once it is listed.
 
+A third list, `### India, from the source`, holds pages that reproduce an official text which is free to republish (a judgment, Gazette notification, Act or Bill, committee report, or an official release whose terms allow it). File name `content/law-in-the-news/source-<YYYY-MM-DD>-<short-slug>.md`; sub-title `## Law in the News, From the source, <date>`; sections `### Why people are searching for it`, `### What the document says`, `### The text`, `### Permission to reproduce` and `### Sources`. Same three-page, three-day rule and the same steps as above.
+
 To remove a topic: delete its content file, its `pages.json` entry and its line in `content/law-in-the-news.md`; search `content/` and `pages.json` (`related` lists) for its slug and remove any other link to it. If a country's list becomes empty, put back `No topics at present.`
 
 `docs/assets/` holds the stylesheet, favicon and images. Photos are from Unsplash, free under the Unsplash License.

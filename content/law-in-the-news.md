@@ -14,4 +14,10 @@ No topics at present.
 
 No topics at present.
 
+### India, from the source
+
+The judgment, notification, Bill or official release that people are searching for, reproduced from the official source with a short note on what it says.
+
+No topics at present.
+
 More from the practice: [Startup Insights](/startup-insights), weekly funding and regulatory updates for Indian founders.
