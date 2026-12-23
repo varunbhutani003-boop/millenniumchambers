@@ -44,6 +44,7 @@ Each issue is its own page. To add one:
 - `employees-at-desks.webp` (non-compete-clause-india-section-27-startups): Israel Andrade
 - `workplace-training.webp` (posh-external-member-internal-committee): Smartworks Coworking
 - `robot-hand.webp` (physical-ai-robot-training-data-india-law): Franck V.
+- `industrial-robot-arms.webp` (robotics-law-india-robot-makers): Simon Kadula
 
 ## Bar & Bench column picture
 

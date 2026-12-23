@@ -1,7 +1,7 @@
 {
  "/": {
   "date": "2026-12-24",
-  "hash": "d4271e7d1962"
+  "hash": "b18f1b4acdef"
  },
  "business-registrations-licences-india": {
   "date": "2026-12-16",
@@ -113,7 +113,7 @@
  },
  "india-legal-counsel-foreign-companies": {
   "date": "2026-12-24",
-  "hash": "6ad28fa74933"
+  "hash": "81eedc4f22af"
  },
  "labour-codes-startups-india-guide": {
   "date": "2026-12-23",
@@ -175,6 +175,10 @@
   "date": "2026-12-16",
   "hash": "c1950244b3df"
  },
+ "robotics-law-india-robot-makers": {
+  "date": "2026-12-24",
+  "hash": "b1310ef232b5"
+ },
  "salary-not-paid-full-and-final-settlement-india": {
   "date": "2026-12-23",
   "hash": "46e3f6da3d59"
@@ -185,7 +189,7 @@
  },
  "startup-corporate-law-practice-areas-gurugram": {
   "date": "2026-12-24",
-  "hash": "67c198f7b269"
+  "hash": "f910822aa291"
  },
  "startup-insights": {
   "date": "2026-12-22",

@@ -845,10 +845,27 @@
     "image": "/assets/img/robot-hand.webp",
     "image_alt": "A white robotic hand reaching forward",
     "related": [
+      "robotics-law-india-robot-makers",
       "dpdp-act-employee-data-hr",
       "dpdp-vendor-contract-data-processor-agreement",
       "india-legal-counsel-foreign-companies",
       "dpdp-lawyer-gurugram"
+    ]
+  },
+  "robotics-law-india-robot-makers": {
+    "title": "Robotics Law in India: Contracts, Liability, Imports",
+    "description": "What Indian law asks of robot makers, importers, integrators and buyers: worker safety under the OSH Code, product liability, contracts, IP and robot cameras.",
+    "type": "article",
+    "date": "2026-12-24",
+    "faq": true,
+    "nav": "Robotics law in India for robot makers",
+    "image": "/assets/img/industrial-robot-arms.webp",
+    "image_alt": "Orange industrial robot arms on an assembly line",
+    "related": [
+      "physical-ai-robot-training-data-india-law",
+      "dpdp-vendor-contract-data-processor-agreement",
+      "india-legal-counsel-foreign-companies",
+      "labour-codes-startups-india-guide"
     ]
   }
 }

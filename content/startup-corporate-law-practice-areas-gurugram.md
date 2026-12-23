@@ -82,6 +82,8 @@ Plain-English guides on the legal topics above, written for Indian founders (gen
 
 [Physical AI training data from India: what the law requires](/physical-ai-robot-training-data-india-law)
 
+[Robotics law in India: contracts, liability and imports](/robotics-law-india-robot-makers)
+
 [India's Labour Codes: a startup guide](/labour-codes-startups-india-guide)
 
 [Trademark registration for startups in India](/trademark-registration-startups-india)

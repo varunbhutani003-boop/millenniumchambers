@@ -794,6 +794,7 @@ def build_home():
     <p><a class="more" href="/business-registrations-licences-india">Starting up? Business registrations and licences: Udyam, GST, FSSAI, IEC and more</a></p>
     <p><a class="more" href="/india-legal-counsel-foreign-companies">Outside India? Recovery, compliance and licences for foreign companies and law firms</a></p>
     <p><a class="more" href="/physical-ai-robot-training-data-india-law">Physical AI and robot training data collected in India: what the law requires of buyers, collectors and hosts</a></p>
+    <p><a class="more" href="/robotics-law-india-robot-makers">Robotics law in India: safety duties, liability, imports and contracts for robot makers and their customers</a></p>
     <p><a class="more" href="/reply-to-legal-notice-gurugram">Received a legal notice in Gurugram? How a reply works</a></p>
     <p><a class="more" href="/cheque-bounce-section-138-guide-businesses">Customer's cheque bounced? Section 138 deadlines and process</a></p>
     <p><a class="more" href="/hrera-advocate-gurugram">Builder delayed possession? RERA complaints before HRERA Gurugram</a></p>
