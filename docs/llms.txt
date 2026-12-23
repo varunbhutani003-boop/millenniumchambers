@@ -128,6 +128,7 @@
 
 - [Law in the News](https://www.millenniumchambers.in/law-in-the-news/): The law behind what India and the United States are searching for, explained in plain words with sources. One topic a day for each country, kept for three days.
 - [Fog delays at Delhi airport: what an airline owes a passenger](https://www.millenniumchambers.in/law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights/): What the DGCA rule gives a passenger when fog delays a flight: meals after two hours, a refund option after six, and the weather exception.
+- [Tesla Cybercab: how a car with no steering wheel reaches a buyer](https://www.millenniumchambers.in/law-in-the-news/us-2026-12-24-tesla-cybercab-self-certification/): How a car with no steering wheel can be sold in the United States: the maker certifies its own compliance, and what that means for Indian exporters of vehicles and parts.
 
 ## Optional
 
