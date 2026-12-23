@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "c96f8431262a"
+  "hash": "d459bf1bb80f"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -157,7 +157,7 @@
  },
  "law-by-industry/crypto-virtual-digital-assets": {
   "date": "2026-12-23",
-  "hash": "0750bb776488"
+  "hash": "7cf5e8dc76f3"
  },
  "law-by-industry/digital-lending-nbfcs": {
   "date": "2026-12-23",
@@ -198,6 +198,14 @@
  "law-by-industry/home-services-gig-work-platforms": {
   "date": "2026-12-23",
   "hash": "c6850110ef72"
+ },
+ "law-by-industry/insurance-distribution-insurtech": {
+  "date": "2026-12-23",
+  "hash": "aeeebd98b0d9"
+ },
+ "law-by-industry/jewellery": {
+  "date": "2026-12-23",
+  "hash": "68593c67bcbe"
  },
  "law-by-industry/logistics-courier-last-mile-delivery": {
   "date": "2026-12-23",
@@ -266,6 +274,10 @@
  "law-by-industry/saas-software-exporters": {
   "date": "2026-12-23",
   "hash": "8b24d5068e61"
+ },
+ "law-by-industry/semiconductors-deep-technology": {
+  "date": "2026-12-23",
+  "hash": "02db46061dba"
  },
  "law-by-industry/solar-renewable-energy": {
   "date": "2026-12-23",

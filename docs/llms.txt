@@ -145,6 +145,9 @@
 - [Furniture and home decor in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/furniture-home-decor/): What furniture makers, importers and interior brands face in India: the BIS mark, port hold-ups, refunds, copied designs and timber proof, with the law quoted.
 - [Crypto and Virtual Digital Assets in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/crypto-virtual-digital-assets/): FIU-IND registration, KYC, 30 per cent tax, 1 per cent TDS, FEMA inquiries and hacks: the law for crypto businesses in India, with its text.
 - [Space Technology in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/space-technology/): Where Indian space startups get stuck: IN-SPACe authorisation, liability, foreign investment, spectrum, satellite data, export control and GST.
+- [Jewellery in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/jewellery/): Hallmarking, gold savings schemes, cash limits, lab-grown diamond claims and import curbs: the Indian law behind each problem for jewellers.
+- [Insurance Distribution and Insurtech in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/insurance-distribution-insurtech/): IRDAI registration, seller tagging, commission, premium handling, dark patterns and calls for insurance sellers in India, with the text of the law.
+- [Semiconductors and deep technology in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/semiconductors-deep-technology/): What chip and deep-tech founders face in India: Semicon 2.0 ownership terms, layout registration, SCOMET export control, patent filing and import checks.
 
 ## Startup Insights (dated issues)
 
