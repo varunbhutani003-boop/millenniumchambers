@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "d459bf1bb80f"
+  "hash": "b2592bceb589"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -201,7 +201,7 @@
  },
  "law-by-industry/insurance-distribution-insurtech": {
   "date": "2026-12-23",
-  "hash": "aeeebd98b0d9"
+  "hash": "5ad91a5248a2"
  },
  "law-by-industry/jewellery": {
   "date": "2026-12-23",
@@ -243,6 +243,10 @@
   "date": "2026-12-23",
   "hash": "cde8deb3b1c9"
  },
+ "law-by-industry/pet-care": {
+  "date": "2026-12-23",
+  "hash": "3059728c6dfa"
+ },
  "law-by-industry/pharmaceutical-manufacturing": {
   "date": "2026-12-23",
   "hash": "7e24bc248e05"
@@ -273,7 +277,7 @@
  },
  "law-by-industry/saas-software-exporters": {
   "date": "2026-12-23",
-  "hash": "8b24d5068e61"
+  "hash": "778d79405d54"
  },
  "law-by-industry/semiconductors-deep-technology": {
   "date": "2026-12-23",
