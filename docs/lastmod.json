@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "178f685b5fc1"
+  "hash": "4c160c134da8"
  },
  "law-by-industry/digital-lending-nbfcs": {
   "date": "2026-12-23",
@@ -130,6 +130,10 @@
  "law-by-industry/ecommerce-sellers-marketplaces": {
   "date": "2026-12-23",
   "hash": "4e6f665d71da"
+ },
+ "law-by-industry/electric-vehicles-batteries-ev-fleets": {
+  "date": "2026-12-23",
+  "hash": "86def9dfd37a"
  },
  "law-by-industry/home-services-gig-work-platforms": {
   "date": "2026-12-23",
@@ -150,6 +154,10 @@
  "law-by-industry/payments-fintech": {
   "date": "2026-12-23",
   "hash": "cde8deb3b1c9"
+ },
+ "law-by-industry/quick-commerce-dark-stores": {
+  "date": "2026-12-23",
+  "hash": "6ec7bf0bfdfb"
  },
  "law-by-industry/saas-software-exporters": {
   "date": "2026-12-23",
