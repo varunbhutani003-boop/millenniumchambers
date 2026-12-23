@@ -46,6 +46,7 @@
 - [DPDP Vendor Contracts: What to Put in a Data Processor Agreement](https://www.millenniumchambers.in/dpdp-vendor-contract-data-processor-agreement/): Section 8 of the DPDP Act keeps you liable for your vendors. Ten clauses for a data processor agreement, and what to do when a vendor will not negotiate.
 - [DPDP Act and Employee Data: What Employers Must Do](https://www.millenniumchambers.in/dpdp-act-employee-data-hr/): Employers do not need consent for ordinary HR work under section 7(i) of the DPDP Act. What still needs consent, how long to keep records, and vendors.
 - [Data Breach Under the DPDP Act: What to Do in the First 72 Hours](https://www.millenniumchambers.in/data-breach-72-hours-dpdp-act/): Who to tell after a data breach under the DPDP Act and Rules, what the 72-hour report contains, the CERT-In six-hour duty, and a plan for a small company.
+- [Physical AI Training Data from India: What the Law Requires](https://www.millenniumchambers.in/physical-ai-robot-training-data-india-law/): Robots are trained on first-person video of Indian workers. How the DPDP Act, labour law and contracts apply to data buyers, collectors and host factories.
 
 ## Practice pages
 

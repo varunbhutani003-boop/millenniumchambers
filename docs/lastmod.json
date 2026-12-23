@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-23",
-  "hash": "7b88b88c6477"
+  "date": "2026-12-24",
+  "hash": "d4271e7d1962"
  },
  "business-registrations-licences-india": {
   "date": "2026-12-16",
@@ -112,8 +112,8 @@
   "hash": "64c9ffd3b8f4"
  },
  "india-legal-counsel-foreign-companies": {
-  "date": "2026-12-17",
-  "hash": "65b40deb8ac6"
+  "date": "2026-12-24",
+  "hash": "6ad28fa74933"
  },
  "labour-codes-startups-india-guide": {
   "date": "2026-12-23",
@@ -155,6 +155,10 @@
   "date": "2026-12-16",
   "hash": "95a15ff4462e"
  },
+ "physical-ai-robot-training-data-india-law": {
+  "date": "2026-12-24",
+  "hash": "da61205a91ef"
+ },
  "posh-external-member-internal-committee": {
   "date": "2026-12-23",
   "hash": "1c03bb95a759"
@@ -180,8 +184,8 @@
   "hash": "dab8e0e778f2"
  },
  "startup-corporate-law-practice-areas-gurugram": {
-  "date": "2026-12-23",
-  "hash": "f5295cfef9e3"
+  "date": "2026-12-24",
+  "hash": "67c198f7b269"
  },
  "startup-insights": {
   "date": "2026-12-22",

@@ -40,7 +40,7 @@ Creditors abroad can also send Indian claims to this practice through [Debitura]
 
 - **Foreign investment and exchange control.** The FEMA rules on foreign direct investment: sectoral caps, the automatic and government-approval routes, pricing and reporting of share issues and transfers, and the revised 2026 rules for investors connected with countries sharing a land border with India.
 
-- **Data protection.** The Digital Personal Data Protection Act, 2023 applies to processing outside India where it is connected with offering goods or services to people in India. See the [DPDP guide](/dpdp-act-compliance-startups-india).
+- **Data protection.** The Digital Personal Data Protection Act, 2023 applies to processing outside India where it is connected with offering goods or services to people in India. See the [DPDP guide](/dpdp-act-compliance-startups-india). Companies that buy or collect robot training data in India should also read [physical AI training data from India](/physical-ai-robot-training-data-india-law).
 
 - **Consumer and e-commerce law.** Indian-law terms of sale, refund and grievance policies, country-of-origin and seller disclosures, advertising claims and dark-pattern rules for sites and apps that sell to Indian consumers.
 

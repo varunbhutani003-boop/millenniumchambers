@@ -101,7 +101,8 @@
       "debt-recovery-lawyer-gurgaon",
       "company-registration-gurgaon",
       "legal-retainer-outside-counsel-startups",
-      "fractional-general-counsel-gurugram"
+      "fractional-general-counsel-gurugram",
+      "physical-ai-robot-training-data-india-law"
     ]
   },
   "labour-codes-startups-india-guide": {
@@ -809,7 +810,8 @@
       "dpdp-act-compliance-startups-india",
       "dpdp-vendor-contract-data-processor-agreement",
       "employment-labour-lawyer-gurgaon",
-      "dpdp-lawyer-gurugram"
+      "dpdp-lawyer-gurugram",
+      "physical-ai-robot-training-data-india-law"
     ]
   },
   "data-breach-72-hours-dpdp-act": {
@@ -832,5 +834,21 @@
     "description": "From 1 January 2027 online sellers must show the 30-day lowest price with a discount, label sponsored listings and audit dark patterns yearly. What to change.",
     "type": "article",
     "date": "2026-12-22"
+  },
+  "physical-ai-robot-training-data-india-law": {
+    "title": "Physical AI Training Data from India: What the Law Says",
+    "description": "Robots are trained on first-person video of Indian workers. How the DPDP Act, labour law and contracts apply to data buyers, collectors and host factories.",
+    "type": "article",
+    "date": "2026-12-24",
+    "faq": true,
+    "nav": "Physical AI and robot training data: Indian law",
+    "image": "/assets/img/robot-hand.webp",
+    "image_alt": "A white robotic hand reaching forward",
+    "related": [
+      "dpdp-act-employee-data-hr",
+      "dpdp-vendor-contract-data-processor-agreement",
+      "india-legal-counsel-foreign-companies",
+      "dpdp-lawyer-gurugram"
+    ]
   }
 }
