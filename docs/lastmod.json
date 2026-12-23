@@ -121,7 +121,11 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "f36d2fdca145"
+  "hash": "0251a3ce2637"
+ },
+ "law-by-industry/agritech-food-processing": {
+  "date": "2026-12-23",
+  "hash": "99016ff7ae9d"
  },
  "law-by-industry/artificial-intelligence-products": {
   "date": "2026-12-23",
@@ -154,6 +158,10 @@
  "law-by-industry/electric-vehicles-batteries-ev-fleets": {
   "date": "2026-12-23",
   "hash": "86def9dfd37a"
+ },
+ "law-by-industry/healthtech-telemedicine": {
+  "date": "2026-12-23",
+  "hash": "c4faea928ea9"
  },
  "law-by-industry/home-services-gig-work-platforms": {
   "date": "2026-12-23",
