@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "c195fa6d63fb"
+  "hash": "ee5fd6bbec66"
  },
  "law-by-industry/artificial-intelligence-products": {
   "date": "2026-12-23",
@@ -134,6 +134,10 @@
  "law-by-industry/co-working-flexible-office-operators": {
   "date": "2026-12-23",
   "hash": "5617e82dc41a"
+ },
+ "law-by-industry/creators-influencers-digital-media": {
+  "date": "2026-12-23",
+  "hash": "49b34c58d127"
  },
  "law-by-industry/digital-lending-nbfcs": {
   "date": "2026-12-23",
@@ -162,6 +166,10 @@
  "law-by-industry/medical-devices-diagnostics": {
   "date": "2026-12-23",
   "hash": "22278435410e"
+ },
+ "law-by-industry/medical-tourism-foreign-patients": {
+  "date": "2026-12-23",
+  "hash": "a5226dcc8b7d"
  },
  "law-by-industry/nutraceuticals-health-supplements": {
   "date": "2026-12-23",
