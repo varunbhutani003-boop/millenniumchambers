@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "8242f79fdd97"
+  "hash": "427329ea5b9e"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -230,6 +230,10 @@
  "law-by-industry/pharmaceutical-manufacturing": {
   "date": "2026-12-23",
   "hash": "7e24bc248e05"
+ },
+ "law-by-industry/private-schools-colleges-skilling": {
+  "date": "2026-12-23",
+  "hash": "0f0b59c38d94"
  },
  "law-by-industry/quick-commerce-dark-stores": {
   "date": "2026-12-23",
