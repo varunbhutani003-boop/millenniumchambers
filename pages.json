@@ -1181,5 +1181,19 @@
       "data-breach-72-hours-dpdp-act",
       "consumer-court-gurgaon-complaint"
     ]
+  },
+  "law-by-industry/creators-influencers-digital-media": {
+    "title": "Creator, Influencer and Digital Media Law in India",
+    "description": "Paid post labels, betting ads, finance content, late payments, copyright strikes and account blocks for creators and agencies, with the text of the law.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/brand-sketches.webp",
+    "image_alt": "Hand-drawn sketches of phone app screens on white paper",
+    "related": [
+      "msme-delayed-payment-recovery-msmed-act",
+      "does-dpdp-act-apply-small-business-d2c",
+      "trademark-registration-startups-india",
+      "whatsapp-marketing-consent-dpdp-act"
+    ]
   }
 }

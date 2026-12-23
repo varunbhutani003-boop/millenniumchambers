@@ -47,3 +47,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Co-working and flexible office operators](/law-by-industry/co-working-flexible-office-operators)** (updated 24 December 2026). Since October 2026 a member's GST registration at a rented centre needs the operator's registered lease, while section 17(5) of the CGST Act, 2017 blocks much of the tax credit on fit-outs.
 
 - **[Medical tourism and hospitals serving foreign patients](/law-by-industry/medical-tourism-foreign-patients)** (updated 24 December 2026). Hospitals that miss the 24-hour report on a foreign patient, or pay agents per patient, risk action under the Immigration and Foreigners Act, 2025 and the National Medical Commission's October 2026 guidelines.
+
+- **[Creators, influencers and digital media](/law-by-industry/creators-influencers-digital-media)** (updated 24 December 2026). Undisclosed or misleading paid posts can draw a penalty of up to Rs 10 lakh on the endorser under section 21 of the Consumer Protection Act, 2019, and late payments, copyright strikes and unexplained account blocks are the other recurring problems.
