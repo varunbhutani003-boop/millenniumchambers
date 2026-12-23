@@ -67,3 +67,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Restaurants, QSR chains and franchising](/law-by-industry/restaurants-qsr-franchising)** (updated 24 December 2026). India has no franchise law, so an oral or loosely written franchise is decided under section 27 of the Indian Contract Act, 1872 and sections 2, 29 and 48 of the Trade Marks Act, 1999.
 
 - **[Drones](/law-by-industry/drones)** (updated 24 December 2026). Finished drones and kits are barred from import under a 2022 foreign trade notification, and rules 6 and 14 of the Drone Rules, 2021 stop any drone from operating without a matching type certificate and a registration number.
+
+- **[Wealth management and investment advice](/law-by-industry/wealth-management-investment-advice)** (updated 24 December 2026). Advice sold without SEBI registration, or a registration lost over an unpaid renewal fee, can end a wealth business under section 12 of the SEBI Act, 1992 and the Investment Advisers Regulations, 2013.

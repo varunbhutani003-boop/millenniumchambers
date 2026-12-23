@@ -1311,5 +1311,19 @@
       "dpdp-act-compliance-startups-india",
       "dpdp-vendor-contract-data-processor-agreement"
     ]
+  },
+  "law-by-industry/wealth-management-investment-advice": {
+    "title": "Wealth Management and Investment Advice Law in India",
+    "description": "SEBI registration, commission and fee limits, advertising, portfolio management and AI rules for wealth and advisory founders, with the text of the law.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/rupee-coins-notes.webp",
+    "image_alt": "Indian rupee coins and banknotes",
+    "related": [
+      "nbfc-fintech-lawyer-gurgaon",
+      "dpdp-act-compliance-startups-india",
+      "dpdp-vendor-contract-data-processor-agreement",
+      "term-sheet-startups-india"
+    ]
   }
 }

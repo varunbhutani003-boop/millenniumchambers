@@ -12,7 +12,7 @@ The first problem is the unlabelled paid post. The Advertising Standards Council
 
 The second is the banned category. ASCI found that 54 per cent of the influencer cases it handled promoted things that cannot lawfully be advertised, such as betting and alcohol. It counted 869 influencers doing so.
 
-The third is financial content. In March 2026 the Securities and Exchange Board of India (SEBI) ordered the operator of a set of Telegram channels to refund clients, barred the operator from the market for at least two years and imposed penalties totalling Rs 16 lakh. In October 2026 SEBI was reported to have ordered a trading academy and its founder to refund Rs 546.17 crore collected for unregistered advice.
+The third is financial content. In March 2026 the Securities and Exchange Board of India (SEBI) ordered the operator of a set of Telegram channels to refund clients, barred the operator from the market for at least two years and imposed penalties totalling Rs 16 lakh. In October 2026 SEBI was reported to have ordered a trading academy and its founder to refund Rs 546.17 crore collected for unregistered advice. An appeal against that order has been reported as admitted, so it is not final.
 
 The fourth is late payment. Trade press reported in July 2025 that brands work on 90-day cycles that often run longer, and that some dues had been open for more than a year. An agency co-founder wrote in August 2026 that brands commonly pay 45 to 90 days after a campaign ends.
 
