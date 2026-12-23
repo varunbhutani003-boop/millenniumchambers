@@ -798,6 +798,7 @@ def build_home():
     <p><a class="more" href="/hrera-advocate-gurugram">Builder delayed possession? RERA complaints before HRERA Gurugram</a></p>
     <p><a class="more" href="/company-registration-gurgaon">Company registration in Gurgaon: private limited, LLP and OPC</a> · <a class="more" href="/trademark-registration-gurgaon">Trademark registration in Gurgaon</a></p>
     <p><a class="more" href="/employment-labour-lawyer-gurgaon">Employment and labour lawyer in Gurgaon</a> · <a class="more" href="/contract-drafting-lawyer-gurgaon">Contract drafting and review</a></p>
+    <p><a class="more" href="/posh-external-member-internal-committee">POSH training and compliance for employers: policy, Internal Committee, external member and annual report</a></p>
     <p><a class="more" href="/consumer-court-gurgaon-complaint">Consumer court in Gurgaon: filing a complaint online</a></p>
     <p><a class="more" href="/startup-lawyer-delhi">Based in Delhi? Startup lawyer for Delhi companies</a> · <a class="more" href="/startup-lawyer-noida">Based in Noida? Startup lawyer for Noida companies</a></p>
     <p><a class="more" href="/legal-retainer-outside-counsel-startups">Legal retainer: an outside legal team for companies without an in-house lawyer</a></p>

@@ -20,7 +20,7 @@ Advocate Varun Bhutani of Millennium Chambers, Sector 38, Gurugram, has handled 
 
 - **Disputes.** Replies to legal notices from employees, claims for unpaid salary or gratuity, labour department proceedings, and recovery from employees in breach of contract.
 
-- **POSH.** Internal Committee constitution, external member, inquiries and training. See [POSH external member and IC training](/posh-external-member-internal-committee).
+- **POSH.** Training and end-to-end compliance: policy, Internal Committee constitution, external member, inquiries and the annual report. See [POSH compliance, training and external member](/posh-external-member-internal-committee).
 
 - **Gig and contract workforce.** Agreements with delivery partners and service professionals, contractor compliance, and the line between independent contractors and employees.
 

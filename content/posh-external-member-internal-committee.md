@@ -1,10 +1,38 @@
-# POSH External Member and Internal Committee Training
+# POSH Compliance, Training and External Member
 
-## The external member of the Internal Committee under the POSH Act, 2013
+## POSH Act compliance for employers, handled end to end
 
-Every employer with ten or more workers must set up an Internal Committee (still often called the ICC) under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013. One seat on that committee must go to someone from outside the organisation. Advocate Varun Bhutani of Millennium Chambers, Sector 38, Gurugram, accepts nominations as external member of Internal Committees and conducts POSH awareness sessions for employees and orientation for committee members.
+Every employer with ten or more workers must set up an Internal Committee (still often called the ICC) under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, train its people and report every year. Millennium Chambers, Sector 38, Gurugram, conducts POSH training and handles the whole of an employer's compliance under the Act. Advocate Varun Bhutani also accepts nominations as external member of Internal Committees.
 
-This page explains what the law asks of the committee and of the external member. It is general information, not legal advice.
+This page sets out what we take on, and what the law asks of the committee and of the external member. It is general information, not legal advice.
+
+### What we handle for an employer
+
+An employer can hand over one item below or all of them, for a single office or for several plants and branches.
+
+- POSH policy written to fit the company's own service rules or standing orders.
+
+- The written order constituting the Internal Committee at each office or unit, and fresh orders when a member leaves.
+
+- An external member for the committee.
+
+- The notices the Act requires at the workplace, in English and Hindi.
+
+- Awareness sessions for employees, including shop-floor, contract and support staff, with attendance records.
+
+- Orientation for committee members, and sessions for managers and HR.
+
+- Support to the committee when a complaint comes in: conciliation, the inquiry, evidence and a reasoned report within the statutory timelines.
+
+- Minutes, registers and files kept ready for inspection.
+
+- The annual report to the employer and the District Officer.
+
+- The figures a company must give in its Board's report: complaints received, disposed of and pending for more than ninety days.
+
+- Registration of the committee on the SHe-Box portal where the district administration asks for it.
+
+The team includes a woman trainer, so sessions and committee support can be taken by a man, a woman or both. Sessions are in English or Hindi, in person across Gurugram, Delhi, Noida, Faridabad and Manesar, or online for other locations. To discuss your organisation's requirement, call or WhatsApp +91 9217648824.
 
 ### How the Internal Committee must be made up
 
@@ -52,7 +80,7 @@ The Act places the duty to train on the employer: regular workshops and awarenes
 
 - **Managers and HR:** handling a disclosure, avoiding retaliation, and the employer's obligations after the committee's report.
 
-Sessions are taken in English or Hindi, in person in Gurugram, Delhi and Noida, or online for teams elsewhere.
+Sessions are taken in English or Hindi, in person in Gurugram, Delhi, Noida, Faridabad and Manesar, or online for teams elsewhere.
 
 ### What employers most often get wrong
 
