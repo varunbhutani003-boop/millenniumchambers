@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "d825c3afd922"
+  "hash": "c195fa6d63fb"
  },
  "law-by-industry/artificial-intelligence-products": {
   "date": "2026-12-23",
@@ -130,6 +130,10 @@
  "law-by-industry/beauty-personal-care-cosmetics": {
   "date": "2026-12-23",
   "hash": "3eb4819e25e0"
+ },
+ "law-by-industry/co-working-flexible-office-operators": {
+  "date": "2026-12-23",
+  "hash": "5617e82dc41a"
  },
  "law-by-industry/digital-lending-nbfcs": {
   "date": "2026-12-23",
