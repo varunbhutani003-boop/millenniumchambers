@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "c60e756b3a39"
+  "hash": "c5da72b2c186"
  },
  "law-by-industry/artificial-intelligence-products": {
   "date": "2026-12-23",
@@ -138,6 +138,10 @@
  "law-by-industry/ecommerce-sellers-marketplaces": {
   "date": "2026-12-23",
   "hash": "4e6f665d71da"
+ },
+ "law-by-industry/edtech-coaching": {
+  "date": "2026-12-23",
+  "hash": "3b77e70f0daa"
  },
  "law-by-industry/electric-vehicles-batteries-ev-fleets": {
   "date": "2026-12-23",
