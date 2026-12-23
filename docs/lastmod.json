@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "0251a3ce2637"
+  "hash": "0afb3876a643"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -158,6 +158,10 @@
  "law-by-industry/electric-vehicles-batteries-ev-fleets": {
   "date": "2026-12-23",
   "hash": "86def9dfd37a"
+ },
+ "law-by-industry/global-capability-centres-it-services": {
+  "date": "2026-12-23",
+  "hash": "c4b2ec443778"
  },
  "law-by-industry/healthtech-telemedicine": {
   "date": "2026-12-23",
@@ -209,7 +213,7 @@
  },
  "law-by-industry/saas-software-exporters": {
   "date": "2026-12-23",
-  "hash": "2a2efb903da5"
+  "hash": "8b24d5068e61"
  },
  "law-by-industry/solar-renewable-energy": {
   "date": "2026-12-23",
