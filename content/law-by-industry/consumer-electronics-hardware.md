@@ -38,11 +38,9 @@ Section 30 extends the liability to people inside the company:
 
 Storing is enough, so stock in a third-party warehouse counts. A founder in charge of operations cannot rely on saying that the supplier handled certification.
 
-Household appliances follow a separate order. The Safety of Household, Commercial and Similar Electrical Appliances (Quality Control) Order, 2026, S.O. 1739(E) dated 6 April 2026, covers battery-operated appliances too. Paragraph 2 says the goods:
+Household appliances follow a separate order, and it was replaced this month. The Safety of Household, Commercial and Similar Electrical Appliances (Quality Control) Second Order, 2026, S.O. 6560(E) dated 3 December 2026, supersedes the order of 6 April 2026, S.O. 1739(E), and is reported to cover 120 categories, battery-operated appliances included. The goods must conform to the listed Indian Standard and carry the Standard Mark under a licence from BIS. The order was read here from a published copy, so it is described and not quoted; the Gazette text should be checked.
 
-> shall bear the Standard Mark under a licence from the Bureau as per Scheme-1 of Schedule-II of the Bureau of Indian Standards (Conformity Assessment) Regulations, 2018:
-
-It has applied since 1 October 2026 to larger enterprises. Small enterprises follow on 1 January 2027 and micro enterprises on 1 April 2027. A certified manufacturer, or one that has applied, may sell declared older stock for six months from its date. Trimmers, vacuum cleaners and many kitchen gadgets fall here and need an ISI licence, which is a different process from electronics registration.
+It applies from 3 December 2026. Goods made by small enterprises must comply from 1 January 2027 and those made by micro enterprises from 1 April 2027. A certified manufacturer, or one that has applied, may sell declared older stock for up to six months from its date. Goods already covered by another quality control order are outside it, and a few entries are exempt for a year. Vacuum cleaners and many kitchen gadgets fall here and need an ISI licence, which is a different process from electronics registration.
 
 Imports are governed by the Customs Act, 1962. Section 111 lists goods that are liable to confiscation, and clause (d) covers:
 
@@ -84,7 +82,7 @@ If a product injures someone, section 84 of the Consumer Protection Act, 2019 on
 
 ### What a business in this industry must have in place
 
-1. BIS registration for each listed electronic product, for each factory, under the 2021 Order, and an ISI licence for appliances under the 2026 Order. The 2021 Order exempts some heavy or high-power equipment made or imported in fewer than 100 units per model a year.
+1. BIS registration for each listed electronic product, for each factory, under the 2021 Order, and an ISI licence for appliances under the Second Order of December 2026. The 2021 Order exempts some heavy or high-power equipment made or imported in fewer than 100 units per model a year.
 2. A file for each model that ties together the registration number, test report, factory address, component list and marketing name.
 3. Equipment Type Approval for every product with Bluetooth, Wi-Fi or another radio, with the approval number shown in the listing.
 4. IMEI registration on the government portal before first sale or import, where the device has one.
@@ -112,7 +110,7 @@ The second follows from it. Changing a chip can disturb a certification. On 10 D
 
 The third is the turn of the year for computer importers. Authorisations for 2026 [expire on 31 December 2026](https://worldtradescanner.com/08-Pol.Circular-17.12.2025.htm). The portal for 2027 [opened only on 23 December 2026](https://taxguru.in/dgft/dgft-prescribes-hardware-import-authorisation-procedure-2027.html), and the new authorisations run from 1 January to 31 December 2027. A shipment due in early January needs an application now.
 
-The fourth is the appliance order. Small enterprises have only days left before 1 January 2027. The start date of this order has moved before, so check the BIS list of upcoming orders on the day.
+The fourth is the new appliance order of 3 December 2026. Small enterprises have only days left before 1 January 2027. Earlier versions of this order were deferred, so check the BIS list of upcoming orders on the day.
 
 ### What the industry is asking for
 
@@ -142,7 +140,8 @@ A single product identity shared by BIS, customs, the telecom portal and the CPC
 - [MeitY, S.O. 2844(E) dated 1 July 2021, amending the Compulsory Registration Order, 2021](https://www.acma.in/uploads/docmanager/Amendment%20to%20CRO-Meity-1Jul2021.pdf), [S.O. 352(E) dated 22 January 2026 on television sets](https://egazette.gov.in/WriteReadData/2026/269529.pdf) and [S.O. 2204(E) dated 5 May 2026 on hard disk drives](https://egazette.gov.in/WriteReadData/2026/272246.pdf)
 - [BIS, products under the compulsory registration scheme](https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-ii-registration-scheme)
 - [BIS, quality control orders notified and due for implementation](https://www.bis.gov.in/upcoming-qcos-notified-and-due-for-implementation)
-- [Safety of Household, Commercial and Similar Electrical Appliances (Quality Control) Order, 2026, S.O. 1739(E), 6 April 2026](https://egazette.gov.in/WriteReadData/2026/271584.pdf)
+- [Safety of Household, Commercial and Similar Electrical Appliances (Quality Control) Second Order, 2026, S.O. 6560(E), 3 December 2026 (published copy)](https://worldtradescanner.com/DPIIT%20Order-S.O.%206560%28E%29%20dated%203%20December,%202026.htm)
+- [Safety of Household, Commercial and Similar Electrical Appliances (Quality Control) Order, 2026, S.O. 1739(E), 6 April 2026, now superseded](https://egazette.gov.in/WriteReadData/2026/271584.pdf)
 - [The Customs Act, 1962, sections 111, 112 and 125 (Tripura High Court library)](https://thc.nic.in/Central%20Governmental%20Acts/Customs%20Act%201962.pdf)
 - [DGFT, policy circulars, including No. 03/2026-27 dated 21 December 2026 on IT hardware](https://www.dgft.gov.in/CP/?opt=circular)
 - [CBIC Instruction No. 27/2025-Customs, 26 August 2025, validation of BIS registration](https://www.caalley.com/cus25/cs-ins-27-2025.pdf)
