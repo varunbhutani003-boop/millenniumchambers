@@ -1402,5 +1402,17 @@
       "textile-law-changes-2026-tsrs-returns",
       "india-legal-counsel-foreign-companies"
     ]
+  },
+  "law-by-industry/toys-childrens-products": {
+    "title": "Toy Law in India: BIS Mark, Imports, GST and Baby Goods",
+    "description": "Where toy and children's product businesses in India get stuck: the BIS mark, the March 2027 standard change, imports, GST, feeding bottles and children's data.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "trademark-registration-startups-india",
+      "does-dpdp-act-apply-small-business-d2c",
+      "business-registrations-licences-india",
+      "dpdp-act-compliance-startups-india"
+    ]
   }
 }
