@@ -77,3 +77,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Pharmaceutical manufacturing](/law-by-industry/pharmaceutical-manufacturing)** (updated 24 December 2026). A failed drug sample can bring a stopped product and prosecution under section 27 of the Drugs and Cosmetics Act, 1940, and small units have had to meet the revised Schedule M since 1 January 2026.
 
 - **[Recycling, waste management and EPR](/law-by-industry/recycling-waste-management-epr)** (updated 24 December 2026). Certificates that do not match real recycling can end a recycler's registration under rule 22 of the E-Waste (Management) Rules, 2022, and bring penalties under sections 15 and 15A of the Environment (Protection) Act, 1986.
+
+- **[Alcoholic beverages](/law-by-industry/alcoholic-beverages)** (updated 24 December 2026). State-by-State label approval, stopped sales and advertising bans cost founders most, under the Haryana Excise Act, 1914, the Delhi Excise Act, 2009 and the Food Safety and Standards Act, 2006.

@@ -1376,5 +1376,19 @@
       "labour-codes-startups-india-guide",
       "contract-drafting-lawyer-gurgaon"
     ]
+  },
+  "law-by-industry/alcoholic-beverages": {
+    "title": "Alcoholic Beverages in India: The Law Founders Face",
+    "description": "Where alcohol brand founders in India get stuck, with State excise in Haryana and Delhi, FSSAI labels, advertising bans and unpaid dues explained.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/papers-and-pen.webp",
+    "image_alt": "Papers and a pen on a desk",
+    "related": [
+      "fssai-registration-licence-2026-turnover-limits",
+      "trademark-registration-startups-india",
+      "msme-delayed-payment-recovery-msmed-act",
+      "business-registrations-licences-india"
+    ]
   }
 }
