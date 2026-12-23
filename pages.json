@@ -887,5 +887,37 @@
     "description": "What the DGCA rule gives a passenger when fog delays a flight: meals after two hours, a refund option after six, and the weather exception.",
     "type": "article",
     "date": "2026-12-24"
+  },
+  "law-by-industry": {
+    "title": "Law by Industry: Indian Law for Founders, Sector by Sector",
+    "description": "One page per industry on the problems founders face in India, the law behind each with the text of the section, what must be in place and what is changing.",
+    "type": "article",
+    "nav": "Law by Industry",
+    "image": "/assets/img/law-books.webp",
+    "image_alt": "Law books on a shelf"
+  },
+  "law-by-industry/nutraceuticals-health-supplements": {
+    "title": "Nutraceuticals and Supplements Law in India for Founders",
+    "description": "Where supplement brands in India face notices, seizures and licence suspension, and the FSS Act sections and regulations behind each problem.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "fssai-registration-licence-2026-turnover-limits",
+      "business-registrations-licences-india",
+      "does-dpdp-act-apply-small-business-d2c",
+      "whatsapp-marketing-consent-dpdp-act"
+    ]
+  },
+  "law-by-industry/packaged-food-beverages-cloud-kitchens": {
+    "title": "Packaged Food and Cloud Kitchens: The Law Founders Face",
+    "description": "Where packaged food, beverage and cloud kitchen founders in India get stuck, with the FSSAI, labelling, claims and packaging law behind each problem.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "fssai-registration-licence-2026-turnover-limits",
+      "business-registrations-licences-india",
+      "does-dpdp-act-apply-small-business-d2c",
+      "labour-codes-startups-india-guide"
+    ]
   }
 }
