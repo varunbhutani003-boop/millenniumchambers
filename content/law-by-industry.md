@@ -61,3 +61,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Auto components and contract manufacturing](/law-by-industry/auto-components-contract-manufacturing)** (updated 24 December 2026). Late payment and shop-floor injuries cost parts makers most, under section 15 of the MSMED Act, 2006 and section 103 of the Occupational Safety, Health and Working Conditions Code, 2020.
 
 - **[Staffing, recruitment and HR technology](/law-by-industry/staffing-recruitment-hr-technology)** (updated 24 December 2026). A staffing company with fifty or more contract workers needs a licence and security deposit, and must pay wages on time even when the client has not paid, under sections 45, 47 and 55 of the Occupational Safety, Health and Working Conditions Code, 2020.
+
+- **[Travel, hotels and homestays](/law-by-industry/travel-hotels-homestays)** (updated 24 December 2026). Hotels and homestays that miss the 24-hour report on a foreign guest, or let more rooms than they registered, risk action under the Immigration and Foreigners Act, 2025 and State tourism and fire laws.

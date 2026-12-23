@@ -1273,5 +1273,19 @@
       "msme-delayed-payment-recovery-msmed-act",
       "dpdp-vendor-contract-data-processor-agreement"
     ]
+  },
+  "law-by-industry/travel-hotels-homestays": {
+    "title": "Hotel, Homestay and Travel Law in India for Founders",
+    "description": "Law for hotels, homestays and travel sites in India: foreign guest reports, registration, fire safety, booking pages, service charge, GST and platforms.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/delhi-skyline.webp",
+    "image_alt": "Delhi skyline with the Lotus Temple in the distance",
+    "related": [
+      "fssai-registration-licence-2026-turnover-limits",
+      "business-registrations-licences-india",
+      "dpdp-website-checklist-founders",
+      "consumer-complaint-ecommerce-insurance-company"
+    ]
   }
 }
