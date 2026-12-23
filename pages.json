@@ -1059,5 +1059,19 @@
       "labour-codes-startups-india-guide",
       "does-dpdp-act-apply-small-business-d2c"
     ]
+  },
+  "law-by-industry/artificial-intelligence-products": {
+    "title": "AI Product Law in India: A Guide for Founders",
+    "description": "Training data, labels on generated content, personal data, RBI vendor terms and AI claims: the law Indian AI founders run into, with the text.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/robot-hand.webp",
+    "image_alt": "A robot hand",
+    "related": [
+      "physical-ai-robot-training-data-india-law",
+      "robotics-law-india-robot-makers",
+      "dpdp-act-compliance-startups-india",
+      "dpdp-vendor-contract-data-processor-agreement"
+    ]
   }
 }

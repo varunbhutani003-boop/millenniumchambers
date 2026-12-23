@@ -31,3 +31,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Beauty and personal care (D2C cosmetics)](/law-by-industry/beauty-personal-care-cosmetics)** (updated 24 December 2026). Unlicensed or unregistered products, labels that miss a declaration and claims without proof bring seizures and penalties under the Drugs and Cosmetics Act, 1940 and the Cosmetics Rules, 2020.
 
 - **[Textiles, apparel and fashion brands](/law-by-industry/textiles-apparel-fashion-brands)** (updated 24 December 2026). Incomplete labels, copied designs and late-paying buyers are the first problems to check, under section 36 of the Legal Metrology Act, 2009, section 15 of the Copyright Act, 1957 and section 15 of the MSMED Act, 2006.
+
+- **[Artificial intelligence products](/law-by-industry/artificial-intelligence-products)** (updated 24 December 2026). AI companies must block and label realistic generated content under rule 3(3) of the IT Rules, 2021, while the right to train on copyright works under section 52 of the Copyright Act, 1957 is still under appeal.
