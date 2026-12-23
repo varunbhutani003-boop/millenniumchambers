@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "3d5ffedb0255"
+  "hash": "94c1c14bdc89"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -214,6 +214,10 @@
  "law-by-industry/payments-fintech": {
   "date": "2026-12-23",
   "hash": "cde8deb3b1c9"
+ },
+ "law-by-industry/pharmaceutical-manufacturing": {
+  "date": "2026-12-23",
+  "hash": "7e24bc248e05"
  },
  "law-by-industry/quick-commerce-dark-stores": {
   "date": "2026-12-23",
