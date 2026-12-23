@@ -13,3 +13,11 @@ The pages are general information as on the date shown on each and are not legal
 - **[Packaged food, beverages and cloud kitchens](/law-by-industry/packaged-food-beverages-cloud-kitchens)** (updated 24 December 2026). Wrong licence category, label and claim errors and failed samples cost food founders most, under sections 31, 52, 53 and 63 of the Food Safety and Standards Act, 2006.
 
 - **[Payments and fintech](/law-by-industry/payments-fintech)** (updated 24 December 2026). A payment business cannot operate without RBI authorisation, and section 4 of the Payment and Settlement Systems Act, 2007 with RBI's payment aggregator Direction decides who gets it and who keeps it.
+
+- **[Digital lending and NBFCs](/law-by-industry/digital-lending-nbfcs)** (updated 24 December 2026). Fintechs lending on a borrowed licence and collecting through harsh recovery are losing registrations, under section 45-IA of the Reserve Bank of India Act, 1934 and the RBI's digital lending and recovery directions.
+
+- **[Logistics, courier and last-mile delivery](/law-by-industry/logistics-courier-last-mile-delivery)** (updated 24 December 2026). Delivery platforms must report every gig worker and await a 1 to 2 per cent turnover contribution under section 114 of the Code on Social Security, 2020, while carriers stay presumed liable for lost consignments under the Carriage by Road Act, 2007.
+
+- **[Home services and gig-work platforms](/law-by-industry/home-services-gig-work-platforms)** (updated 24 December 2026). Platforms must register workers on the Central portal and face a turnover-linked contribution under section 114 of the Code on Social Security, 2020, with State welfare fees on top.
+
+- **[SaaS and software exporters](/law-by-industry/saas-software-exporters)** (updated 24 December 2026). Export money must be declared to the bank each month and brought home within nine months under the RBI's Export and Import Regulations, 2026, while GST refunds turn on the definition of export of services in the IGST Act, 2017.

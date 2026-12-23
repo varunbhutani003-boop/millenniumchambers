@@ -933,5 +933,57 @@
       "dpdp-act-compliance-startups-india",
       "data-breach-72-hours-dpdp-act"
     ]
+  },
+  "law-by-industry/digital-lending-nbfcs": {
+    "title": "Digital Lending and NBFC Law in India: A Founder's Guide",
+    "description": "Where lending startups and NBFCs get stuck in India: RBI registration, fintech tie-ups, fund flow, app data, recovery conduct and the Rs 10 crore capital rule.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/rupee-notes.webp",
+    "image_alt": "Indian rupee banknotes",
+    "related": [
+      "nbfc-fintech-lawyer-gurgaon",
+      "debt-recovery-lawyer-gurgaon",
+      "cheque-bounce-section-138-guide-businesses",
+      "dpdp-act-compliance-startups-india"
+    ]
+  },
+  "law-by-industry/logistics-courier-last-mile-delivery": {
+    "title": "Logistics and Last-Mile Delivery Law in India for Founders",
+    "description": "Gig worker levies, carrier liability, e-way bill detention and other legal problems Indian logistics and delivery founders face, with the law.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "labour-codes-startups-india-guide",
+      "msme-delayed-payment-recovery-msmed-act",
+      "dpdp-vendor-contract-data-processor-agreement",
+      "consumer-complaint-ecommerce-insurance-company"
+    ]
+  },
+  "law-by-industry/home-services-gig-work-platforms": {
+    "title": "Home Services and Gig-Work Platforms: the Law in India",
+    "description": "What the Social Security Code, State gig worker Acts, GST and consumer rules require of home services and gig-work platforms in India.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "labour-codes-startups-india-guide",
+      "consumer-complaint-ecommerce-insurance-company",
+      "dpdp-act-compliance-startups-india",
+      "dpdp-vendor-contract-data-processor-agreement"
+    ]
+  },
+  "law-by-industry/saas-software-exporters": {
+    "title": "SaaS and Software Exporters in India: Law for Founders",
+    "description": "Where Indian SaaS and software exporters get stuck: GST export refunds, RBI export declarations, data protection, CERT-In reporting and code ownership.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/laptop-and-papers.webp",
+    "image_alt": "A laptop keyboard beside printed planning sheets on a wooden desk",
+    "related": [
+      "dpdp-vendor-contract-data-processor-agreement",
+      "data-breach-72-hours-dpdp-act",
+      "india-legal-counsel-foreign-companies",
+      "esop-startups-india-legal-guide"
+    ]
   }
 }
