@@ -121,7 +121,11 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "4c160c134da8"
+  "hash": "020e912a75ac"
+ },
+ "law-by-industry/beauty-personal-care-cosmetics": {
+  "date": "2026-12-23",
+  "hash": "3eb4819e25e0"
  },
  "law-by-industry/digital-lending-nbfcs": {
   "date": "2026-12-23",
