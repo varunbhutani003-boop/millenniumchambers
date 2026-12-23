@@ -1426,5 +1426,17 @@
       "does-dpdp-act-apply-small-business-d2c",
       "fssai-registration-licence-2026-turnover-limits"
     ]
+  },
+  "law-by-industry/private-schools-colleges-skilling": {
+    "title": "Private School, College and Skilling Law in India",
+    "description": "School fees and recognition in Haryana and Delhi, RTE seats, child safety, college refunds, ITI affiliation and PMKVY: the law for education founders.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "law-by-industry/edtech-coaching",
+      "labour-codes-startups-india-guide",
+      "posh-external-member-internal-committee",
+      "data-breach-72-hours-dpdp-act"
+    ]
   }
 }

@@ -85,3 +85,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Toys and children's products](/law-by-industry/toys-childrens-products)** (updated 24 December 2026). Toys sold without a valid BIS licence are seized from shops, ports and online listings under the Bureau of Indian Standards Act, 2016 and the Toys (Quality Control) Order, 2020.
 
 - **[Fitness, wellness and salons](/law-by-industry/fitness-wellness-salons)** (updated 24 December 2026). Refund disputes on prepaid memberships and packages are the most common trouble, and the Consumer Protection Act, 2019 lets a commission strike down an unfair contract term.
+
+- **[Private schools, colleges and skilling institutes](/law-by-industry/private-schools-colleges-skilling)** (updated 24 December 2026). Lapsed recognition and unapproved fee increases put a school at risk under section 18 of the RTE Act, 2009, rule 158 of the Haryana School Education Rules, 2003 and Delhi's fee Act of 2025.
