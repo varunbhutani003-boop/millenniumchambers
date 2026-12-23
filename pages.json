@@ -1116,5 +1116,42 @@
       "whatsapp-marketing-consent-dpdp-act",
       "startup-legal-guides-india"
     ]
+  },
+  "law-by-industry/medical-devices-diagnostics": {
+    "title": "Medical Devices and Diagnostics Law in India",
+    "description": "Licences, labels, price rules, imports and unpaid hospital bills for device and diagnostics founders, with the exact Indian law behind each.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "msme-delayed-payment-recovery-msmed-act",
+      "business-registrations-licences-india",
+      "dpdp-act-compliance-startups-india"
+    ]
+  },
+  "law-by-industry/online-pharmacies": {
+    "title": "Online Pharmacy Law in India for Founders",
+    "description": "Drug licences, prescription checks, home delivery limits and record duties for online pharmacies in India, with the sections and rules behind each.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "dpdp-act-compliance-startups-india",
+      "business-registrations-licences-india",
+      "dpdp-vendor-contract-data-processor-agreement",
+      "data-breach-72-hours-dpdp-act"
+    ]
+  },
+  "law-by-industry/real-estate-developers-brokers-proptech": {
+    "title": "Real Estate Law in India: Developers, Brokers, Proptech",
+    "description": "Where developers, brokers and proptech founders get stuck under RERA and HRERA: registration, delay interest, project accounts, advertising and sales calls.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/gurugram-sunset.webp",
+    "image_alt": "Gurugram skyline at sunset",
+    "related": [
+      "hrera-advocate-gurugram",
+      "homebuyer-rwa-rights-gurugram",
+      "whatsapp-marketing-consent-dpdp-act",
+      "labour-codes-startups-india-guide"
+    ]
   }
 }

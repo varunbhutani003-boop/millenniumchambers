@@ -37,3 +37,9 @@ The pages are general information as on the date shown on each and are not legal
 - **[Edtech and coaching](/law-by-industry/edtech-coaching)** (updated 24 December 2026). Result advertisements and fee refunds bring most of the penalties, under the Consumer Protection Act, 2019, and section 9 of the DPDP Act will require parental consent for users under 18 from 13 May 2027.
 
 - **[Online gaming](/law-by-industry/online-gaming)** (updated 24 December 2026). Online money games have been banned since 1 May 2026 whether they turn on skill or chance, and section 5 of the Promotion and Regulation of Online Gaming Act, 2025 with its definitions decides which games a studio may still offer.
+
+- **[Medical devices and diagnostics](/law-by-industry/medical-devices-diagnostics)** (updated 24 December 2026). Selling a device before the licence is in hand can mean three to five years in prison under section 27(b)(ii) of the Drugs and Cosmetics Act, 1940, and a new sterilisation label rule applies from 14 February 2027.
+
+- **[Online pharmacies](/law-by-industry/online-pharmacies)** (updated 24 December 2026). With no final e-pharmacy rules, every online medicine order must meet the shop licence under section 18(c) of the Drugs and Cosmetics Act, 1940 and the district-only delivery order of March 2020.
+
+- **[Real estate developers, brokers and proptech](/law-by-industry/real-estate-developers-brokers-proptech)** (updated 24 December 2026). Selling before registration and handing over late bring penalties and monthly interest, under sections 3, 18 and 59 of the Real Estate (Regulation and Development) Act, 2016 and Haryana's 2017 Rules.
