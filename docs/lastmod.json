@@ -121,7 +121,11 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "68bc404c8766"
+  "hash": "c60e756b3a39"
+ },
+ "law-by-industry/artificial-intelligence-products": {
+  "date": "2026-12-23",
+  "hash": "e56b4ffd4c09"
  },
  "law-by-industry/beauty-personal-care-cosmetics": {
   "date": "2026-12-23",
