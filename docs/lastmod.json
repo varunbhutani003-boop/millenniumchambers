@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "3ce8a3b43a2d"
+  "hash": "b440d493a257"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -165,7 +165,7 @@
  },
  "law-by-industry/electric-vehicles-batteries-ev-fleets": {
   "date": "2026-12-23",
-  "hash": "86def9dfd37a"
+  "hash": "70c4aba4a048"
  },
  "law-by-industry/global-capability-centres-it-services": {
   "date": "2026-12-23",
@@ -222,6 +222,10 @@
  "law-by-industry/restaurants-qsr-franchising": {
   "date": "2026-12-23",
   "hash": "d50b8f337d5b"
+ },
+ "law-by-industry/ride-hailing-mobility-aggregators": {
+  "date": "2026-12-23",
+  "hash": "f43a2993c443"
  },
  "law-by-industry/saas-software-exporters": {
   "date": "2026-12-23",
