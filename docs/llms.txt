@@ -116,6 +116,9 @@
 - [Artificial Intelligence Products in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/artificial-intelligence-products/): Training data, labels on generated content, personal data, RBI vendor terms and AI claims: the law Indian AI founders run into, with the text.
 - [Edtech and Coaching in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/edtech-coaching/): Topper ads, fee refunds, dark patterns, State registration and children's data rules for edtech and coaching in India, with the text of the law.
 - [Online Gaming in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/online-gaming/): The 2026 ban on online money games, e-sports registration, GST demands, advertising and children's data in India, with the text of the law.
+- [Medical Devices and Diagnostics in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/medical-devices-diagnostics/): Licences, labels, price rules, imports and unpaid hospital bills for device and diagnostics founders, with the exact Indian law behind each.
+- [Online Pharmacies in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/online-pharmacies/): Drug licences, prescription checks, home delivery limits and record duties for online pharmacies in India, with the sections and rules behind each.
+- [Real Estate in India: the law developers, brokers and proptech founders run into](https://www.millenniumchambers.in/law-by-industry/real-estate-developers-brokers-proptech/): Where developers, brokers and proptech founders get stuck under RERA and HRERA: registration, delay interest, project accounts, advertising and sales calls.
 
 ## Startup Insights (dated issues)
 

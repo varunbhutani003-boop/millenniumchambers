@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "34d92c803b21"
+  "hash": "d825c3afd922"
  },
  "law-by-industry/artificial-intelligence-products": {
   "date": "2026-12-23",
@@ -155,6 +155,10 @@
   "date": "2026-12-23",
   "hash": "8e1522ba8895"
  },
+ "law-by-industry/medical-devices-diagnostics": {
+  "date": "2026-12-23",
+  "hash": "22278435410e"
+ },
  "law-by-industry/nutraceuticals-health-supplements": {
   "date": "2026-12-23",
   "hash": "38b4e1d63c6c"
@@ -162,6 +166,10 @@
  "law-by-industry/online-gaming": {
   "date": "2026-12-23",
   "hash": "d0d3d72ec561"
+ },
+ "law-by-industry/online-pharmacies": {
+  "date": "2026-12-23",
+  "hash": "115b7bf8d1c4"
  },
  "law-by-industry/packaged-food-beverages-cloud-kitchens": {
   "date": "2026-12-23",
@@ -174,6 +182,10 @@
  "law-by-industry/quick-commerce-dark-stores": {
   "date": "2026-12-23",
   "hash": "6ec7bf0bfdfb"
+ },
+ "law-by-industry/real-estate-developers-brokers-proptech": {
+  "date": "2026-12-23",
+  "hash": "410a2b732802"
  },
  "law-by-industry/saas-software-exporters": {
   "date": "2026-12-23",
