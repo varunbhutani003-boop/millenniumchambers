@@ -1438,5 +1438,16 @@
       "posh-external-member-internal-committee",
       "data-breach-72-hours-dpdp-act"
     ]
+  },
+  "law-by-industry/telecom-internet-iot": {
+    "title": "Telecom, ISP and IoT Law in India for Founders",
+    "description": "Where Indian ISPs, telecom and IoT companies get stuck: licence migration, revenue-based fees, cable permissions, device certificates and outage reports.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "law-by-industry/consumer-electronics-hardware",
+      "data-breach-72-hours-dpdp-act",
+      "dpdp-act-compliance-startups-india"
+    ]
   }
 }
