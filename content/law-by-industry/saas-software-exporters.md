@@ -22,7 +22,7 @@ A software company in India can sell to the world from one office, and most of i
 
 ### The law behind each problem
 
-**GST and the meaning of export.** Section 2(6) of the Integrated Goods and Services Tax Act, 2017 (IGST Act) defines the term:
+**GST and the meaning of export.** Section 2(6) of the Integrated Goods and Services Tax Act, 2017 (IGST Act) defines the term as follows. Clause (iv) is given with the words added in 2018 about payment in Indian rupees, so compare it with the current CBIC text before relying on the exact wording:
 
 > (6) "export of services" means the supply of any service when,––
 > (i) the supplier of service is located in India;

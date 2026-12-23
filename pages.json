@@ -1525,5 +1525,16 @@
       "esop-startups-india-legal-guide",
       "founders-agreement-startups-india"
     ]
+  },
+  "law-by-industry/pet-care": {
+    "title": "Pet Care Law in India: Shops, Food, Clinics, Boarding",
+    "description": "Where pet care founders in India lose time and stock, and the registration, pet food, import, medicine and exotic animal rules behind it.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "business-registrations-licences-india",
+      "does-dpdp-act-apply-small-business-d2c",
+      "consumer-court-gurgaon-complaint"
+    ]
   }
 }

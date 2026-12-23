@@ -101,3 +101,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Insurance distribution and insurtech](/law-by-industry/insurance-distribution-insurtech)** (updated 24 December 2026). Selling insurance needs an IRDAI certificate under section 42D of the Insurance Act, 1938, and existing registrants must apply for a fresh one by 31 January 2027.
 
 - **[Semiconductors and deep technology](/law-by-industry/semiconductors-deep-technology)** (updated 24 December 2026). An unregistered chip layout cannot be defended in court under section 16 of the Semiconductor Integrated Circuits Layout-Design Act, 2000, and design files sent abroad can be controlled exports.
+
+- **[Pet care](/law-by-industry/pet-care)** (updated 24 December 2026). Selling, breeding or boarding pets without State Board registration brings closure under the Pet Shop Rules, 2018 and the Dog Breeding and Marketing Rules, 2017, while pet food has no clear law of its own.
