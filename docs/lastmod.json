@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "c0c9585bc168"
+  "hash": "cb344eeceaf9"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -262,6 +262,10 @@
  "law-by-industry/textiles-apparel-fashion-brands": {
   "date": "2026-12-23",
   "hash": "ef8262710dd1"
+ },
+ "law-by-industry/toys-childrens-products": {
+  "date": "2026-12-23",
+  "hash": "262a3575fa68"
  },
  "law-by-industry/travel-hotels-homestays": {
   "date": "2026-12-23",
