@@ -606,6 +606,7 @@
     "image_alt": "Poster of WEAVE 5th in Series, a two-day women entrepreneurs mentorship workshop by Textile Sector Skill Council at IMS Noida on 7 and 8 January 2027, with photos of the 13 speakers including Advocate Varun Bhutani",
     "image_tag": "Official event poster",
     "related": [
+      "textile-law-changes-2026-tsrs-returns",
       "varun-bhutani-advocate-gurugram",
       "business-registrations-licences-india",
       "startup-msme-help-desk"
@@ -1054,12 +1055,14 @@
     "type": "article",
     "date": "2026-12-24",
     "related": [
+      "textile-law-changes-2026-tsrs-returns",
       "msme-delayed-payment-recovery-msmed-act",
       "trademark-registration-startups-india",
       "labour-codes-startups-india-guide",
       "does-dpdp-act-apply-small-business-d2c"
     ]
   },
+<<<<<<< Updated upstream
   "law-by-industry/artificial-intelligence-products": {
     "title": "AI Product Law in India: A Guide for Founders",
     "description": "Training data, labels on generated content, personal data, RBI vendor terms and AI claims: the law Indian AI founders run into, with the text.",
@@ -1087,5 +1090,21 @@
       "non-compete-clause-india-section-27-startups",
       "consumer-complaint-ecommerce-insurance-company"
     ]
+=======
+  "textile-law-changes-2026-tsrs-returns": {
+    "title": "Textile Law Changes 2026: TSRS Returns, Discounts, Labels",
+    "description": "GST-registered textile makers must now file returns with the Textile Commissioner. What else changes: discounts from 1 January 2027, labels, designs, night shifts.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/hand-weaving.webp",
+    "image_alt": "Hands tying the fringe of a colourful woven rug",
+    "related": [
+      "law-by-industry/textiles-apparel-fashion-brands",
+      "weave-women-entrepreneurs-workshop-ims-noida",
+      "trademark-registration-startups-india",
+      "labour-codes-startups-india-guide"
+    ],
+    "faq": true
+>>>>>>> Stashed changes
   }
 }

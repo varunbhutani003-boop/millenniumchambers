@@ -115,6 +115,7 @@ REVIEWS = [
 ]
 
 GUIDES = [
+    ("textile-law-changes-2026-tsrs-returns", "Textile law changes 2026", "New returns for textile makers, discount rules, labels and designs."),
     ("credit-guarantee-scheme-startups-cgss-2026", "Startup loan guarantee scheme", "The December 2026 revision: cover up to Rs 20 crore, fees from 0.37% and who qualifies."),
     ("dpdp-act-compliance-startups-india", "DPDP Act compliance for startups", "Phased deadlines to May 2027, consent, user rights and penalties."),
     ("dpdp-website-checklist-founders", "DPDP website checklist", "Twelve checks on your own privacy policy, forms and consent boxes."),
@@ -149,7 +150,8 @@ GUIDE_CATS = [
                                     "dpdp-vendor-contract-data-processor-agreement", "dpdp-act-employee-data-hr",
                                     "data-breach-72-hours-dpdp-act"]),
     ("Registrations and licences", ["licences-gurugram-startup-first-90-days", "mca-filings-after-company-incorporation-india",
-                                    "trademark-registration-startups-india", "fssai-registration-licence-2026-turnover-limits"]),
+                                    "trademark-registration-startups-india", "fssai-registration-licence-2026-turnover-limits",
+                                    "textile-law-changes-2026-tsrs-returns"]),
     ("Employment", ["labour-codes-startups-india-guide", "non-compete-clause-india-section-27-startups",
                     "salary-not-paid-full-and-final-settlement-india"]),
     ("Recovery and legal notices", ["msme-delayed-payment-recovery-msmed-act", "send-legal-notice-recovery-of-money-india",

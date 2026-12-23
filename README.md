@@ -64,6 +64,7 @@ To remove a topic: delete its content file, its `pages.json` entry and its line 
 - `workplace-training.webp` (posh-external-member-internal-committee): Smartworks Coworking
 - `robot-hand.webp` (physical-ai-robot-training-data-india-law): Franck V.
 - `industrial-robot-arms.webp` (robotics-law-india-robot-makers): Simon Kadula
+- `hand-weaving.webp` (textile-law-changes-2026-tsrs-returns): Esha Verma
 
 ## Law by Industry
 

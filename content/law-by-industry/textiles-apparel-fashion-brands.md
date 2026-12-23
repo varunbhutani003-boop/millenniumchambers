@@ -6,6 +6,8 @@ A textile business can be a spinning mill, a garment exporter, or one woman sell
 
 **In short:** The label on the garment, the ownership of the design, and the buyer who pays late are the first three things to check, and each has a specific provision behind it. Labelling penalties for packaged goods sold online were rewritten in 2026, with a warning first and much larger sums after that.
 
+New in November 2026: every GST-registered textile manufacturer must file returns with the Textile Commissioner. See [textile law changes 2026](/textile-law-changes-2026-tsrs-returns).
+
 ### Where founders get stuck
 
 1. The label and the online listing. The law asks for the maker's name and address, a customer care contact, the size and the maximum retail price. A missing line can bring a notice, and the penalty section was rewritten this year.
@@ -34,9 +36,9 @@ The penalty changed this year. The Jan Vishwas (Amendment of Provisions) Act, 20
 
 A first lapse now brings a notice to correct it. A second can cost up to five lakh rupees, where the old ceiling for a second offence was fifty thousand. Online sale is named.
 
-Sellers of imported fabric or garments have one more duty. Rule 6(10A), inserted by G.S.R. 128(E) dated 13 February 2026 and in force from 1 July 2026, reads:
+Sellers of imported fabric or garments have one more duty. Rule 6(10A), first inserted by G.S.R. 128(E) dated 13 February 2026 for 1 July 2026 and then substituted by G.S.R. 312(E) dated 27 April 2026, now applies from 1 July 2027 and reads:
 
-> (10A) Every e-commerce entity selling imported products shall provide the product listings of such imported products in a searchable and sortable filter specifying the country of origin.
+> (10A) Every e-commerce entity offering for sale any imported product shall, with effect from the 1st day of July, 2027, ensure that the product listing of such imported product contains a searchable and sortable filter specifying the country of origin.
 
 **Copied designs.** Section 15 of the Copyright Act, 1957 reads:
 
