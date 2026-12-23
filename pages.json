@@ -919,5 +919,19 @@
       "does-dpdp-act-apply-small-business-d2c",
       "labour-codes-startups-india-guide"
     ]
+  },
+  "law-by-industry/payments-fintech": {
+    "title": "Payments and Fintech Law in India for Founders",
+    "description": "RBI authorisation, merchant KYC, frozen accounts, UPI charges and data rules for payment companies in India, with the text of the law.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/mobile-payment.webp",
+    "image_alt": "A phone held against a contactless payment terminal",
+    "related": [
+      "nbfc-fintech-lawyer-gurgaon",
+      "cyber-fraud-complaint-1930-bank-refund",
+      "dpdp-act-compliance-startups-india",
+      "data-breach-72-hours-dpdp-act"
+    ]
   }
 }

@@ -42,7 +42,7 @@ Section 52(1) sets the penalty:
 
 The manner of labelling is in the Food Safety and Standards (Labelling and Display) Regulations, 2020, read with FSSAI's compendium of those regulations dated 4 December 2026. The seller and the distributor are exposed along with the manufacturer.
 
-The Legal Metrology Act, 2009 is enforced by the Department of Consumer Affairs and the State Controllers. Section 36(1), substituted by the Jan Vishwas (Amendment of Provisions) Act, 2026 and in force from 1 May 2026, reads:
+The Legal Metrology Act, 2009 is enforced by the Department of Consumer Affairs and the State Controllers. Section 36(1), substituted by the Jan Vishwas (Amendment of Provisions) Act, 2026 and reported to be in force from 1 May 2026 (the commencement notification should be checked in the Gazette), reads:
 
 > (1) Whoever manufactures, packs, imports, sells, distributes, delivers or otherwise transfers, offers, exposes or possesses for sale, or causes to be sold, distributed, delivered or otherwise transferred, offered, exposed for sale, including through digital modes of sale such as e-commerce platforms, online market places or any other digital or electronic means including electronic service providers facilitating such sales, any pre-packaged commodity which does not conform to the declarations on the package as provided in this Act, shall be warned with an improvement notice and for the second offence shall be liable to penalty which may extend to five lakh rupees and for the subsequent offences the fine shall not be less than twenty-five lakh rupees but may extend to fifty lakh rupees.
 
@@ -115,7 +115,7 @@ In the United States, the Food and Drug Administration revoked the authorisation
 
 ### What founders are worried about now
 
-Front-of-pack warnings come first. On 26 November 2026 the Supreme Court, in 3S and Our Health Society v. Union of India, directed FSSAI to require a separate red hexagon for sugar, saturated fat and salt, each taking about 4 to 5 per cent of the front panel. Total sugars and saturated fat are to be counted, and FSSAI has to set the thresholds afresh on scientific evidence. FSSAI has about four months to complete the regulations, followed by a transition of 365 days that the Court said should ordinarily not be extended. Founders are asking whether to reformulate or redesign, and what happens to old packaging stock.
+Front-of-pack warnings come first. On 26 November 2026 the Supreme Court, in 3S and Our Health Society v. Union of India, as reported by All India Radio News and others (the judgment itself should be read for the exact directions), directed FSSAI to require a separate red hexagon for sugar, saturated fat and salt, each taking about 4 to 5 per cent of the front panel. Total sugars and saturated fat are to be counted, and FSSAI has to set the thresholds afresh on scientific evidence. FSSAI has about four months to complete the regulations, followed by a transition of 365 days that the Court said should ordinarily not be extended. Founders are asking whether to reformulate or redesign, and what happens to old packaging stock.
 
 The new legal metrology penalties are the second worry, because a third lapse on a pack or an online listing now starts at twenty-five lakh rupees.
 
