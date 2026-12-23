@@ -134,7 +134,7 @@ The Income-tax Act, 2025 sections are quoted here from the Bill as passed by the
 - [FIU-IND, third revision of the circular on registration of VDA service providers, 15 September 2025](https://fiuindia.gov.in/pdfs/downloads/VDASP15092025.pdf)
 - [Prevention of Money-laundering Act, 2002, text on FIU-IND's site](https://fiuindia.gov.in/files/AML_Legislation/pmla_2002.html)
 - [FIU-IND, summary of penalty order, 12 November 2026](https://fiuindia.gov.in/pdfs/judgements/Kraken_Order_11_2026.pdf)
-- [FIU-IND, summary of order in the matter of Bybit, 31 January 2025](https://fiuindia.gov.in/pdfs/judgements/Bybit_Order_15_2024.pdf)
+- [FIU-IND, summary of penalty order, 31 January 2025](https://fiuindia.gov.in/pdfs/judgements/Bybit_Order_15_2024.pdf)
 - [Press Information Bureau, notices to 15 VDA service providers, 9 September 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2308131)
 - [Income-tax (No. 2) Bill, 2025, as passed by the Lok Sabha, now the Income-tax Act, 2025 (PRS Legislative Research)](https://prsindia.org/files/bills_acts/bills_parliament/2025/Bill_as_passed_by_LS_Income_Tax_(No.2)_Bill.pdf)
 - [Finance Bill, 2026, clause 87 (section 446)](https://www.indiabudget.gov.in/doc/Finance_Bill.pdf) and [section 446 on the Income Tax Department's site](https://www.incometaxindia.gov.in/w/section-446-6)

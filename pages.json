@@ -1488,5 +1488,17 @@
       "term-sheet-startups-india",
       "robotics-law-india-robot-makers"
     ]
+  },
+  "law-by-industry/jewellery": {
+    "title": "Jewellery Business Law in India for Founders",
+    "description": "Hallmarking, gold savings schemes, cash limits, lab-grown diamond claims and import curbs: the Indian law behind each problem for jewellers.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "trademark-registration-startups-india",
+      "labour-codes-startups-india-guide",
+      "does-dpdp-act-apply-small-business-d2c",
+      "business-registrations-licences-india"
+    ]
   }
 }

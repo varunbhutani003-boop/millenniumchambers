@@ -95,3 +95,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Crypto and virtual digital assets](/law-by-industry/crypto-virtual-digital-assets)** (updated 24 December 2026). A crypto business serving Indian users must register with FIU-IND wherever it is based, and section 13 of the Prevention of Money-laundering Act, 2002 allows a penalty for each failure.
 
 - **[Space technology](/law-by-industry/space-technology)** (updated 24 December 2026). There is no Space Act yet, so nearly every activity runs on an IN-SPACe authorisation under the Indian Space Policy, 2023, and its terms let the Government recover liability claims from the operator in full.
+
+- **[Jewellery](/law-by-industry/jewellery)** (updated 24 December 2026). Selling gold without a valid hallmark is the first risk to check, under sections 15 and 29 of the Bureau of Indian Standards Act, 2016, followed by savings schemes that can become unlawful deposits and by large cash dealings.
