@@ -1299,5 +1299,17 @@
       "fssai-registration-licence-2026-turnover-limits",
       "labour-codes-startups-india-guide"
     ]
+  },
+  "law-by-industry/drones": {
+    "title": "Drone Law in India for Founders: Imports to Contracts",
+    "description": "Seized parts, wrong registrations, type certificates, flying permissions, ended defence orders and export control for Indian drone companies, with the law.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "robotics-law-india-robot-makers",
+      "business-registrations-licences-india",
+      "dpdp-act-compliance-startups-india",
+      "dpdp-vendor-contract-data-processor-agreement"
+    ]
   }
 }

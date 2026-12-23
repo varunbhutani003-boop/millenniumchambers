@@ -65,3 +65,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Travel, hotels and homestays](/law-by-industry/travel-hotels-homestays)** (updated 24 December 2026). Hotels and homestays that miss the 24-hour report on a foreign guest, or let more rooms than they registered, risk action under the Immigration and Foreigners Act, 2025 and State tourism and fire laws.
 
 - **[Restaurants, QSR chains and franchising](/law-by-industry/restaurants-qsr-franchising)** (updated 24 December 2026). India has no franchise law, so an oral or loosely written franchise is decided under section 27 of the Indian Contract Act, 1872 and sections 2, 29 and 48 of the Trade Marks Act, 1999.
+
+- **[Drones](/law-by-industry/drones)** (updated 24 December 2026). Finished drones and kits are barred from import under a 2022 foreign trade notification, and rules 6 and 14 of the Drone Rules, 2021 stop any drone from operating without a matching type certificate and a registration number.
