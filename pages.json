@@ -1195,5 +1195,17 @@
       "trademark-registration-startups-india",
       "whatsapp-marketing-consent-dpdp-act"
     ]
+  },
+  "law-by-industry/solar-renewable-energy": {
+    "title": "Solar and Renewable Energy Law in India for Founders",
+    "description": "Approved solar cells, grid connectivity, curtailment, captive power, late payment and rooftop complaints: the law behind each for Indian solar founders.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "msme-delayed-payment-recovery-msmed-act",
+      "business-registrations-licences-india",
+      "labour-codes-startups-india-guide",
+      "consumer-complaint-ecommerce-insurance-company"
+    ]
   }
 }
