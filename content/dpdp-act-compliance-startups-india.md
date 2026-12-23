@@ -2,6 +2,8 @@
 
 ## The DPDP Act, 2023: what Indian startups need to know
 
+**In short:** Yes, the DPDP Act applies to startups of every size that handle digital personal data. Most duties apply from 13 May 2027: a clear notice, valid consent, security safeguards, breach reporting, erasure and a grievance contact. Penalties run up to Rs 250 crore for failing to take reasonable security safeguards.
+
 The Digital Personal Data Protection Act, 2023 (DPDP Act) and the Digital Personal Data Protection Rules, 2025 set out how businesses in India may collect and use digital personal data. Most startups that run an app, a website or a customer database will be "Data Fiduciaries" under the Act. This note summarises the key obligations in plain language. It is general information only, not legal advice.
 
 To begin with your own website, use the [DPDP website checklist for founders](/dpdp-website-checklist-founders). For the wider picture, read Varun Bhutani's column in Bar & Bench, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders).
@@ -51,6 +53,25 @@ The Schedule to the Act provides for penalties of up to ₹250 crore for failing
 - Prepare a breach-response plan and assign who reports to the Board.
 
 - Set up a grievance contact and a process for access, correction and erasure requests.
+
+## Common questions
+
+**When does the DPDP Act start applying to startups?**
+Most obligations of a data fiduciary apply from 13 May 2027. The Rules were notified on 13 November 2025, and the provisions on Consent Managers took effect on 13 November 2026.
+
+**What is the maximum penalty under the DPDP Act?**
+Up to Rs 250 crore for failing to take reasonable security safeguards to prevent a personal data breach, and up to Rs 200 crore for failing to notify a breach. The Data Protection Board decides the amount after an inquiry.
+
+**How quickly must a data breach be reported?**
+The affected users and the Data Protection Board must be told without delay, and a detailed report must reach the Board within 72 hours of the business becoming aware of the breach. See [the first 72 hours after a data breach](/data-breach-72-hours-dpdp-act).
+
+**Is a startup responsible for what its vendors do with user data?**
+Yes. A startup may use a data processor only under a valid contract, and it stays answerable for the processing done on its behalf. See [DPDP vendor contracts](/dpdp-vendor-contract-data-processor-agreement).
+
+## Sources
+
+- [Digital Personal Data Protection Act, 2023 (MeitY)](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf)
+- [Digital Personal Data Protection Rules, 2025 (MeitY)](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf)
 
 Related guides: [Practice areas](/startup-corporate-law-practice-areas-gurugram) · [Labour Codes for startups](/labour-codes-startups-india-guide) · [ESOPs for startups](/esop-startups-india-legal-guide) · [Trademark registration](/trademark-registration-startups-india) · [Startup Insights](/startup-insights). Written by [Varun Bhutani, Advocate, Gurugram](/varun-bhutani-advocate-gurugram).
 

@@ -2,11 +2,22 @@
 
 ## What changed
 
+**In short:** The Credit Guarantee Scheme for Startups covers 85% of the default on loans up to Rs 10 crore and 75% above that, up to Rs 20 crore of cover for each borrower. The startup must be DPIIT-recognised and free of default or NPA status. The lender applies for the guarantee, not the founder.
+
 The Department for Promotion of Industry and Internal Trade (DPIIT) has revised the Credit Guarantee Scheme for Startups. The notification, S.O. 6870(E), is dated 14 December 2026 and was published in the Gazette on 19 December 2026. It replaces the scheme notified on 8 May 2025.
 
 Under the scheme the government guarantees part of a lender's loss if a recognised startup defaults on a loan. That makes banks and NBFCs more willing to lend to a startup that has little collateral or credit history.
 
 Short video: [the three checks in 48 seconds (YouTube)](https://www.youtube.com/shorts/TBYqLXT53zU).
+
+### Cover and fee at a glance
+
+| Loan size | Share of default covered | Yearly guarantee fee |
+| --- | --- | --- |
+| Up to Rs 1 crore | 85% | 0.37% |
+| Above Rs 1 crore, up to Rs 5 crore | 85% | 0.70% |
+| Above Rs 5 crore, up to Rs 10 crore | 85% | 1% |
+| Above Rs 10 crore | 75%, within the Rs 20 crore ceiling | 1% |
 
 ## How much is covered
 
@@ -55,6 +66,20 @@ One default with any lender, or an NPA classification, takes the startup out of 
 ## What the scheme does not do
 
 It does not oblige any lender to lend. The credit decision stays with the bank or NBFC, and the guarantee covers part of the lender's loss, not the borrower's liability. A startup that defaults still owes the money, and the lender must continue recovery even after it receives a payout under the guarantee.
+
+## Common questions
+
+**Can a founder apply directly for the startup credit guarantee?**
+No. The guarantee is issued to the lender. The founder applies for the loan, and the bank or NBFC, if it is a member institution, applies for the cover.
+
+**Is DPIIT recognition compulsory for the scheme?**
+Yes. Without the certificate of recognition the loan cannot be covered.
+
+**Does the guarantee cancel the loan if the startup fails?**
+No. It covers part of the lender's loss. The startup still owes the money, and the lender must continue recovery after a payout.
+
+**What is the maximum guarantee under the scheme?**
+Rs 20 crore of guarantee cover for each borrower.
 
 ## Sources
 

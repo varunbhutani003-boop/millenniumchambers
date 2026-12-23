@@ -2,9 +2,22 @@
 
 ## Why non-competes matter to Indian startups
 
+**In short:** A non-compete clause that applies after an employee leaves is generally void in India under Section 27 of the Indian Contract Act, 1872. A restraint during employment, including paid notice or garden leave, is generally enforceable. Confidentiality and IP clauses survive the end of employment and are the more reliable protection.
+
 Almost every Indian startup has a non-compete clause somewhere: in employment letters, in consultant agreements, in the shareholders' agreement that binds the founders, or in a business-transfer agreement. Many of those clauses would not survive a court challenge in the form they are written. The reason is a single provision of a law passed in 1872.
 
 This guide explains how Indian law treats non-compete, non-solicitation and confidentiality clauses, and how a startup can draft its contracts so that the protections it relies on are the ones a court will actually enforce. It is general information, not legal advice.
+
+### What a court is likely to enforce
+
+| Clause | Usual position in India |
+| --- | --- |
+| Exclusivity during employment | Generally enforceable |
+| Garden leave on full pay | Generally enforceable, since employment continues |
+| Non-compete after leaving | Generally void under Section 27 |
+| Non-compete by the seller of a business and its goodwill | Allowed within reasonable local limits |
+| Non-solicitation of staff or customers | Mixed; narrow clauses stand on firmer ground |
+| Confidentiality and IP assignment | Generally enforceable, including after employment ends |
 
 ### The rule: Section 27 of the Indian Contract Act, 1872
 
@@ -64,6 +77,14 @@ Yes. Confidential information and trade secrets can be protected by injunction, 
 
 **Do the new Labour Codes change the position on non-competes?**
 No. The four Labour Codes deal with wages, social security, industrial relations and working conditions; enforceability of restrictive covenants is still governed by Section 27 of the Indian Contract Act. See our [Labour Codes guide for startups](/labour-codes-startups-india-guide).
+
+## Sources
+
+- [Indian Contract Act, 1872 (India Code)](https://indiacode.gov.in/handle/123456789/496413), Section 27
+- Niranjan Shankar Golikari v. Century Spinning and Manufacturing Co., Supreme Court of India (1967)
+- Superintendence Company of India v. Krishan Murgai, Supreme Court of India (1980)
+- Gujarat Bottling Co. v. Coca Cola Co., Supreme Court of India (1995)
+- Percept D'Mark (India) v. Zaheer Khan, Supreme Court of India (2006)
 
 Related: [startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) | [founders' agreements](/founders-agreement-startups-india) | [term sheets](/term-sheet-startups-india) | [ESOPs for startups](/esop-startups-india-legal-guide) | [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
 

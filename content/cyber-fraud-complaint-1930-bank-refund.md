@@ -2,9 +2,19 @@
 
 ## Online payment fraud: the first steps, the bank's liability and the rules changing on 1 January 2027
 
+**In short:** Call 1930 at once, file a complaint on cybercrime.gov.in and inform the bank in writing. In a third-party breach, a customer who reports within three working days has zero liability under the rules in force until 31 December 2026. From 1 January 2027 that window becomes five calendar days.
+
 When money leaves an account through a fraudulent UPI, card or net banking transaction, two things decide whether it comes back: how quickly it is reported, and who was at fault. This page explains what to do in the first hours, the Reserve Bank of India's rules on a customer's liability, and what changes from 1 January 2027.
 
 Advocate Varun Bhutani of Millennium Chambers, Sector 38, Gurugram, began his career at a firm specialising in cyber law and has spoken publicly on digital scams and recovery of money. This page is general information.
+
+### Old and new rules compared
+
+| Point | Until 31 December 2026 | From 1 January 2027 (commercial banks) |
+| --- | --- | --- |
+| Reporting window for zero liability in a third-party breach | Three working days | Five calendar days |
+| Fraud where the customer was tricked or coerced | Rules cover unauthorised transactions | Expressly covered |
+| Burden of proof | On the bank | On the bank |
 
 ### What to do immediately
 
@@ -66,6 +76,12 @@ No. Indian law has no procedure for arresting a person over a video call, and go
 
 **How long does the bank have to decide my complaint?**
 For transactions from 1 January 2027, a commercial bank must resolve it within 45 calendar days for domestic fraud and 60 calendar days for cross-border fraud.
+
+## Sources
+
+- Reserve Bank of India instructions of 2017 on customer liability in unauthorised electronic banking transactions
+- Reserve Bank of India amendment directions dated 24 June 2026
+- Information Technology Act, 2000, Section 46
 
 Related: [consumer court in Gurgaon](/consumer-court-gurgaon-complaint) | [DPDP Act compliance for startups](/dpdp-act-compliance-startups-india) | [about Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
 

@@ -2,6 +2,8 @@
 
 ## When a customer's cheque is returned unpaid
 
+**In short:** Under Section 138, send a written demand notice within 30 days of the bank's return memo. The drawer then has 15 days to pay. If the money does not arrive, file the complaint within one month after those 15 days end. The punishment can be up to two years' imprisonment, a fine up to twice the cheque amount, or both.
+
 For many small and growing businesses, a post-dated cheque is the only security they hold for a customer's dues. When that cheque comes back from the bank marked "funds insufficient" or "exceeds arrangement", Section 138 of the Negotiable Instruments Act, 1881 gives the business a criminal remedy that is often faster and more persuasive than a civil recovery suit. It works only if a short series of deadlines is met exactly. Most cheque-bounce complaints that fail do so on timing, not on the merits.
 
 This guide sets out how the process works for a business on the receiving end of a dishonoured cheque. It is general information, not legal advice.
@@ -65,6 +67,11 @@ Yes. A Section 138 complaint and a civil suit for recovery, or a summary suit un
 
 **What if my business is a registered micro or small enterprise?**
 The MSMED Act gives a separate route against buyers who pay late, through the MSE Facilitation Council, with interest at three times the bank rate. See [MSME delayed-payment recovery under the MSMED Act](/msme-delayed-payment-recovery-msmed-act).
+
+## Sources
+
+- Negotiable Instruments Act, 1881, Sections 138, 141, 142, 143A, 147 and 148
+- [Code of Civil Procedure, 1908 (India Code)](https://indiacode.gov.in/handle/123456789/496430), Order XXXVII
 
 Related: [debt recovery lawyer in Gurgaon](/debt-recovery-lawyer-gurgaon) | [replying to a legal notice](/reply-to-legal-notice-gurugram) | [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
 

@@ -118,4 +118,23 @@ These are filed on the MCA V3 portal through the company's or a director's own l
 
 For changes that need a resolution as well as a form, such as new shares, a change of directors or a shareholder exit, see [corporate lawyer in Gurgaon](/corporate-lawyer-gurgaon).
 
+## Common questions
+
+**Which MCA form is due first after incorporation?**
+The first auditor is appointed within 30 days of incorporation and intimated in Form ADT-1. Form INC-20A, the declaration of commencement of business, is due within 180 days.
+
+**What is the last date for AOC-4 and MGT-7A for FY 2025-26?**
+Without additional fees, AOC-4 can be filed up to 31 December 2026 and MGT-7 or MGT-7A up to 31 January 2027, under MCA General Circular No. 05/2026.
+
+**Does a company with no business have to file annual returns?**
+Yes. A company with no turnover still has its accounts audited and files its annual forms.
+
+**Can a director file MCA forms without a CA or CS?**
+For a small company, yes for many routine forms: ADT-1, DIR-3 KYC Web, MSME-1, DPT-3 in the ordinary case, MGT-7A and AOC-4. INC-20A and most event-based forms need a practising professional's certificate.
+
+## Sources
+
+- MCA General Circular No. 05/2026 (annual filing for financial year 2025-26)
+- Companies Act, 2013, Sections 10A, 92, 96, 137 and 139
+
 Related guides: [Business registrations and licences in India](/business-registrations-licences-india) · [Licences a Gurugram startup needs in its first 90 days](/licences-gurugram-startup-first-90-days) · [Founders' agreements for startups](/founders-agreement-startups-india) · [ESOPs for startups in India](/esop-startups-india-legal-guide) · Written by [Varun Bhutani, Advocate, Gurugram](/varun-bhutani-advocate-gurugram)

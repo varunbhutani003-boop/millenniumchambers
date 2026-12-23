@@ -62,6 +62,10 @@ Where a statute fixes the period, that period applies: 15 days under Section 138
 **What if the other side replies denying the debt?**
 A denial does not end the claim. It shows which facts are disputed, and that affects the choice of forum. An insolvency application by an operational creditor, for example, is not maintainable where there is a genuine dispute that existed before the demand notice.
 
+## Sources
+
+- Negotiable Instruments Act, 1881, Section 138
+
 Related: [replying to a legal notice](/reply-to-legal-notice-gurugram) | [debt recovery lawyer in Gurgaon](/debt-recovery-lawyer-gurgaon) | [MSME payment recovery](/msme-delayed-payment-recovery-msmed-act) | [cheque bounce lawyer in Gurgaon](/cheque-bounce-lawyer-gurgaon)
 
 Contact: 325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001 | Phone and WhatsApp +91 9217648824 | [info@millenniumchambers.in](mailto:info@millenniumchambers.in). This page is general information about Indian law as of December 2026. It is not legal advice and is not an advertisement or solicitation, in line with the Bar Council of India Rules.

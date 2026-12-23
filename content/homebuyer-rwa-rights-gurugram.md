@@ -1,5 +1,7 @@
 # Homebuyer and RWA Rights in Gurugram: Possession, Maintenance Charges, Handover and Conveyance
 
+**In short:** In Gurugram, a homebuyer facing late possession can claim interest for every month of delay under Section 18 of the RERA Act. The builder must fix structural and quality defects reported within five years, execute the conveyance deed within three months of the occupation certificate where no local law sets a period, and hand common areas to the association.
+
 Gurugram's housing disputes have shifted. A few years ago most complaints were about projects that never got built. Today a growing share are about what happens around and after possession: maintenance bills that rise before the amenities exist, developers or their maintenance agencies holding on to common areas, conveyance deeds that are never executed, and residents' associations that do not know what they can demand.
 
 This guide sets out, in plain terms, what the law gives individual homebuyers and residents' welfare associations (RWAs) in Gurugram. It is general information, not legal advice. Every project's agreement for sale, RERA registration, occupation certificate and maintenance agreement needs to be read before anyone relies on it.
@@ -82,5 +84,10 @@ Each allottee has an individual right to complain, and associations can also app
 
 **Do I lose delay interest if I sign the possession letter?**
 Signing a possession letter does not by itself waive the statutory right to delay interest, but any undertaking or waiver in it should be read carefully before signing.
+
+## Sources
+
+- Real Estate (Regulation and Development) Act, 2016, Sections 11, 14, 17, 18, 19, 31, 44 and 71
+- Haryana Apartment Ownership Act, 1983
 
 Related: [HRERA advocate in Gurugram](/hrera-advocate-gurugram) | [Replying to a legal notice in Gurugram](/reply-to-legal-notice-gurugram) | [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)

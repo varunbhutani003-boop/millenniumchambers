@@ -2,6 +2,8 @@
 
 ## Received a legal notice? What it is and what happens next
 
+**In short:** Indian law sets no general deadline for replying to a legal notice, and there is usually no duty to reply. The 7, 15 or 30 days stated in it is the sender's demand. The main exception is a cheque bounce notice, where the drawer has 15 days from receipt to pay. A measured reply is still usually sensible.
+
 A legal notice is a formal letter, usually sent by an advocate on behalf of a client, that sets out a claim and asks the recipient to do something by a deadline: pay an amount, perform a contract, stop an activity or withdraw a statement. For startups and small businesses in Gurugram (Gurgaon), the most common notices concern unpaid invoices, dishonoured cheques, employee and vendor disputes, consumer complaints, trademark use and lease defaults. This guide explains how a reply works and the points to check before sending one. It is general information only, not legal advice on any particular notice.
 
 ### Is a legal notice the same as a case?
@@ -60,6 +62,14 @@ Any admission should be considered carefully, because a signed written acknowled
 
 **Who should send the reply?**
 Replies are commonly sent through an advocate, but a party may also reply on its own behalf. Either way, the reply should be accurate, consistent with the documents and sent with proof of delivery.
+
+## Sources
+
+- Negotiable Instruments Act, 1881, Sections 138 and 142
+- [Code of Civil Procedure, 1908 (India Code)](https://indiacode.gov.in/handle/123456789/496430), Section 80
+- Commercial Courts Act, 2015, Section 12A
+- Limitation Act, 1963, Section 18
+- Patil Automation v. Rakheja Engineers, Supreme Court of India (2022)
 
 ### Related reading
 

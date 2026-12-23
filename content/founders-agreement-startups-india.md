@@ -2,6 +2,8 @@
 
 ## Founders' agreements in India: what co-founders should put in writing
 
+**In short:** A founders' agreement in India should cover equity split and reverse vesting, roles and decision rights, written IP assignment to the company, confidentiality, leaver terms and dispute resolution. A private contract does not by itself bind the company, so key share-transfer terms should also go into the Articles of Association.
+
 A founders' agreement records how co-founders will own, run and, if needed, part ways with their startup. Many Indian startups sign one before or soon after incorporation and later carry its key terms into a shareholders' agreement and the company's Articles of Association. This note by Advocate Varun Bhutani of Millennium Chambers, Gurugram, summarises the points founders commonly cover. It is general information only, not legal advice.
 
 ### 1. Equity split and vesting
@@ -51,6 +53,29 @@ Stamp duty is a State subject in India and rates vary from State to State. Under
 - Dispute resolution clause with seat and governing law
 
 - Agreement duly stamped; key terms carried into the Articles of Association
+
+## Common questions
+
+**Is a founders' agreement legally binding in India?**
+It binds the founders who sign it. It does not automatically bind the company: in V.B. Rangaraj v. V.B. Gopalakrishnan (1992) the Supreme Court held that share-transfer restrictions which are not in the Articles do not bind the company or its shareholders.
+
+**What is the usual vesting period for founders in India?**
+A common market practice is about four years with a one-year cliff. It is usually built as reverse vesting, so unvested shares can be bought back if a founder leaves early.
+
+**Who owns the code a founder writes before incorporation?**
+Ownership should not be left to assumption. Under Section 19 of the Copyright Act, 1957 an assignment must be in writing and signed, so each founder should sign an assignment in favour of the company.
+
+**Does a founders' agreement need stamp duty?**
+Yes. Stamp duty varies by State, and an instrument that is not duly stamped cannot be admitted in evidence until the duty and any penalty are paid.
+
+## Sources
+
+- [Indian Contract Act, 1872 (India Code)](https://indiacode.gov.in/handle/123456789/496413), Section 27
+- Copyright Act, 1957, Section 19
+- Indian Stamp Act, 1899
+- V.B. Rangaraj v. V.B. Gopalakrishnan, Supreme Court of India (1992)
+- Niranjan Shankar Golikari v. Century Spinning, Supreme Court of India (1967)
+- Percept D'Mark v. Zaheer Khan, Supreme Court of India (2006)
 
 ### Related guides
 

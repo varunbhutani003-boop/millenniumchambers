@@ -2,6 +2,8 @@
 
 ## Unpaid salary and delayed full and final settlement under the Code on Wages, 2019
 
+**In short:** Under Section 17 of the Code on Wages, 2019, an employee who resigns or is removed must be paid the wages due within two working days. Gratuity follows within 30 days. If wages are not paid, the employee can file a claim under Section 45 within three years.
+
 The Code on Wages, 2019 has been in force since 21 November 2025 and sets the time limits for paying wages across India. It applies to employees at every pay level and in every kind of establishment. This page explains the time limits, what an employee can do when salary or the full and final settlement is not paid, and what employers should fix internally.
 
 Advocate Varun Bhutani of Millennium Chambers, Sector 38, Gurugram, handled employment exits and wage disputes in-house for technology and consumer companies before starting his practice. This page is general information.
@@ -54,6 +56,12 @@ An employer can recover notice pay only if the contract provides for it and the 
 
 **Does the Code apply to managers and senior employees?**
 Yes. The payment-of-wages provisions of the Code apply to all employees without a wage ceiling.
+
+## Sources
+
+- Code on Wages, 2019, Sections 17, 18 and 45
+- Code on Social Security, 2020 (gratuity)
+- [India's Labour Reforms: explanatory note on the four Labour Codes (Press Information Bureau)](https://www.pib.gov.in/PressNoteDetails.aspx?id=156140&NoteId=156140&ModuleId=3)
 
 Related: [employment and labour lawyer in Gurgaon](/employment-labour-lawyer-gurgaon) | [the Labour Codes guide](/labour-codes-startups-india-guide) | [non-compete clauses in India](/non-compete-clause-india-section-27-startups)
 

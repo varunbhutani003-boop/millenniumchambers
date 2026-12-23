@@ -58,4 +58,24 @@ Turnover is also not the only test. The portal's Kind of Business matrix places 
 
 Marketplaces, modern retail chains and institutional buyers ask for the FSSAI number before onboarding a food brand, and investors check the category and the activities listed during due diligence. A registration in the wrong name or category is an easy fix early and an awkward one in the middle of a deal.
 
+## Common questions
+
+**What is the FSSAI registration limit in 2026?**
+Annual turnover up to Rs 1.5 crore, from 1 April 2026. The earlier limit was Rs 12 lakh.
+
+**Who needs a State Licence from FSSAI?**
+A food business with annual turnover above Rs 1.5 crore and up to Rs 50 crore, unless its activity is placed in another category by the Kind of Business table.
+
+**Is a food business below Rs 1.5 crore exempt from FSSAI?**
+No. It still needs an FSSAI registration before it starts selling. The limit decides the category and is not an exemption.
+
+**What is the government fee for FSSAI basic registration?**
+Rs 100 a year. Applications are made on the FoSCoS portal.
+
+## Sources
+
+- [FSSAI order dated 13 March 2026: revised turnover thresholds](https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf)
+- [FSSAI frequently asked questions on the 2026 licensing amendments](https://fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf)
+- [FoSCoS Kind of Business eligibility table, updated 1 April 2026](https://foscos.fssai.gov.in/assets/docs/Revised_31thMarch2026KindofBusinessEligibility.pdf)
+
 Related guides: [Business registrations and licences in India](/business-registrations-licences-india) · [Licences a Gurugram startup needs in its first 90 days](/licences-gurugram-startup-first-90-days) · [Trademark registration for startups](/trademark-registration-startups-india) · Written by [Varun Bhutani, Advocate, Gurugram](/varun-bhutani-advocate-gurugram)

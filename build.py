@@ -268,6 +268,14 @@ def person_schema():
         "@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun",
         "name": "Varun Bhutani",
         "jobTitle": "Managing Advocate",
+        "disambiguatingDescription": "Advocate in Gurugram, India, and founder of the law practice Millennium Chambers; formerly Head of Legal at YesMadam and Zypp Electric.",
+        "hasOccupation": {"@type": "Occupation", "name": "Advocate", "occupationLocation": {"@type": "Country", "name": "India"}},
+        "hasCredential": [
+            {"@type": "EducationalOccupationalCredential", "credentialCategory": "Enrolment as an advocate", "name": "Enrolment No. D/9450/2018",
+             "recognizedBy": {"@type": "Organization", "name": "Bar Council of Delhi"}},
+            {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "B.A. LL.B., Ramaiah College of Law, Bengaluru (2018)"},
+            {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "LL.M. in Corporate Law, MUIT University, Noida (2020)"},
+            {"@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "Certificate course on Corporate and Investment Laws, conducted with NLSIU, Bengaluru (2017)"}],
         "worksFor": {"@id": DOMAIN + "/#firm"},
         "url": DOMAIN + "/varun-bhutani-advocate-gurugram",
         "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Ramaiah College of Law, Bengaluru"},
@@ -373,7 +381,7 @@ if(q)document.addEventListener('DOMContentLoaded',function(){{var d=document.cre
 </head>
 <body class="{'home' if slug == '' else 'inner'}">
 <a class="skip" href="#main">Skip to main content</a>
-<div class="gate" id="gate" role="region" aria-labelledby="gate-h">
+<div class="gate" id="gate" data-nosnippet role="region" aria-labelledby="gate-h">
   <div class="gate-box">
     <p><strong class="gate-h" id="gate-h">Disclaimer.</strong> Under the rules of the Bar Council of India, advocates may not solicit work or advertise. This website is for general information only, is not legal advice, and does not create an advocate-client relationship. See the <a href="/disclaimer">Disclaimer</a>, <a href="/privacy-policy">Privacy Policy</a> and <a href="/terms-of-use">Terms of Use</a>.</p>
     <div class="gate-act"><label class="gate-ck"><input type="checkbox" id="gate-stats"><span>Allow analytics cookies (visit counts only)</span></label><button type="button" class="btn" id="gate-ok" onclick="mcAgree()">Close</button></div>
@@ -441,7 +449,7 @@ if(q)document.addEventListener('DOMContentLoaded',function(){{var d=document.cre
 </footer>
 <button type="button" class="share-fab" onclick="mcShare(this)" aria-label="Share the contact details of Advocate Varun Bhutani">Share contact</button>
 <button type="button" class="help-fab" aria-controls="help" aria-expanded="false" onclick="mcHelp()">Need help?</button>
-<div class="help" id="help" role="dialog" aria-modal="false" aria-labelledby="help-h" hidden>
+<div class="help" id="help" data-nosnippet role="dialog" aria-modal="false" aria-labelledby="help-h" hidden>
   <div class="help-top"><p id="help-h">How can we help?</p><button type="button" class="help-x" aria-label="Close" onclick="mcHelp(false)">&times;</button></div>
   <form onsubmit="return mcSend(event)">
     <label for="h-topic">Topic</label>
@@ -566,6 +574,10 @@ def write(slug, content):
     with open(os.path.join(d, "index.html"), "w") as f:
         f.write(rebase(content))
 
+def plain(md):
+    """Markdown line without links and bold marks."""
+    return re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", md).replace("**", "").strip()
+
 def first_para(text):
     for block in text.split("\n\n"):
         b = block.strip()
@@ -595,8 +607,15 @@ def build_inner(slug, meta):
     pdate = page_date(slug, meta)
     extra = []
     kind = meta.get("type", "page")
+    short = re.search(r"\*\*In short:\*\* (.+)", body_md)
+    sources = re.search(r"^## Sources\n\n((?:- .+\n?)+)", body_md, flags=re.M)
     if kind == "article":
-        extra.append({"@type": "Article", "headline": h1, "description": meta["description"],
+        cites = []
+        for line in (sources.group(1).strip().split("\n") if sources else []):
+            link = re.search(r"\]\((https?://[^)]+)\)", line)
+            cites.append({"@type": "CreativeWork", "name": plain(line[2:]), **({"url": link.group(1)} if link else {})})
+        extra.append({"@type": "Article", "headline": h1, **({"abstract": plain(short.group(1))} if short else {}),
+                      **({"citation": cites} if cites else {}), "description": meta["description"],
                       "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
                       "publisher": {"@id": DOMAIN + "/#firm"}, "dateModified": pdate, "inLanguage": "en-IN",
                       **({"datePublished": meta["date"]} if meta.get("date") else {}),
@@ -626,8 +645,9 @@ def build_inner(slug, meta):
     byline = ""
     if kind == "article":
         byline = (f'<p class="byline">By <a href="/varun-bhutani-advocate-gurugram">Varun Bhutani, Advocate</a> · '
-                  f'Millennium Chambers, Gurugram · {"Published" if meta.get("date") else "Updated"} <time datetime="{meta.get("date", pdate)}">'
-                  f'{datetime.date.fromisoformat(meta.get("date", pdate)).strftime("%-d %B %Y")}</time></p>')
+                  f'Millennium Chambers, Gurugram · ' + " · ".join(
+                      f'{w} <time datetime="{d}">{datetime.date.fromisoformat(d).strftime("%-d %B %Y")}</time>'
+                      for w, d in (("Published", meta.get("date")), ("Updated", pdate)) if d and not (w == "Updated" and d == meta.get("date"))) + '</p>')
     related = ""
     if kind == "article":
         items = "".join(f'<li><a href="/{s}"><strong>{esc(t)}</strong><span>{esc(d)}</span></a></li>'
@@ -890,9 +910,23 @@ def build_extras(pages, titles):
              "> Gurugram-based legal practice (325H, Sector 38, Cabin Number 4, Gurugram, Haryana 122001) advising Indian founders and growing "
              "companies on corporate, commercial and regulatory law, and acting as India-side counsel for foreign companies and law firms. Led by Advocate Varun Bhutani (Bar Council of Delhi, 2018). "
              "Website content is general information only, not legal advice or solicitation (Bar Council of India rules).", "",
-             "## Key pages", ""]
-    for s, m in pages.items():
-        lines.append(f"- [{titles[s]}]({DOMAIN}/{s}): {m['description']}")
+             "## Facts", "",
+             f"- Name: {FIRM['name']}",
+             f"- Managing Advocate: Varun Bhutani, Bar Council of Delhi, Enrolment No. D/9450/2018 (December 2018)",
+             f"- Office: {FIRM['street']}, {FIRM['city']} (Gurgaon), {FIRM['region']} {FIRM['pin']}, India",
+             "- Works with clients in: Gurugram, New Delhi, Noida and across India, and with foreign companies and law firms on Indian matters",
+             "- Practice: startup and corporate law, commercial contracts, DPDP Act and privacy, Labour Codes, debt recovery and cheque bounce, NBFC and fintech, trademarks, FSSAI, consumer disputes, HRERA and commercial leasing",
+             "- Languages of this website: English, with some pages in Hindi",
+             f"- Published work: [{BNB_TITLE}]({BNB_COLUMN}), Bar & Bench, 21 December 2026"]
+    policies = ("disclaimer", "privacy-policy", "terms-of-use")
+    def group(s, m):
+        if s in policies: return "Optional"
+        if s.startswith("startup-insights"): return "Startup Insights (dated issues)"
+        if m.get("type") == "person" or s in ("varun-bhutani-articles-media", "startup-corporate-law-practice-areas-gurugram", "startup-msme-help-desk"): return "About the practice"
+        return "Guides" if m.get("type") == "article" else "Practice pages"
+    for head in ("About the practice", "Guides", "Practice pages", "Startup Insights (dated issues)", "Optional"):
+        lines += ["", f"## {head}", ""]
+        lines += [f"- [{titles[s]}]({DOMAIN}/{s}): {m['description']}" for s, m in pages.items() if group(s, m) == head]
     lines += ["", "## Contact", "", f"- General enquiries: {FIRM['email']}", f"- Partnerships: {FIRM['partner']}", f"- Internships: {FIRM['internships']}", f"- Billing and invoices: {FIRM['invoice']}", f"- WhatsApp: {FIRM['phone']}"]
     open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines) + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")

@@ -2,6 +2,8 @@
 
 ## Delayed payments to micro and small enterprises: how the MSMED Act works
 
+**In short:** A buyer must pay a registered micro or small enterprise within the agreed period, which cannot exceed 45 days, or within 15 days if there is no written agreement. After that it owes compound interest at three times the RBI bank rate, and the supplier can take the claim to the MSE Facilitation Council.
+
 Many Indian startups sit on both sides of the MSME payment problem. A young SaaS company, D2C brand or logistics startup registered as a micro or small enterprise often waits months for large customers to pay. The same startup, once it grows, buys from MSME vendors and must pay them on time. Chapter V of the Micro, Small and Medium Enterprises Development Act, 2006 (the MSMED Act) governs both situations. This guide explains the rules in plain terms. It is general information, not legal advice.
 
 ### Who can use the MSMED Act payment protections
@@ -46,6 +48,31 @@ In *Silpi Industries v. Kerala SRTC* (2021) the Supreme Court said a supplier mu
 - Raise invoices promptly and track due dates.
 - Send a written reminder or legal notice citing sections 15 and 16 before filing.
 - File on MSME Samadhaan with invoices, purchase orders and correspondence.
+
+## Common questions
+
+**What is the 45-day rule for MSME payments?**
+Section 15 of the MSMED Act, 2006 caps the agreed payment period at 45 days from acceptance of the goods or services. With no written agreement on payment terms, payment is due within 15 days.
+
+**What interest is payable on delayed MSME payments?**
+Compound interest with monthly rests at three times the bank rate notified by the Reserve Bank of India, under Section 16. A contract cannot reduce it.
+
+**Can a medium enterprise use the MSEFC route?**
+No. The delayed-payment provisions protect a supplier that is a micro or small enterprise. Medium enterprises are outside them.
+
+**Can I go to the MSEFC if my contract has an arbitration clause?**
+Yes. In Gujarat State Civil Supplies Corporation v. Mahakali Foods (2022) the Supreme Court held that Chapter V of the Act overrides a private arbitration agreement.
+
+**Does a buyer have to deposit money to challenge an MSEFC award?**
+Yes. Section 19 requires a deposit of 75% of the amount awarded before a court will entertain the buyer's challenge.
+
+## Sources
+
+- Micro, Small and Medium Enterprises Development Act, 2006, Sections 15 to 24
+- Gujarat State Civil Supplies Corporation v. Mahakali Foods, Supreme Court of India (2022)
+- Silpi Industries v. Kerala SRTC, Supreme Court of India (2021)
+- NBCC (India) Ltd. v. State of West Bengal, Supreme Court of India (January 2025)
+- Income-tax Act, 1961, Section 43B(h)
 
 ### Related guides
 

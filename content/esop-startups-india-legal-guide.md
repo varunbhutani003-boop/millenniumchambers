@@ -2,6 +2,8 @@
 
 ## ESOPs for Indian startups: the legal basics
 
+**In short:** A private company in India issues ESOPs under Section 62(1)(b) of the Companies Act, 2013 and Rule 12 of the Companies (Share Capital and Debentures) Rules, 2014. The scheme needs shareholder approval, and at least one year must pass between grant and vesting. Tax generally arises on exercise and again on sale.
+
 An Employee Stock Option Plan (ESOP) gives employees the right, but not the obligation, to buy shares of the company at a pre-set price after the options vest. For early-stage Indian startups, ESOPs are a common way to attract and keep talent while conserving cash. This note summarises the framework for private (unlisted) companies.
 
 ### The legal framework
@@ -35,6 +37,25 @@ In general, the difference between the fair market value of the shares on the da
 - Issue clear grant letters and keep the SH-6 register up to date.
 
 - Explain the tax treatment to employees before they exercise.
+
+## Common questions
+
+**What is the minimum vesting period for ESOPs in India?**
+One year. Rule 12 requires at least one year between the grant of options and their vesting. Companies are free to set a longer schedule.
+
+**Can founders receive ESOPs in an Indian startup?**
+Promoters, and directors holding more than 10% of the equity, are generally excluded. A DPIIT-recognised startup may grant options to them for up to ten years from its incorporation.
+
+**When are ESOPs taxed in India?**
+Generally twice. On exercise, the difference between fair market value and the exercise price is taxed as salary. On sale, any later gain is taxed as capital gains. Eligible startups have a regime that defers the first tax.
+
+**Can independent directors be given stock options?**
+No. Rule 12 allows options for permanent employees and directors, but not independent directors.
+
+## Sources
+
+- Companies Act, 2013, Section 62(1)(b)
+- Companies (Share Capital and Debentures) Rules, 2014, Rule 12
 
 ## Related reading
 

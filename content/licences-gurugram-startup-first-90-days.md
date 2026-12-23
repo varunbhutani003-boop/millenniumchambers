@@ -2,6 +2,8 @@
 
 ## Why the order matters
 
+**In short:** Most Gurugram startups need five things first: the entity with PAN and TAN, a free Udyam registration, shops and establishments registration with the Haryana Labour Department, a trademark filing, and GST registration if it is triggered. FSSAI, IEC, trade licence and sector approvals follow only if the business model needs them.
+
 A new business in Gurugram can collect a dozen registrations in its first quarter, or it can take the four or five it actually needs and add the rest when the business triggers them. The second approach is cheaper and leaves fewer returns to file. This guide sets out a practical order for a typical startup with an office in Gurugram, a small team and customers across India.
 
 ## Days 1 to 30: the entity and the basics
@@ -85,5 +87,19 @@ Terms of use, a privacy notice that matches what the product actually collects, 
 - Sector licences identified in writing before launch.
 
 - A compliance calendar for returns and renewals.
+
+## Common questions
+
+**Does a startup in Gurugram have to pay professional tax?**
+No. Haryana does not levy professional tax.
+
+**When does a Gurugram startup need GST registration?**
+When it crosses the turnover threshold, or from the first sale if it supplies goods to another state or sells goods through an online marketplace.
+
+**Is Udyam registration free?**
+Yes. It is free, online and based on Aadhaar and PAN, and it brings a micro or small enterprise within the delayed-payment protection of the MSMED Act.
+
+**Should registrations be in the founder's name or the company's name?**
+In the company's name wherever possible. Most registrations attach to the entity that holds them and have to be transferred or taken again if the business is later incorporated.
 
 Related guides: [Business registrations and licences in India](/business-registrations-licences-india) · [Founders' agreements for startups](/founders-agreement-startups-india) · [Startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) · Written by [Varun Bhutani, Advocate, Gurugram](/varun-bhutani-advocate-gurugram)

@@ -2,7 +2,18 @@
 
 ## Term sheets in India: the clauses founders should understand
 
+**In short:** A term sheet in India is mostly non-binding, except for clauses such as exclusivity, confidentiality and governing law. The terms that matter most to founders are valuation on a fully diluted basis, liquidation preference, anti-dilution, reserved matters and founder vesting, because these carry into the shareholders' agreement.
+
 A term sheet sets out the main commercial terms on which an investor proposes to invest in a startup. It is usually short, and most of its terms are expressly non-binding: they are later written into a share subscription agreement (SSA), a shareholders' agreement (SHA) and the company's amended Articles of Association. This note by [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram) of Millennium Chambers, Gurugram, explains the clauses Indian founders most often negotiate. It is general information only, not legal advice.
+
+### Investor terms at a glance
+
+| Term | More founder-friendly | More investor-friendly |
+| --- | --- | --- |
+| Liquidation preference | 1x, non-participating | Above 1x, or participating |
+| Anti-dilution | Broad-based weighted average | Full ratchet |
+| Investor consent rights | Short, focused list of reserved matters | Long list reaching into day-to-day decisions |
+| ESOP pool increase | Created after the round and shared with the new investor | Created before the round, diluting existing holders only |
 
 ### 1. Valuation, instrument and the ESOP pool
 
@@ -49,6 +60,26 @@ Under the Companies Act, 2013, a private company issuing shares to an investor u
 - Exclusivity period, confidentiality and costs clauses read carefully
 
 - Companies Act and FEMA steps planned: special resolution, valuation report, Form PAS-4 and, for foreign investment, FIRMS reporting
+
+## Common questions
+
+**Is a term sheet legally binding in India?**
+Most of it is expressly non-binding. Exclusivity, confidentiality, governing law and sometimes the costs clause are normally binding from signature.
+
+**What does a 1x non-participating liquidation preference mean?**
+The investor receives the higher of the amount it invested or what it would get by converting to equity and sharing pro rata. It does not receive both.
+
+**Does angel tax still apply to startup funding?**
+No. Section 56(2)(viib) of the Income-tax Act, 1961 was abolished by the Finance (No. 2) Act, 2024 with effect from assessment year 2025-26.
+
+**What legal steps follow a signed term sheet?**
+Usually a special resolution, a registered valuer's report, a private placement offer in Form PAS-4 and allotment of the shares. Foreign investment must also follow the FEMA pricing rules and be reported on the RBI's FIRMS portal.
+
+## Sources
+
+- Companies Act, 2013, Sections 42 and 62(1)(c)
+- Foreign Exchange Management (Non-Debt Instruments) Rules, 2019
+- Finance (No. 2) Act, 2024 (abolition of Section 56(2)(viib) of the Income-tax Act, 1961)
 
 Related guides: [Startup lawyer in Gurgaon](/startup-lawyer-gurgaon-gurugram) · [Corporate lawyer in Gurgaon](/corporate-lawyer-gurgaon) · [Founders' agreements for startups in India](/founders-agreement-startups-india) · [ESOPs for startups in India](/esop-startups-india-legal-guide) · [DPDP Act compliance for startups](/dpdp-act-compliance-startups-india) · [Practice areas](/startup-corporate-law-practice-areas-gurugram) · [Millennium Chambers home](/)
 

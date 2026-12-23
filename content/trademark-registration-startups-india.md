@@ -2,7 +2,16 @@
 
 ## Why a trademark matters for an Indian startup
 
+**In short:** A startup registers a trademark in India by searching the register, choosing the class and filing Form TM-A online. The e-filing fee is Rs 4,500 per class for individuals, startups and small enterprises and Rs 9,000 for others. After acceptance there is a four-month opposition window, and registration lasts ten years.
+
 A startup's name, logo and tagline are often its most valuable early assets. Registering them as trademarks under the Trade Marks Act, 1999 gives the owner the exclusive right to use the mark for the registered goods or services, a clear basis to stop copycats, and an asset that investors check during due diligence.
+
+### Official fees for e-filing
+
+| Step | Individual, startup or small enterprise | Other applicants |
+| --- | --- | --- |
+| Application, Form TM-A, per class | Rs 4,500 | Rs 9,000 |
+| Renewal every ten years, per class | Rs 9,000 | Rs 9,000 |
 
 ## How trademark registration works in India
 
@@ -41,6 +50,25 @@ If there is no opposition, or it is decided in the applicant's favour, the mark 
 - Keep proof of first use (invoices, website archives, social posts) in case of a dispute.
 
 - Set reminders for replies, hearings and renewal dates.
+
+## Common questions
+
+**How much does trademark registration cost for a startup in India?**
+The official e-filing fee is Rs 4,500 per class for individuals, startups and small enterprises, and Rs 9,000 per class for other applicants. Professional fees, if any, are separate.
+
+**How long does a trademark registration last in India?**
+Ten years, and it can be renewed every ten years.
+
+**Can I use the ® symbol before registration?**
+No. Use ™ while the application is pending. Falsely representing a mark as registered is an offence.
+
+**How long do others have to oppose my trademark?**
+Four months from the date the mark is advertised in the Trade Marks Journal.
+
+## Sources
+
+- [Trade marks: forms and official fees, First Schedule, Trade Marks Rules, 2017 (IP India)](https://ipindia.gov.in/pages/trade-marks/learn/forms-and-official-fees)
+- Trade Marks Act, 1999, Sections 21 (opposition), 25 (duration and renewal) and 107 (falsely representing a mark as registered)
 
 Related guides: [Founders' agreements for startups](/founders-agreement-startups-india) |[Startup and corporate law practice areas](/startup-corporate-law-practice-areas-gurugram) | Written by [Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)
 

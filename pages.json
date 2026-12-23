@@ -115,7 +115,8 @@
       "employment-labour-lawyer-gurgaon",
       "posh-external-member-internal-committee",
       "esop-startups-india-legal-guide"
-    ]
+    ],
+    "faq": true
   },
   "startup-insights": {
     "title": "Startup Insights: Indian Funding & Legal Updates Weekly",
@@ -142,7 +143,8 @@
     "related": [
       "trademark-registration-gurgaon",
       "founders-agreement-startups-india"
-    ]
+    ],
+    "faq": true
   },
   "esop-startups-india-legal-guide": {
     "title": "ESOP Rules for Startups in India: Rule 12, Vesting & Tax",
@@ -154,7 +156,8 @@
       "term-sheet-startups-india",
       "founders-agreement-startups-india",
       "labour-codes-startups-india-guide"
-    ]
+    ],
+    "faq": true
   },
   "dpdp-act-compliance-startups-india": {
     "title": "DPDP Act Compliance Checklist for Startups (2027 Deadline)",
@@ -170,7 +173,8 @@
       "whatsapp-marketing-consent-dpdp-act",
       "dpdp-vendor-contract-data-processor-agreement",
       "data-breach-72-hours-dpdp-act"
-    ]
+    ],
+    "faq": true
   },
   "dpdp-website-checklist-founders": {
     "title": "DPDP Website Checklist for Founders: 12 Checks",
@@ -200,7 +204,8 @@
       "term-sheet-startups-india",
       "esop-startups-india-legal-guide",
       "startup-lawyer-gurgaon-gurugram"
-    ]
+    ],
+    "faq": true
   },
   "term-sheet-startups-india": {
     "title": "Term Sheet for Startups in India: Key Clauses Explained",
@@ -212,7 +217,8 @@
       "founders-agreement-startups-india",
       "esop-startups-india-legal-guide",
       "corporate-lawyer-gurgaon"
-    ]
+    ],
+    "faq": true
   },
   "disclaimer": {
     "title": "Disclaimer | Millennium Chambers, Gurugram",
@@ -240,7 +246,8 @@
       "msme-delayed-payment-lawyer-gurgaon",
       "debt-recovery-lawyer-gurgaon",
       "cheque-bounce-section-138-guide-businesses"
-    ]
+    ],
+    "faq": true
   },
   "reply-to-legal-notice-gurugram": {
     "title": "How to Reply to a Legal Notice: Time Limit & Format",
@@ -280,7 +287,8 @@
       "business-registrations-licences-india",
       "mca-filings-after-company-incorporation-india",
       "employment-labour-lawyer-gurgaon"
-    ]
+    ],
+    "faq": true
   },
   "fssai-registration-licence-2026-turnover-limits": {
     "title": "FSSAI Turnover Limit 2026: ₹1.5 Cr, ₹50 Cr & Which Licence",
@@ -291,7 +299,8 @@
     "related": [
       "business-registrations-licences-india",
       "licences-gurugram-startup-first-90-days"
-    ]
+    ],
+    "faq": true
   },
   "mca-filings-after-company-incorporation-india": {
     "title": "MCA Filings: AOC-4 by 31 Dec 2026, Forms & Due Dates",
@@ -303,7 +312,8 @@
       "company-registration-gurgaon",
       "business-registrations-licences-india",
       "licences-gurugram-startup-first-90-days"
-    ]
+    ],
+    "faq": true
   },
   "hrera-advocate-gurugram": {
     "title": "HRERA Advocate in Gurugram | Refunds, Delayed Possession",
@@ -722,7 +732,8 @@
       "startup-msme-help-desk",
       "licences-gurugram-startup-first-90-days",
       "business-registrations-licences-india"
-    ]
+    ],
+    "faq": true
   },
   "varun-bhutani-articles-media": {
     "title": "Varun Bhutani: Articles, Bar & Bench Column, Interviews",

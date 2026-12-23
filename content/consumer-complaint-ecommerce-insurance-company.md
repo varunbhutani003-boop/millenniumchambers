@@ -2,6 +2,8 @@
 
 ## How to complain against an e-commerce platform or an insurance company, step by step
 
+**In short:** Complain first to the company's grievance officer, who must acknowledge within 48 hours and resolve the complaint within one month. Next, call the National Consumer Helpline on 1915. If that fails, file on e-Jagriti within two years. No fee is payable where you paid up to Rs 5 lakh.
+
 Complaints about online orders and rejected insurance claims are among the most common consumer disputes in India. Both follow the same order: complain to the company in writing, use the free helplines and ombudsman where they exist, and then file before the consumer commission. This page sets out each step.
 
 Advocate Varun Bhutani of Millennium Chambers, Sector 38, Gurugram, has handled consumer notices and commission matters for consumer brands and service platforms, and also advises consumers. This page is general information.
@@ -64,6 +66,12 @@ No fee is payable where the amount paid for the goods or services is up to Rs 5 
 
 **Should I go to the Insurance Ombudsman or the consumer commission?**
 The Ombudsman is free and usually quicker, and is limited to Rs 50 lakh. The consumer commission can hear larger claims and award compensation and costs. The choice depends on the amount and the facts.
+
+## Sources
+
+- Consumer Protection Act, 2019
+- [Consumer Protection (E-Commerce) Rules, 2020 (Department of Consumer Affairs)](https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf)
+- Insurance Ombudsman Rules, 2017
 
 Related: [consumer court in Gurgaon: how to file](/consumer-court-gurgaon-complaint) | [how to send a legal notice for recovery of money](/send-legal-notice-recovery-of-money-india) | [homebuyer and RWA rights](/homebuyer-rwa-rights-gurugram)
 
