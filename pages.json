@@ -1463,5 +1463,30 @@
       "consumer-complaint-ecommerce-insurance-company",
       "business-registrations-licences-india"
     ]
+  },
+  "law-by-industry/crypto-virtual-digital-assets": {
+    "title": "Crypto and Virtual Digital Asset Law in India",
+    "description": "FIU-IND registration, KYC, 30 per cent tax, 1 per cent TDS, FEMA inquiries and hacks: the law for crypto businesses in India, with its text.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/padlock-keyboard.webp",
+    "image_alt": "A combination padlock and bank cards on a computer keyboard",
+    "related": [
+      "nbfc-fintech-lawyer-gurgaon",
+      "cyber-fraud-complaint-1930-bank-refund",
+      "data-breach-72-hours-dpdp-act",
+      "dpdp-act-compliance-startups-india"
+    ]
+  },
+  "law-by-industry/space-technology": {
+    "title": "Space Technology in India: Law for Founders",
+    "description": "Where Indian space startups get stuck: IN-SPACe authorisation, liability, foreign investment, spectrum, satellite data, export control and GST.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "india-legal-counsel-foreign-companies",
+      "term-sheet-startups-india",
+      "robotics-law-india-robot-makers"
+    ]
   }
 }
