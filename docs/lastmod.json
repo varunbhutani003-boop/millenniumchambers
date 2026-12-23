@@ -121,11 +121,15 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "96b7313b0eef"
+  "hash": "351fa97e96f2"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
   "hash": "99016ff7ae9d"
+ },
+ "law-by-industry/alcoholic-beverages": {
+  "date": "2026-12-23",
+  "hash": "68eae4fd6c58"
  },
  "law-by-industry/artificial-intelligence-products": {
   "date": "2026-12-23",
