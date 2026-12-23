@@ -73,3 +73,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Ride-hailing and mobility aggregators](/law-by-industry/ride-hailing-mobility-aggregators)** (updated 24 December 2026). A ride-hailing app needs a State licence under section 93 of the Motor Vehicles Act, 1988, a claim to be only software has already been rejected by one transport office, and each vehicle needs its own permit under section 66.
 
 - **[Consumer electronics and hardware](/law-by-industry/consumer-electronics-hardware)** (updated 24 December 2026). Goods are seized or held at the port when the BIS registration does not match the model or factory, under section 17 of the Bureau of Indian Standards Act, 2016.
+
+- **[Pharmaceutical manufacturing](/law-by-industry/pharmaceutical-manufacturing)** (updated 24 December 2026). A failed drug sample can bring a stopped product and prosecution under section 27 of the Drugs and Cosmetics Act, 1940, and small units have had to meet the revised Schedule M since 1 January 2026.

@@ -1353,5 +1353,16 @@
       "dpdp-act-compliance-startups-india",
       "trademark-registration-startups-india"
     ]
+  },
+  "law-by-industry/pharmaceutical-manufacturing": {
+    "title": "Pharmaceutical Manufacturing Law in India",
+    "description": "Failed samples, Schedule M, price demands, sudden bans and brand-owner liability for medicine makers in India, with the exact law behind each.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "business-registrations-licences-india",
+      "trademark-registration-startups-india",
+      "msme-delayed-payment-recovery-msmed-act"
+    ]
   }
 }
