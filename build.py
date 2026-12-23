@@ -264,7 +264,21 @@ def column_schema():
                       {"@type": "Legislation", "name": "Digital Personal Data Protection Rules, 2025"}],
             "datePublished": "2026-12-21", "inLanguage": "en-IN",
             "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
-            "publisher": {"@type": "Organization", "name": "Bar and Bench", "url": "https://www.barandbench.com"}}
+            "publisher": {"@type": "Organization", "name": "Bar and Bench", "url": "https://www.barandbench.com"},
+            "subjectOf": [{"@type": "WebPage", "url": u, "name": n, "publisher": {"@type": "Organization", "name": pub}}
+                          for pub, n, u in COLUMN_COVERAGE]}
+
+# Other publications that republished, summarised or listed the column (checked live on 24 December 2026).
+_AI_NEWS = "https://www.{}ainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9"
+COLUMN_COVERAGE = [
+    ("DPDP News", "DPDP News daily digest, 22 December 2026", "https://www.dpdpnews.in/digest/2026-12-22"),
+    ("Telugu AI News", BNB_TITLE, _AI_NEWS.format("telugu")),
+    ("Kerala AI News", BNB_TITLE, _AI_NEWS.format("kerala")),
+    ("Tamil AI News", BNB_TITLE, _AI_NEWS.format("tamil")),
+    ("Kannada AI News", BNB_TITLE, _AI_NEWS.format("kannada")),
+    ("HackerNews24", BNB_TITLE, "https://www.hackernews24.com/story/20284"),
+    ("AmicusOne", "AmicusOne summary of the column on Instagram", "https://www.instagram.com/p/DhN1rLdj9gG/"),
+]
 
 COLUMN_PAGES = {"varun-bhutani-articles-media", "varun-bhutani-advocate-gurugram", "dpdp-act-compliance-startups-india", "dpdp-website-checklist-founders", "dpdp-lawyer-gurugram", "does-dpdp-act-apply-small-business-d2c"}
 
@@ -926,7 +940,8 @@ def build_extras(pages, titles):
              "- Works with clients in: Gurugram, New Delhi, Noida and across India, and with foreign companies and law firms on Indian matters",
              "- Practice: startup and corporate law, commercial contracts, DPDP Act and privacy, Labour Codes, debt recovery and cheque bounce, NBFC and fintech, trademarks, FSSAI, consumer disputes, HRERA and commercial leasing",
              "- Languages of this website: English, with some pages in Hindi",
-             f"- Published work: [{BNB_TITLE}]({BNB_COLUMN}), Bar & Bench, 21 December 2026"]
+             f"- Published work: [{BNB_TITLE}]({BNB_COLUMN}), Bar & Bench, 21 December 2026",
+             "- The column has also been carried by: " + ", ".join(f"[{pub}]({u})" for pub, _, u in COLUMN_COVERAGE)]
     policies = ("disclaimer", "privacy-policy", "terms-of-use")
     def group(s, m):
         if s in policies: return "Optional"

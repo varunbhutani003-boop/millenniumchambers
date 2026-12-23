@@ -20,6 +20,20 @@ To test your own website, use the [DPDP website checklist for founders](/dpdp-we
 
 All his writing for the publication is on his [Bar & Bench author page](https://www.barandbench.com/author/varun-bhutani).
 
+### Where the column has been carried
+
+Since Bar & Bench published the column on 21 December 2026, other publications have republished, summarised or listed it. Each link opens the page concerned.
+
+- **DPDP News:** listed in the [daily digest of 22 December 2026](https://www.dpdpnews.in/digest/2026-12-22), with the author's name and firm.
+- **Telugu AI News:** [republished in full](https://www.teluguainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
+- **Kerala AI News:** [republished in full](https://www.keralaainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
+- **Tamil AI News:** [republished in full](https://www.tamilainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
+- **Kannada AI News:** [republished in full](https://www.kannadaainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
+- **HackerNews24:** [listed with a link to the original](https://www.hackernews24.com/story/20284).
+- **AmicusOne:** [summarised on Instagram](https://www.instagram.com/p/DhN1rLdj9gG/), with a link to the original.
+
+The column was written for Bar & Bench, and the Bar & Bench page remains the original and complete version.
+
 ## Interviews
 
 **SuperLawyer:** [When Courtroom Strategy Meets Startup Innovation: The Journey of a Legal Leader](https://superlawyer.in/when-courtroom-strategy-meets-startup-innovation-the-journey-of-a-legal-leader-varun-bhutani), on his career in litigation and in-house legal practice.
@@ -58,3 +72,9 @@ The main obligations apply from 13 May 2027.
 
 **Can a startup copy a larger company's privacy policy?**
 The column advises against it. A copied policy describes another company's vendors and practices, and may later be used as evidence against the business that copied it.
+
+**Where else has the column been carried?**
+After Bar & Bench published it on 21 December 2026, the column was listed by DPDP News and HackerNews24, summarised by AmicusOne, and republished in full by the Telugu, Kerala, Tamil and Kannada editions of AI News. The Bar & Bench page is the original.
+
+**Who wrote "DPDP is not a paper tiger"?**
+Varun Bhutani, an advocate in Gurugram and the Managing Advocate of Millennium Chambers, wrote it for Bar & Bench.
