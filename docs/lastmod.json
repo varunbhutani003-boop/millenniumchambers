@@ -121,11 +121,15 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "5338c6849811"
+  "hash": "178f685b5fc1"
  },
  "law-by-industry/digital-lending-nbfcs": {
   "date": "2026-12-23",
   "hash": "4f162334fb45"
+ },
+ "law-by-industry/ecommerce-sellers-marketplaces": {
+  "date": "2026-12-23",
+  "hash": "4e6f665d71da"
  },
  "law-by-industry/home-services-gig-work-platforms": {
   "date": "2026-12-23",
