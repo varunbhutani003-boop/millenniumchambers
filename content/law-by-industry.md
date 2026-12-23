@@ -57,3 +57,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Agritech and food processing](/law-by-industry/agritech-food-processing)** (updated 24 December 2026). Unlisted farm inputs, failed seed, unlicensed buying and stopped exports cost founders most, under the Fertiliser Control Order, 1985 and section 7 of the Essential Commodities Act, 1955.
 
 - **[Global capability centres and IT services](/law-by-industry/global-capability-centres-it-services)** (updated 24 December 2026). Payments for staff seconded from headquarters are in dispute before the Supreme Court, and job cuts must follow section 70 of the Industrial Relations Code, 2020 even for well-paid technical staff.
+
+- **[Auto components and contract manufacturing](/law-by-industry/auto-components-contract-manufacturing)** (updated 24 December 2026). Late payment and shop-floor injuries cost parts makers most, under section 15 of the MSMED Act, 2006 and section 103 of the Occupational Safety, Health and Working Conditions Code, 2020.

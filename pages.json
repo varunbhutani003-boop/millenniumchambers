@@ -1245,5 +1245,19 @@
       "india-legal-counsel-foreign-companies",
       "posh-external-member-internal-committee"
     ]
+  },
+  "law-by-industry/auto-components-contract-manufacturing": {
+    "title": "Auto Component Manufacturing Law in India for Founders",
+    "description": "Late payments, press injuries, contract labour, quality control orders, tooling tax and recalls for Indian auto component makers, with the law behind each.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/industrial-robot-arms.webp",
+    "image_alt": "Orange industrial robot arms on a factory production line",
+    "related": [
+      "msme-delayed-payment-recovery-msmed-act",
+      "labour-codes-startups-india-guide",
+      "contract-drafting-lawyer-gurgaon",
+      "robotics-law-india-robot-makers"
+    ]
   }
 }
