@@ -1364,5 +1364,17 @@
       "trademark-registration-startups-india",
       "msme-delayed-payment-recovery-msmed-act"
     ]
+  },
+  "law-by-industry/recycling-waste-management-epr": {
+    "title": "Recycling, Waste Management and EPR Law in India",
+    "description": "EPR certificate audits, registration, GST on scrap, port hold-ups and unpaid municipal bills for Indian recyclers and waste firms, with the law behind each.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "msme-delayed-payment-recovery-msmed-act",
+      "business-registrations-licences-india",
+      "labour-codes-startups-india-guide",
+      "contract-drafting-lawyer-gurgaon"
+    ]
   }
 }
