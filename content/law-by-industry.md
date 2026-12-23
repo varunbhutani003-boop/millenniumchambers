@@ -51,3 +51,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Creators, influencers and digital media](/law-by-industry/creators-influencers-digital-media)** (updated 24 December 2026). Undisclosed or misleading paid posts can draw a penalty of up to Rs 10 lakh on the endorser under section 21 of the Consumer Protection Act, 2019, and late payments, copyright strikes and unexplained account blocks are the other recurring problems.
 
 - **[Solar and renewable energy](/law-by-industry/solar-renewable-energy)** (updated 24 December 2026). Net metering and open access projects commissioned after 31 December 2026 must use approved solar cells, and late financing papers can cost a project its connectivity under Regulation 11B of the CERC network access regulations.
+
+- **[Healthtech and telemedicine](/law-by-industry/healthtech-telemedicine)** (updated 24 December 2026). Fees tied to each patient, rushed prescriptions and unlicensed health software put doctors and founders at risk under the NMC guidelines of October 2026 and section 27 of the Drugs and Cosmetics Act, 1940.

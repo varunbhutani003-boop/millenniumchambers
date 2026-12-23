@@ -1207,5 +1207,17 @@
       "labour-codes-startups-india-guide",
       "consumer-complaint-ecommerce-insurance-company"
     ]
+  },
+  "law-by-industry/healthtech-telemedicine": {
+    "title": "Healthtech and Telemedicine Law in India for Founders",
+    "description": "Where telemedicine and health app founders in India get stuck: doctor payments, prescriptions, software licences, health data, and the law on each.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "law-by-industry/online-pharmacies",
+      "law-by-industry/medical-devices-diagnostics",
+      "data-breach-72-hours-dpdp-act",
+      "dpdp-vendor-contract-data-processor-agreement"
+    ]
   }
 }
