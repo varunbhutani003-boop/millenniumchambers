@@ -9,7 +9,7 @@
     "image_tag": "As featured on ET LegalWorld"
   },
   "startup-lawyer-gurgaon-gurugram": {
-    "title": "Startup Lawyer in Gurgaon (Gurugram) | Advocate Varun Bhutani",
+    "title": "Startup Lawyer in Gurgaon (Gurugram) | Varun Bhutani",
     "description": "Startup legal work in Gurugram: incorporation, founders' agreements, ESOPs, fundraising documents, contracts and compliance, from an advocate in Sector 38.",
     "type": "page",
     "faq": true,
@@ -121,7 +121,7 @@
   },
   "startup-legal-guides-india": {
     "title": "Startup Legal Guides India: DPDP, Funding, Licences",
-    "description": "Plain-English legal guides for Indian startups and founders, grouped by topic: funding, DPDP Act, registrations and licences, employment, recovery and complaints.",
+    "description": "Plain-English legal guides for Indian startups, by topic: funding, DPDP Act, registrations and licences, employment, recovery and complaints.",
     "type": "page",
     "nav": "Guides for founders",
     "image": "/assets/img/founders-meeting.webp",
@@ -380,7 +380,7 @@
     ]
   },
   "non-compete-clause-india-section-27-startups": {
-    "title": "Is a Non-Compete Valid in India After Resignation? Section 27",
+    "title": "Is a Non-Compete Valid in India After Resignation? S. 27",
     "description": "Under Section 27 of the Contract Act, a non-compete after employment ends is generally void in India. What startups can enforce instead.",
     "type": "article",
     "faq": true,
@@ -643,7 +643,7 @@
     "date": "2026-11-10"
   },
   "startup-insights/2026-11-08": {
-    "title": "GST E-Invoicing on Reverse Charge, Jan 2027 | Startup Insights",
+    "title": "GST E-Invoicing on Reverse Charge, 2027 | Startup Insights",
     "description": "From 1 January 2027, GST e-invoicing covers reverse-charge self-invoices and imports of services. SEBI to review the Innovators Growth Platform.",
     "type": "article",
     "date": "2026-11-08"
@@ -699,7 +699,7 @@
     ]
   },
   "consumer-complaint-ecommerce-insurance-company": {
-    "title": "Consumer Complaint Against Online Seller or Insurance Company",
+    "title": "Consumer Complaint: Online Seller or Insurance Company",
     "description": "How to complain against an e-commerce platform or insurer: the grievance officer, helpline 1915, the Insurance Ombudsman and the consumer commission.",
     "type": "article",
     "faq": true,
@@ -726,7 +726,7 @@
     ]
   },
   "startup-insights/2026-12-21": {
-    "title": "Credit Guarantee Scheme Revised; RBI on AI | Startup Insights",
+    "title": "Credit Guarantee Scheme Revised, RBI on AI: Startup Insights",
     "description": "DPIIT's revised Credit Guarantee Scheme for Startups keeps the ₹20 Cr cap; RBI issues AI guidance for lenders and fintechs; two weeks of funding rounds.",
     "type": "article",
     "date": "2026-12-21"

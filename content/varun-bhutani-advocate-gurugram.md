@@ -146,7 +146,7 @@ He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A.
 
 - LawTribe: [Varun Bhutani, Millennium Chambers](https://lawtribe.com/community/varunbhutani)
 
-- F6S: [Varun Bhutani](https://www.f6s.com/member/varun-bhutani) and [Millennium Chambers](https://www.f6s.com/company/millennium-chambers)
+- F6S: [Varun Bhutani](https://www.f6s.com/varun-bhutani) and [Millennium Chambers](https://www.f6s.com/millennium-chambers)
 
 - Sessionize speaker profile: [sessionize.com/varunbhutani](https://sessionize.com/varunbhutani)
 
