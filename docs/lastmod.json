@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "427329ea5b9e"
+  "hash": "51a1141b903c"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -266,6 +266,10 @@
  "law-by-industry/staffing-recruitment-hr-technology": {
   "date": "2026-12-23",
   "hash": "c637693b0874"
+ },
+ "law-by-industry/telecom-internet-iot": {
+  "date": "2026-12-23",
+  "hash": "23a7ee6fc359"
  },
  "law-by-industry/textiles-apparel-fashion-brands": {
   "date": "2026-12-23",
