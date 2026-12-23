@@ -1005,5 +1005,17 @@
       "business-registrations-licences-india",
       "trademark-registration-startups-india"
     ]
+  },
+  "law-by-industry/electric-vehicles-batteries-ev-fleets": {
+    "title": "EV, Battery and EV Fleet Law in India for Founders",
+    "description": "Subsidy clawback, recall, battery take-back, fleet licences and gig worker duties for Indian EV, battery and fleet founders, with the law behind each.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "labour-codes-startups-india-guide",
+      "business-registrations-licences-india",
+      "consumer-complaint-ecommerce-insurance-company",
+      "dpdp-act-compliance-startups-india"
+    ]
   }
 }

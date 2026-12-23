@@ -23,3 +23,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[SaaS and software exporters](/law-by-industry/saas-software-exporters)** (updated 24 December 2026). Export money must be declared to the bank each month and brought home within nine months under the RBI's Export and Import Regulations, 2026, while GST refunds turn on the definition of export of services in the IGST Act, 2017.
 
 - **[E-commerce sellers and marketplaces](/law-by-industry/ecommerce-sellers-marketplaces)** (updated 24 December 2026). Online sellers and platforms face new display, price-cut and dark-pattern audit duties from 1 January 2027 under the amended Consumer Protection (E-Commerce) Rules, 2020, alongside BIS, Legal Metrology and GST registration rules.
+
+- **[Electric vehicles, batteries and EV fleets](/law-by-industry/electric-vehicles-batteries-ev-fleets)** (updated 24 December 2026). A subsidy claim that fails the localisation test is refundable with compound interest under the PM E-DRIVE guidelines, and a battery defect can bring a recall order under section 110A of the Motor Vehicles Act, 1988.
