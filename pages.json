@@ -1259,5 +1259,19 @@
       "contract-drafting-lawyer-gurgaon",
       "robotics-law-india-robot-makers"
     ]
+  },
+  "law-by-industry/staffing-recruitment-hr-technology": {
+    "title": "Staffing and Recruitment Law in India for Founders",
+    "description": "Contractor licences, core activity limits, wage and provident fund liability, GST and candidate data: the law Indian staffing founders run into, with sources.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/papers-and-pen.webp",
+    "image_alt": "Printed forms and a pen on a wooden desk",
+    "related": [
+      "labour-codes-startups-india-guide",
+      "dpdp-act-employee-data-hr",
+      "msme-delayed-payment-recovery-msmed-act",
+      "dpdp-vendor-contract-data-processor-agreement"
+    ]
   }
 }
