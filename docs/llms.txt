@@ -102,6 +102,7 @@
 - [Law by Industry](https://www.millenniumchambers.in/law-by-industry/): One page per industry on the problems founders face in India, the law behind each with the text of the section, what must be in place and what is changing.
 - [Nutraceuticals and Health Supplements in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/nutraceuticals-health-supplements/): Where supplement brands in India face notices, seizures and licence suspension, and the FSS Act sections and regulations behind each problem.
 - [Packaged Food, Beverages and Cloud Kitchens in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/packaged-food-beverages-cloud-kitchens/): Where packaged food, beverage and cloud kitchen founders in India get stuck, with the FSSAI, labelling, claims and packaging law behind each problem.
+- [Payments and Fintech in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/payments-fintech/): RBI authorisation, merchant KYC, frozen accounts, UPI charges and data rules for payment companies in India, with the text of the law.
 
 ## Startup Insights (dated issues)
 

@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "b3851de153b9"
+  "hash": "620c4a94bccb"
  },
  "law-by-industry/nutraceuticals-health-supplements": {
   "date": "2026-12-23",
@@ -129,7 +129,11 @@
  },
  "law-by-industry/packaged-food-beverages-cloud-kitchens": {
   "date": "2026-12-23",
-  "hash": "d2ca0ac7c256"
+  "hash": "6c8b1ef24cc5"
+ },
+ "law-by-industry/payments-fintech": {
+  "date": "2026-12-23",
+  "hash": "cde8deb3b1c9"
  },
  "law-in-the-news": {
   "date": "2026-12-23",
