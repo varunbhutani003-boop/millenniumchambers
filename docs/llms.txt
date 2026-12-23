@@ -103,6 +103,10 @@
 - [Nutraceuticals and Health Supplements in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/nutraceuticals-health-supplements/): Where supplement brands in India face notices, seizures and licence suspension, and the FSS Act sections and regulations behind each problem.
 - [Packaged Food, Beverages and Cloud Kitchens in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/packaged-food-beverages-cloud-kitchens/): Where packaged food, beverage and cloud kitchen founders in India get stuck, with the FSSAI, labelling, claims and packaging law behind each problem.
 - [Payments and Fintech in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/payments-fintech/): RBI authorisation, merchant KYC, frozen accounts, UPI charges and data rules for payment companies in India, with the text of the law.
+- [Digital Lending and NBFCs in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/digital-lending-nbfcs/): Where lending startups and NBFCs get stuck in India: RBI registration, fintech tie-ups, fund flow, app data, recovery conduct and the Rs 10 crore capital rule.
+- [Logistics, courier and last-mile delivery in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/logistics-courier-last-mile-delivery/): Gig worker levies, carrier liability, e-way bill detention and other legal problems Indian logistics and delivery founders face, with the law.
+- [Home Services and Gig-Work Platforms in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/home-services-gig-work-platforms/): What the Social Security Code, State gig worker Acts, GST and consumer rules require of home services and gig-work platforms in India.
+- [SaaS and Software Exporters in India: the law founders run into](https://www.millenniumchambers.in/law-by-industry/saas-software-exporters/): Where Indian SaaS and software exporters get stuck: GST export refunds, RBI export declarations, data protection, CERT-In reporting and code ownership.
 
 ## Startup Insights (dated issues)
 

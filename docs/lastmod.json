@@ -121,7 +121,19 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "620c4a94bccb"
+  "hash": "5338c6849811"
+ },
+ "law-by-industry/digital-lending-nbfcs": {
+  "date": "2026-12-23",
+  "hash": "4f162334fb45"
+ },
+ "law-by-industry/home-services-gig-work-platforms": {
+  "date": "2026-12-23",
+  "hash": "c6850110ef72"
+ },
+ "law-by-industry/logistics-courier-last-mile-delivery": {
+  "date": "2026-12-23",
+  "hash": "8e1522ba8895"
  },
  "law-by-industry/nutraceuticals-health-supplements": {
   "date": "2026-12-23",
@@ -134,6 +146,10 @@
  "law-by-industry/payments-fintech": {
   "date": "2026-12-23",
   "hash": "cde8deb3b1c9"
+ },
+ "law-by-industry/saas-software-exporters": {
+  "date": "2026-12-23",
+  "hash": "2a2efb903da5"
  },
  "law-in-the-news": {
   "date": "2026-12-23",
