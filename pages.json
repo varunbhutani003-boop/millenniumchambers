@@ -1073,5 +1073,19 @@
       "dpdp-act-compliance-startups-india",
       "dpdp-vendor-contract-data-processor-agreement"
     ]
+  },
+  "law-by-industry/edtech-coaching": {
+    "title": "Edtech and Coaching Law in India for Founders",
+    "description": "Topper ads, fee refunds, dark patterns, State registration and children's data rules for edtech and coaching in India, with the text of the law.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/laptop-and-papers.webp",
+    "image_alt": "A laptop and papers on a desk",
+    "related": [
+      "dpdp-act-compliance-startups-india",
+      "whatsapp-marketing-consent-dpdp-act",
+      "non-compete-clause-india-section-27-startups",
+      "consumer-complaint-ecommerce-insurance-company"
+    ]
   }
 }

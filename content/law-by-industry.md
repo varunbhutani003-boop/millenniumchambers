@@ -33,3 +33,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Textiles, apparel and fashion brands](/law-by-industry/textiles-apparel-fashion-brands)** (updated 24 December 2026). Incomplete labels, copied designs and late-paying buyers are the first problems to check, under section 36 of the Legal Metrology Act, 2009, section 15 of the Copyright Act, 1957 and section 15 of the MSMED Act, 2006.
 
 - **[Artificial intelligence products](/law-by-industry/artificial-intelligence-products)** (updated 24 December 2026). AI companies must block and label realistic generated content under rule 3(3) of the IT Rules, 2021, while the right to train on copyright works under section 52 of the Copyright Act, 1957 is still under appeal.
+
+- **[Edtech and coaching](/law-by-industry/edtech-coaching)** (updated 24 December 2026). Result advertisements and fee refunds bring most of the penalties, under the Consumer Protection Act, 2019, and section 9 of the DPDP Act will require parental consent for users under 18 from 13 May 2027.
