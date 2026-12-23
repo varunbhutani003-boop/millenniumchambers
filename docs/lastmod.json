@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "04149b4bb750"
+  "hash": "4f6a71f901ec"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -223,9 +223,17 @@
   "date": "2026-12-23",
   "hash": "27f853d2695e"
  },
+ "law-by-industry/staffing-recruitment-hr-technology": {
+  "date": "2026-12-23",
+  "hash": "c637693b0874"
+ },
  "law-by-industry/textiles-apparel-fashion-brands": {
   "date": "2026-12-23",
   "hash": "ef8262710dd1"
+ },
+ "law-by-industry/travel-hotels-homestays": {
+  "date": "2026-12-23",
+  "hash": "495461957d0d"
  },
  "law-in-the-news": {
   "date": "2026-12-23",
