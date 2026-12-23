@@ -1167,5 +1167,19 @@
       "contract-drafting-lawyer-gurgaon",
       "dpdp-act-compliance-startups-india"
     ]
+  },
+  "law-by-industry/medical-tourism-foreign-patients": {
+    "title": "Medical Tourism Law in India: Hospitals and Facilitators",
+    "description": "Law for hospitals and facilitators serving foreign patients in India: 24-hour reporting, referral fees, transplants, advertising, prices, visas and data.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/papers-and-pen.webp",
+    "image_alt": "Papers and a pen on a desk",
+    "related": [
+      "india-legal-counsel-foreign-companies",
+      "dpdp-vendor-contract-data-processor-agreement",
+      "data-breach-72-hours-dpdp-act",
+      "consumer-court-gurgaon-complaint"
+    ]
   }
 }
