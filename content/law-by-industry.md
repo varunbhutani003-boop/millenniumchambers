@@ -69,3 +69,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Drones](/law-by-industry/drones)** (updated 24 December 2026). Finished drones and kits are barred from import under a 2022 foreign trade notification, and rules 6 and 14 of the Drone Rules, 2021 stop any drone from operating without a matching type certificate and a registration number.
 
 - **[Wealth management and investment advice](/law-by-industry/wealth-management-investment-advice)** (updated 24 December 2026). Advice sold without SEBI registration, or a registration lost over an unpaid renewal fee, can end a wealth business under section 12 of the SEBI Act, 1992 and the Investment Advisers Regulations, 2013.
+
+- **[Ride-hailing and mobility aggregators](/law-by-industry/ride-hailing-mobility-aggregators)** (updated 24 December 2026). A ride-hailing app needs a State licence under section 93 of the Motor Vehicles Act, 1988, a claim to be only software has already been rejected by one transport office, and each vehicle needs its own permit under section 66.

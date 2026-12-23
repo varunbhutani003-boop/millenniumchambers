@@ -1325,5 +1325,19 @@
       "dpdp-vendor-contract-data-processor-agreement",
       "term-sheet-startups-india"
     ]
+  },
+  "law-by-industry/ride-hailing-mobility-aggregators": {
+    "title": "Ride-Hailing and Bike Taxi Law in India for Founders",
+    "description": "State licences, permits, fare caps, tipping prompts and GST on the subscription model: the law Indian ride-hailing founders run into, with the text.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/gurgaon-city.webp",
+    "image_alt": "Traffic on a highway beside office towers in Gurugram",
+    "related": [
+      "labour-codes-startups-india-guide",
+      "consumer-complaint-ecommerce-insurance-company",
+      "dpdp-act-compliance-startups-india",
+      "business-registrations-licences-india"
+    ]
   }
 }

@@ -76,7 +76,7 @@ Paying the compensation does not close the matter. The shortfall is carried forw
 
 > Provided further that every aggregator shall comply with the provisions of the Information Technology Act, 2000 and the rules and regulations made thereunder.
 
-Section 193(2) sets the penalty:
+Section 193(2), as inserted by section 77 of the Motor Vehicles (Amendment) Act, 2019, sets the penalty. The Gazette notification bringing this sub-section into force could not be confirmed for this page, so its commencement should be checked before relying on it:
 
 > (2) Whoever engages himself as an aggregator in contravention of the provisions of section 93 or of any rules made thereunder shall be punishable with fine up to one lakh rupees but shall not be less than twenty-five thousand rupees.
 
