@@ -1035,5 +1035,17 @@
       "dpdp-act-compliance-startups-india",
       "consumer-complaint-ecommerce-insurance-company"
     ]
+  },
+  "law-by-industry/beauty-personal-care-cosmetics": {
+    "title": "Cosmetics and Beauty Brand Law in India for Founders",
+    "description": "Where beauty brands in India lose stock, listings and money, and the licence, label, claims and import rules behind each problem.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "trademark-registration-startups-india",
+      "does-dpdp-act-apply-small-business-d2c",
+      "whatsapp-marketing-consent-dpdp-act",
+      "business-registrations-licences-india"
+    ]
   }
 }
