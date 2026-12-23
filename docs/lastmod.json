@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "020e912a75ac"
+  "hash": "68bc404c8766"
  },
  "law-by-industry/beauty-personal-care-cosmetics": {
   "date": "2026-12-23",
@@ -166,6 +166,10 @@
  "law-by-industry/saas-software-exporters": {
   "date": "2026-12-23",
   "hash": "2a2efb903da5"
+ },
+ "law-by-industry/textiles-apparel-fashion-brands": {
+  "date": "2026-12-23",
+  "hash": "86fe07875e6e"
  },
  "law-in-the-news": {
   "date": "2026-12-23",
