@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "51a1141b903c"
+  "hash": "c96f8431262a"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -155,6 +155,10 @@
   "date": "2026-12-23",
   "hash": "13c8ab8a8dcb"
  },
+ "law-by-industry/crypto-virtual-digital-assets": {
+  "date": "2026-12-23",
+  "hash": "0750bb776488"
+ },
  "law-by-industry/digital-lending-nbfcs": {
   "date": "2026-12-23",
   "hash": "4f162334fb45"
@@ -178,6 +182,10 @@
  "law-by-industry/fitness-wellness-salons": {
   "date": "2026-12-23",
   "hash": "3c6f43fca483"
+ },
+ "law-by-industry/furniture-home-decor": {
+  "date": "2026-12-23",
+  "hash": "ac71776f3495"
  },
  "law-by-industry/global-capability-centres-it-services": {
   "date": "2026-12-23",
@@ -262,6 +270,10 @@
  "law-by-industry/solar-renewable-energy": {
   "date": "2026-12-23",
   "hash": "27f853d2695e"
+ },
+ "law-by-industry/space-technology": {
+  "date": "2026-12-23",
+  "hash": "51b17d812331"
  },
  "law-by-industry/staffing-recruitment-hr-technology": {
   "date": "2026-12-23",
