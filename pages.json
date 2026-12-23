@@ -1062,7 +1062,6 @@
       "does-dpdp-act-apply-small-business-d2c"
     ]
   },
-<<<<<<< Updated upstream
   "law-by-industry/artificial-intelligence-products": {
     "title": "AI Product Law in India: A Guide for Founders",
     "description": "Training data, labels on generated content, personal data, RBI vendor terms and AI claims: the law Indian AI founders run into, with the text.",
@@ -1090,7 +1089,7 @@
       "non-compete-clause-india-section-27-startups",
       "consumer-complaint-ecommerce-insurance-company"
     ]
-=======
+  },
   "textile-law-changes-2026-tsrs-returns": {
     "title": "Textile Law Changes 2026: TSRS Returns, Discounts, Labels",
     "description": "GST-registered textile makers must now file returns with the Textile Commissioner. What else changes: discounts from 1 January 2027, labels, designs, night shifts.",
@@ -1105,6 +1104,5 @@
       "labour-codes-startups-india-guide"
     ],
     "faq": true
->>>>>>> Stashed changes
   }
 }
