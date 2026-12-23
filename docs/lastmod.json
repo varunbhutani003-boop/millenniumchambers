@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "4f6a71f901ec"
+  "hash": "3b4c37d1a2f9"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -150,6 +150,10 @@
  "law-by-industry/digital-lending-nbfcs": {
   "date": "2026-12-23",
   "hash": "4f162334fb45"
+ },
+ "law-by-industry/drones": {
+  "date": "2026-12-23",
+  "hash": "240ead7c065d"
  },
  "law-by-industry/ecommerce-sellers-marketplaces": {
   "date": "2026-12-23",
@@ -214,6 +218,10 @@
  "law-by-industry/real-estate-developers-brokers-proptech": {
   "date": "2026-12-23",
   "hash": "410a2b732802"
+ },
+ "law-by-industry/restaurants-qsr-franchising": {
+  "date": "2026-12-23",
+  "hash": "d50b8f337d5b"
  },
  "law-by-industry/saas-software-exporters": {
   "date": "2026-12-23",
