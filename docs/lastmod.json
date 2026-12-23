@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "ee5fd6bbec66"
+  "hash": "f36d2fdca145"
  },
  "law-by-industry/artificial-intelligence-products": {
   "date": "2026-12-23",
@@ -202,6 +202,10 @@
  "law-by-industry/saas-software-exporters": {
   "date": "2026-12-23",
   "hash": "2a2efb903da5"
+ },
+ "law-by-industry/solar-renewable-energy": {
+  "date": "2026-12-23",
+  "hash": "27f853d2695e"
  },
  "law-by-industry/textiles-apparel-fashion-brands": {
   "date": "2026-12-23",
