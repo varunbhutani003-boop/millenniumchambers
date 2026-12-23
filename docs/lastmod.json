@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "94c1c14bdc89"
+  "hash": "96b7313b0eef"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -226,6 +226,10 @@
  "law-by-industry/real-estate-developers-brokers-proptech": {
   "date": "2026-12-23",
   "hash": "410a2b732802"
+ },
+ "law-by-industry/recycling-waste-management-epr": {
+  "date": "2026-12-23",
+  "hash": "ff7fa8b52b01"
  },
  "law-by-industry/restaurants-qsr-franchising": {
   "date": "2026-12-23",
