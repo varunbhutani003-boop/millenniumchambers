@@ -25,3 +25,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[E-commerce sellers and marketplaces](/law-by-industry/ecommerce-sellers-marketplaces)** (updated 24 December 2026). Online sellers and platforms face new display, price-cut and dark-pattern audit duties from 1 January 2027 under the amended Consumer Protection (E-Commerce) Rules, 2020, alongside BIS, Legal Metrology and GST registration rules.
 
 - **[Electric vehicles, batteries and EV fleets](/law-by-industry/electric-vehicles-batteries-ev-fleets)** (updated 24 December 2026). A subsidy claim that fails the localisation test is refundable with compound interest under the PM E-DRIVE guidelines, and a battery defect can bring a recall order under section 110A of the Motor Vehicles Act, 1988.
+
+- **[Quick commerce and dark stores](/law-by-industry/quick-commerce-dark-stores)** (updated 24 December 2026). Each dark store needs its own food licence under section 31 of the Food Safety and Standards Act, 2006 and can be suspended on its own, while the app must meet the amended e-commerce rules from 1 January 2027.

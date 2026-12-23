@@ -1017,5 +1017,17 @@
       "consumer-complaint-ecommerce-insurance-company",
       "dpdp-act-compliance-startups-india"
     ]
+  },
+  "law-by-industry/quick-commerce-dark-stores": {
+    "title": "Quick Commerce and Dark Stores in India: The Law",
+    "description": "Food licences for dark stores, price and dark pattern rules from 1 January 2027, rider welfare duties and FDI limits for quick commerce in India.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "fssai-registration-licence-2026-turnover-limits",
+      "labour-codes-startups-india-guide",
+      "dpdp-act-compliance-startups-india",
+      "consumer-complaint-ecommerce-insurance-company"
+    ]
   }
 }
