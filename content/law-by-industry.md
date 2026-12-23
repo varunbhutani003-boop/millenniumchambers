@@ -71,3 +71,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Wealth management and investment advice](/law-by-industry/wealth-management-investment-advice)** (updated 24 December 2026). Advice sold without SEBI registration, or a registration lost over an unpaid renewal fee, can end a wealth business under section 12 of the SEBI Act, 1992 and the Investment Advisers Regulations, 2013.
 
 - **[Ride-hailing and mobility aggregators](/law-by-industry/ride-hailing-mobility-aggregators)** (updated 24 December 2026). A ride-hailing app needs a State licence under section 93 of the Motor Vehicles Act, 1988, a claim to be only software has already been rejected by one transport office, and each vehicle needs its own permit under section 66.
+
+- **[Consumer electronics and hardware](/law-by-industry/consumer-electronics-hardware)** (updated 24 December 2026). Goods are seized or held at the port when the BIS registration does not match the model or factory, under section 17 of the Bureau of Indian Standards Act, 2016.

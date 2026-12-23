@@ -1339,5 +1339,19 @@
       "dpdp-act-compliance-startups-india",
       "business-registrations-licences-india"
     ]
+  },
+  "law-by-industry/consumer-electronics-hardware": {
+    "title": "Consumer Electronics Law in India: BIS, Imports, E-Waste",
+    "description": "What electronics brands, importers and makers face in India: BIS registration, port checks, e-waste targets, radio approval and IMEI rules, with the law quoted.",
+    "type": "article",
+    "date": "2026-12-24",
+    "image": "/assets/img/laptop-and-papers.webp",
+    "image_alt": "Laptop keyboard beside printed papers on a wooden table",
+    "related": [
+      "robotics-law-india-robot-makers",
+      "msme-delayed-payment-recovery-msmed-act",
+      "dpdp-act-compliance-startups-india",
+      "trademark-registration-startups-india"
+    ]
   }
 }
