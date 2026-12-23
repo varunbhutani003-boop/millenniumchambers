@@ -1047,5 +1047,17 @@
       "whatsapp-marketing-consent-dpdp-act",
       "business-registrations-licences-india"
     ]
+  },
+  "law-by-industry/textiles-apparel-fashion-brands": {
+    "title": "Textile and Fashion Brand Law in India for Founders",
+    "description": "Garment labels, copied designs, late-paying buyers, handloom and organic claims, and labour duties: the Indian law behind each problem for fashion brands.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "msme-delayed-payment-recovery-msmed-act",
+      "trademark-registration-startups-india",
+      "labour-codes-startups-india-guide",
+      "does-dpdp-act-apply-small-business-d2c"
+    ]
   }
 }
