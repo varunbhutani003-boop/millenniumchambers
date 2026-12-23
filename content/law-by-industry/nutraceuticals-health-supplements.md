@@ -76,7 +76,7 @@ On the licence and the factory, section 31(1) of the Food Safety and Standards A
 
 > (1) No person shall commence or carry on any food business except under a licence.
 
-Section 63 used to carry imprisonment of up to six months and a fine of up to five lakh rupees. The Schedule to the Jan Vishwas (Amendment of Provisions) Act, 2023 replaced those words with:
+Section 63 used to carry imprisonment of up to six months and a fine of up to five lakh rupees. The Schedule to the Jan Vishwas (Amendment of Provisions) Act, 2023 replaced those words (quoted here from the amending Act and not from a consolidated official print, so the two should be read together) with:
 
 > "liable to penalty which may extend to ten lakh rupees"
 
@@ -129,6 +129,8 @@ Claims that were routine are now notices. "100% Natural", "No Added Sugar" and s
 
 The regulator itself may change. An inter-ministerial committee recommended in 2024 that products making disease risk reduction claims move to the drug regulator. On 19 April 2026 a Gujarat-based organisation wrote to the Union Health Minister asking for that, for WHO-GMP standards and for price control. No decision has been reported.
 
+Sellers of sports supplements have a new law to watch. On 23 December 2026 the Rajya Sabha passed the National Anti-Doping (Amendment) Bill, 2026, which was reported as completing its passage through Parliament. It proposes prison terms for trafficking or selling prohibited substances in connection with doping in sport. The President's assent and a commencement date had not been confirmed on 24 December 2026.
+
 ### What the industry is asking for
 
 HADSA put four requests to FSSAI after a meeting in mid-November 2026: let businesses continue under the 2022 regulations until final regulations are gazetted; use the 2022 text as the base for any new draft; protect licences granted under either the 2016 or the 2022 regulations from penal action; and give enough transition time for any new regulations.
@@ -147,6 +149,7 @@ Reasons with claim notices. Regulation 10 prohibits disease claims in general wo
 
 ### Sources
 
+- [PRS Legislative Research, National Anti-Doping (Amendment) Bill, 2026](https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026)
 - [Food Safety and Standards Act, 2006](https://fssai.gov.in/upload/uploadfiles/files/FOOD-ACT.pdf) (FSSAI copy; sections 22, 23, 24, 27, 28, 31, 51, 52, 53, 56, 59)
 - [Jan Vishwas (Amendment of Provisions) Act, 2023, Schedule, serial no. 35](https://www.csir.res.in/sites/default/files/2023-12/Jan-Vishwas-Act-2023.pdf) and [notification S.O. 4834(E) dated 7 November 2023](https://egazette.gov.in/WriteReadData/2023/249951.pdf)
 - [Press Information Bureau, Ministry of Health and Family Welfare, 26 June 2026, on the Jan Vishwas Act, 2026 changes](https://pib.gov.in/PressReleasePage.aspx?PRID=2278118)
