@@ -1287,5 +1287,17 @@
       "dpdp-website-checklist-founders",
       "consumer-complaint-ecommerce-insurance-company"
     ]
+  },
+  "law-by-industry/restaurants-qsr-franchising": {
+    "title": "Restaurants, QSR Chains and Franchising in India: The Law",
+    "description": "Franchise agreements, brand use after exit, service charge, music licences, blocked GST credit and menu rules for restaurant founders in India.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "non-compete-clause-india-section-27-startups",
+      "trademark-registration-startups-india",
+      "fssai-registration-licence-2026-turnover-limits",
+      "labour-codes-startups-india-guide"
+    ]
   }
 }

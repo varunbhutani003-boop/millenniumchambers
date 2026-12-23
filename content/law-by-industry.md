@@ -63,3 +63,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Staffing, recruitment and HR technology](/law-by-industry/staffing-recruitment-hr-technology)** (updated 24 December 2026). A staffing company with fifty or more contract workers needs a licence and security deposit, and must pay wages on time even when the client has not paid, under sections 45, 47 and 55 of the Occupational Safety, Health and Working Conditions Code, 2020.
 
 - **[Travel, hotels and homestays](/law-by-industry/travel-hotels-homestays)** (updated 24 December 2026). Hotels and homestays that miss the 24-hour report on a foreign guest, or let more rooms than they registered, risk action under the Immigration and Foreigners Act, 2025 and State tourism and fire laws.
+
+- **[Restaurants, QSR chains and franchising](/law-by-industry/restaurants-qsr-franchising)** (updated 24 December 2026). India has no franchise law, so an oral or loosely written franchise is decided under section 27 of the Indian Contract Act, 1872 and sections 2, 29 and 48 of the Trade Marks Act, 1999.
