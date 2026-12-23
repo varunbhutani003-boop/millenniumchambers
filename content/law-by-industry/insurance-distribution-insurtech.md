@@ -111,7 +111,7 @@ United Kingdom. The Financial Conduct Authority published the final report of it
 
 Hong Kong. A practice note of the Insurance Authority took effect on 1 January 2026 for participating policies. No more than 70 per cent of total commission may be paid in the first policy year. The rest is spread evenly over at least five years, or the premium payment term if shorter.
 
-European Union. Negotiators agreed the Retail Investment Strategy on 18 December 2025. It changes the tests for commission on insurance-based investment products and leaves member states free to restrict it. A Commission letter published in August 2026 expected final votes in the last quarter of 2026 and application from about July 2029. We could not confirm that the final votes have taken place.
+European Union. Negotiators agreed the Retail Investment Strategy on 18 December 2025, including new tests for commission on insurance-based investment products. On 12 November 2026 the European Parliament rejected the main directive by 300 votes to 286. The procedure stays open and the existing rules continue, so guides that describe the new tests as settled law are ahead of events.
 
 For an Indian company selling software or distribution services abroad, the practical point is evidence. Each of these regulators expects the seller to show what it was paid and why.
 
@@ -164,6 +164,7 @@ ThePrint reported on 27 November 2026 that insurers want a longer phase-in for e
 - [Summary of the July 2026 intermediary changes](https://trilegal.com/knowledge-repository/update/irdai-intermediary-reforms-from-periodic-renewals-to-continuous-supervision/) and [summary of the September 2026 consultation paper](https://www.cyrilshroff.com/wp-content/uploads/2026/10/Client-Alert-IRDAIs-Proposed-Distribution-Reforms-Restrictions-and-Reset.pdf)
 - [FCA Pure Protection Market Study, final report, September 2026](https://www.fca.org.uk/publication/market-studies/ms24-1-5-final-report.pdf)
 - [Hong Kong practice note on commission, summary, August 2025](https://www.dlapiper.com/en-hk/insights/publications/2025/08/hong-kong-insurance-authority-issues-practice-note)
+- [Matheson, European Parliament vote on the Retail Investment Strategy](https://www.matheson.com/insights/retail-investment-strategy-omnibus-directive-rejected-by-european-parliament/)
 - [European Commission letter to ESMA on the Retail Investment Strategy, August 2026](https://www.esma.europa.eu/sites/default/files/2026-08/Call_for_advice_on_RIS_to_ESMA.pdf) and [note on the final text, June 2026](https://financialregulation.linklaters.com/post/102n31i/eu-retail-investment-strategy-whats-in-the-final-rules)
 - [IBAI on the proposals, 30 September 2026](https://businesstoday.in/personal-finance/story/irdai-insurance-reforms-ibai-warns-commission-caps-could-hurt-policyholders-jobs-and-growth-558725-2026-09-30) (Business Today); [IBAI and the extended deadline, October 2026](https://inc42.com/buzz/insurance-brokers-oppose-irdai-reforms-project-70-revenue-loss/) (Inc42)
 - [Requests by insurers and brokers, 27 November 2026](https://theprint.in/economy/exclusive-insurers-brokers-seek-changes-to-irdais-proposed-overhaul-of-distribution-framework/3110426/) (ThePrint)
