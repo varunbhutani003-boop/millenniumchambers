@@ -121,7 +121,7 @@
  },
  "law-by-industry": {
   "date": "2026-12-23",
-  "hash": "351fa97e96f2"
+  "hash": "c0c9585bc168"
  },
  "law-by-industry/agritech-food-processing": {
   "date": "2026-12-23",
@@ -149,7 +149,7 @@
  },
  "law-by-industry/consumer-electronics-hardware": {
   "date": "2026-12-23",
-  "hash": "1e1552fd1dfb"
+  "hash": "8fd042d1db88"
  },
  "law-by-industry/creators-influencers-digital-media": {
   "date": "2026-12-23",
@@ -198,6 +198,10 @@
  "law-by-industry/medical-tourism-foreign-patients": {
   "date": "2026-12-23",
   "hash": "a5226dcc8b7d"
+ },
+ "law-by-industry/merchandise-exporters-importers": {
+  "date": "2026-12-23",
+  "hash": "1ca26d692a8a"
  },
  "law-by-industry/nutraceuticals-health-supplements": {
   "date": "2026-12-23",
