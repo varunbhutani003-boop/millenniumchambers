@@ -83,3 +83,5 @@ The pages are general information as on the date shown on each and are not legal
 - **[Merchandise exporters and importers](/law-by-industry/merchandise-exporters-importers)** (updated 24 December 2026). Export money not received within nine months and imports held for want of a BIS certificate are the first problems to check, under section 8 of FEMA, 1999 and section 111(d) of the Customs Act, 1962.
 
 - **[Toys and children's products](/law-by-industry/toys-childrens-products)** (updated 24 December 2026). Toys sold without a valid BIS licence are seized from shops, ports and online listings under the Bureau of Indian Standards Act, 2016 and the Toys (Quality Control) Order, 2020.
+
+- **[Fitness, wellness and salons](/law-by-industry/fitness-wellness-salons)** (updated 24 December 2026). Refund disputes on prepaid memberships and packages are the most common trouble, and the Consumer Protection Act, 2019 lets a commission strike down an unfair contract term.

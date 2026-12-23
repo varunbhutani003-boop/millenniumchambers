@@ -1414,5 +1414,17 @@
       "business-registrations-licences-india",
       "dpdp-act-compliance-startups-india"
     ]
+  },
+  "law-by-industry/fitness-wellness-salons": {
+    "title": "Gym, Spa and Salon Law in India for Founders",
+    "description": "Where gyms, spas and salons in India lose money or a licence: refunds, injury claims, injections, spa rules, women's safety, supplements and GST.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "posh-external-member-internal-committee",
+      "labour-codes-startups-india-guide",
+      "does-dpdp-act-apply-small-business-d2c",
+      "fssai-registration-licence-2026-turnover-limits"
+    ]
   }
 }
