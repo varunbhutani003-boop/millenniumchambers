@@ -1390,5 +1390,17 @@
       "msme-delayed-payment-recovery-msmed-act",
       "business-registrations-licences-india"
     ]
+  },
+  "law-by-industry/merchandise-exporters-importers": {
+    "title": "Export and Import Law in India for Founders",
+    "description": "Late export payments, BIS certificates, FTA duty claims, IEC lapses and GST refunds: the Indian law behind each problem for exporters and importers.",
+    "type": "article",
+    "date": "2026-12-24",
+    "related": [
+      "business-registrations-licences-india",
+      "msme-delayed-payment-recovery-msmed-act",
+      "textile-law-changes-2026-tsrs-returns",
+      "india-legal-counsel-foreign-companies"
+    ]
   }
 }
