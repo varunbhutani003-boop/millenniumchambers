@@ -119,6 +119,18 @@
   "date": "2026-12-23",
   "hash": "19621f721e24"
  },
+ "law-by-industry": {
+  "date": "2026-12-23",
+  "hash": "b3851de153b9"
+ },
+ "law-by-industry/nutraceuticals-health-supplements": {
+  "date": "2026-12-23",
+  "hash": "38b4e1d63c6c"
+ },
+ "law-by-industry/packaged-food-beverages-cloud-kitchens": {
+  "date": "2026-12-23",
+  "hash": "d2ca0ac7c256"
+ },
  "law-in-the-news": {
   "date": "2026-12-23",
   "hash": "1aedba79cf50"
