@@ -10,7 +10,9 @@ This page sets out what we take on, and what the law asks of the committee and o
 
 An employer can hand over one item below or all of them, for a single office or for several plants and branches.
 
-- POSH policy written to fit the company's own service rules or standing orders.
+- A compliance audit and gap analysis: the policy, committee orders, notices, training records and annual reports are checked against the Act and Rules, and the employer gets a written list of what is missing and how to correct it.
+
+- POSH policy written, or an existing one reviewed, to fit the company's own service rules or standing orders.
 
 - The written order constituting the Internal Committee at each office or unit, and fresh orders when a member leaves.
 
@@ -32,7 +34,64 @@ An employer can hand over one item below or all of them, for a single office or 
 
 - Registration of the committee on the SHe-Box portal where the district administration asks for it.
 
+- Replies to a show-cause notice or an inspection query from the district authorities.
+
+- Continuing advice through the year, so that committee terms, vacancies, training and the annual report are attended to when they fall due.
+
+This work is taken up for startups, MSMEs, larger companies, educational institutions and healthcare establishments.
+
 The team includes a woman trainer, so sessions and committee support can be taken by a man, a woman or both. Sessions are in English or Hindi, in person across Gurugram, Delhi, Noida, Faridabad and Manesar, or online for other locations. To discuss your organisation's requirement, call or WhatsApp +91 9217648824.
+
+### Inspections and show-cause notices in 2026
+
+States have begun checking POSH compliance on site. In Maharashtra, the Women and Child Development Department issued a circular on 14 May 2026 authorising inspections of government, semi-government and private establishments against a set checklist, and the inspections began in June 2026. The figures reported from that drive are:
+
+| Reported position | Number |
+|---|---|
+| Establishments inspected | 6,875 |
+| Show-cause notices issued | 672 |
+| Of these, government establishments | 294 |
+| Of these, private establishments | 378 |
+
+One private establishment in Nashik has been fined ₹50,000, according to the minister's statement to the state legislature reported in December 2026.
+
+The checklist covers the policy and its circulation, the committee and its composition, complaint channels including SHe-Box, training, the conduct and timing of inquiries, confidentiality and the annual report. The circular applies in Maharashtra, so a company with an office or branch there should have these papers ready at that location. The power to order inspections is in section 25 of the central Act and is open to the appropriate Government for any workplace, including those in Haryana, Delhi and Uttar Pradesh.
+
+Sources: [The Times of India](https://timesofindia.indiatimes.com/city/pune/672-establishments-across-maharashtra-served-show-cause-notices-for-posh-act-violations/articleshow/136932325.cms), [The People's Board](https://www.thepeoplesboard.com/news/maharashtra-serves-posh-notices-to-672-workplaces/), [Rooms of Work](https://roomsofwork.substack.com/p/posh-compliance-has-entered-the-inspection) and [AZB & Partners on the circular](https://www.azbpartners.com/bank/maharashtra-government-authorizes-posh-compliance-inspections-across-establishments/).
+
+### What non-compliance can cost an employer
+
+A first conviction carries a fine of up to ₹50,000. A second conviction for the same offence can bring twice the punishment, and the cancellation or non-renewal of the licence or registration the business runs on. A committee that is not validly constituted also puts its own inquiry reports at risk of being set aside, and the matter affects how far employees trust the process.
+
+**Section 25, Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013: Power to call for information and inspection of records**
+
+> (1) The appropriate Government, on being satisfied that it is necessary in the public interest or in the interest of women employees at a workplace to do so, by order in writing,—
+>
+> (a) call upon any employer or District Officer to furnish in writing such information relating to sexual harassment as it may require;
+>
+> (b) authorise any officer to make inspection of the records and workplace in relation to sexual harassment, who shall submit a report of such inspection to it within such period as may be specified in the order.
+>
+> (2) Every employer and District Officer shall produce on demand before the officer making the inspection all information, records and other documents in his custody having a bearing on the subject matter of such inspection.
+
+**Section 26 of the same Act: Penalty for non-compliance with provisions of Act**
+
+> (1) Where the employer fails to—
+>
+> (a) constitute an Internal Committee under sub-section (1) of section 4;
+>
+> (b) take action under sections 13, 14 and 22; and
+>
+> (c) contravenes or attempts to contravene or abets contravention of other provisions of this Act or any rules made thereunder,
+>
+> he shall be punishable with fine which may extend to fifty thousand rupees.
+>
+> (2) If any employer, after having been previously convicted of an offence punishable under this Act subsequently commits and is convicted of the same offence, he shall be liable to—
+>
+> (i) twice the punishment, which might have been imposed on a first conviction, subject to the punishment being maximum provided for the same offence:
+>
+> Provided that in case a higher punishment is prescribed under any other law for the time being in force, for the offence for which the accused is being prosecuted, the court shall take due cognizance of the same while awarding the punishment;
+>
+> (ii) cancellation, of his licence or withdrawal, or non-renewal, or approval, or cancellation of the registration, as the case may be, by the Government or local authority required for carrying on his business or activity.
 
 ### How the Internal Committee must be made up
 
@@ -94,9 +153,10 @@ Sessions are taken in English or Hindi, in person in Gurugram, Delhi, Noida, Far
 
 - A POSH policy copied from a template that does not match the company's own service rules.
 
-Failure to constitute the committee, or to comply with the Act, carries a fine of up to ₹50,000, and a repeat contravention can mean twice the penalty and cancellation of a business licence or registration.
-
 ### Common questions
+
+**What does a POSH compliance audit check?**
+It checks the POSH policy, the order constituting the Internal Committee at each office, the notices displayed, training records, the handling of past complaints, the annual reports and any SHe-Box registration, and lists what has to be corrected.
 
 **Can the external member of a POSH Internal Committee be a man?**
 Yes. Section 4 of the Act does not require the external member to be a woman. The Presiding Officer must be a woman at a senior level, and at least half of the committee's members must be women, so a male external member is valid as long as the rest of the committee meets those two conditions.
