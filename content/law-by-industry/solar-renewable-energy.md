@@ -1,4 +1,4 @@
-# Solar and renewable energy in India: the law founders run into
+# Solar Law in India: ALMM Cells, Grid Access, Curtailment
 
 ## Law by Industry, Solar and renewable energy, updated 24 December 2026
 

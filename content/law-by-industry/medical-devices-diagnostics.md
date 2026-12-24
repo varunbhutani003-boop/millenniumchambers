@@ -1,4 +1,4 @@
-# Medical Devices and Diagnostics in India: the law founders run into
+# Medical Device Licence in India: Import, Labels and Price
 
 ## Law by Industry, Medical devices and diagnostics, updated 24 December 2026
 

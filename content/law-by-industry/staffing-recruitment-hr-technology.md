@@ -1,4 +1,4 @@
-# Staffing, Recruitment and HR Technology in India: the law founders run into
+# Contract Labour Licence and Staffing Agency Law in India
 
 ## Law by Industry, Staffing, recruitment and HR technology, updated 24 December 2026
 

@@ -1,4 +1,4 @@
-# Export and Import Law in India: what founders run into
+# Export Import Law in India: Payment Limit, IEC, BIS, FTA
 
 ## Law by Industry, Merchandise exporters and importers, updated 24 December 2026
 

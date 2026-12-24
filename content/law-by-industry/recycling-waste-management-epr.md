@@ -1,4 +1,4 @@
-# Recycling, waste management and EPR in India: the law founders run into
+# EPR Registration and Recycling Law in India
 
 ## Law by Industry, Recycling, waste management and EPR, updated 24 December 2026
 

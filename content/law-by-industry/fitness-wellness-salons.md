@@ -1,4 +1,4 @@
-# Gyms, Spas and Salons in India: the law founders run into
+# Gym Membership Refund, Spa and Salon Law in India
 
 ## Law by Industry, Fitness, wellness and salons, updated 24 December 2026
 

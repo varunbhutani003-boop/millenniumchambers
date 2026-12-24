@@ -1,10 +1,10 @@
-# Ride-Hailing and Mobility Aggregators in India: the law founders run into
+# Are Bike Taxis Legal in India? Ride-Hailing App Law
 
 ## Law by Industry, Ride-hailing and mobility aggregators, updated 24 December 2026
 
 A ride-hailing app can be licensed in one State, suspended in the next and taxed differently from a rival that shows the rider the same screen. In the last five weeks the Supreme Court has allowed bike taxis to continue in Karnataka, that State has told operators that white-plate motorcycles cannot be used for them, and the transport office in Ahmedabad has suspended one large platform's licence for 60 days. This page covers apps that connect passengers with cabs, autos and bike taxis.
 
-**In short:** An app that connects passengers with drivers needs a State licence under section 93 of the Motor Vehicles Act, 1988, and calling the product software may not remove that need. Each vehicle needs its own permit, the State can fix fares and the driver's share, and a prompt asking for a tip before the ride has already led to penalties of Rs 10 lakh.
+**In short:** An app that connects passengers with drivers needs a State licence under section 93 of the Motor Vehicles Act, 1988, and calling the product software may not remove that need. Each vehicle needs its own permit, the State can fix fares and the driver's share, and a prompt asking for a tip before the ride has already led to penalties of Rs 10 lakh. Whether bike taxis are allowed depends on the State: the Supreme Court let them continue in Karnataka on 20 November 2026, while Maharashtra cancelled provisional licences in March 2026.
 
 ### Where founders get stuck
 

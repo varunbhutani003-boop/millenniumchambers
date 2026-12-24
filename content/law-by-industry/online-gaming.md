@@ -1,4 +1,4 @@
-# Online Gaming in India: the law founders run into
+# Online Gaming Act 2025: The Ban, E-Sports and GST in India
 
 ## Law by Industry, Online gaming, updated 24 December 2026
 

@@ -61,7 +61,10 @@
     "related": [
       "debt-recovery-lawyer-gurgaon",
       "dpdp-lawyer-gurugram",
-      "cheque-bounce-lawyer-gurgaon"
+      "cheque-bounce-lawyer-gurgaon",
+      "law-by-industry/digital-lending-nbfcs",
+      "law-by-industry/payments-fintech",
+      "law-by-industry/wealth-management-investment-advice"
     ]
   },
   "legal-retainer-outside-counsel-startups": {
@@ -102,7 +105,10 @@
       "company-registration-gurgaon",
       "legal-retainer-outside-counsel-startups",
       "fractional-general-counsel-gurugram",
-      "physical-ai-robot-training-data-india-law"
+      "physical-ai-robot-training-data-india-law",
+      "law-by-industry/global-capability-centres-it-services",
+      "law-by-industry/saas-software-exporters",
+      "law-by-industry/medical-tourism-foreign-patients"
     ]
   },
   "labour-codes-startups-india-guide": {
@@ -115,7 +121,10 @@
     "related": [
       "employment-labour-lawyer-gurgaon",
       "posh-external-member-internal-committee",
-      "esop-startups-india-legal-guide"
+      "esop-startups-india-legal-guide",
+      "law-by-industry/home-services-gig-work-platforms",
+      "law-by-industry/staffing-recruitment-hr-technology",
+      "law-by-industry/logistics-courier-last-mile-delivery"
     ],
     "faq": true
   },
@@ -151,7 +160,10 @@
     "image_alt": "Hand-drawn brand and layout sketches",
     "related": [
       "trademark-registration-gurgaon",
-      "founders-agreement-startups-india"
+      "founders-agreement-startups-india",
+      "law-by-industry/beauty-personal-care-cosmetics",
+      "law-by-industry/textiles-apparel-fashion-brands",
+      "law-by-industry/restaurants-qsr-franchising"
     ],
     "faq": true
   },
@@ -181,7 +193,10 @@
       "does-dpdp-act-apply-small-business-d2c",
       "whatsapp-marketing-consent-dpdp-act",
       "dpdp-vendor-contract-data-processor-agreement",
-      "data-breach-72-hours-dpdp-act"
+      "data-breach-72-hours-dpdp-act",
+      "law-by-industry/healthtech-telemedicine",
+      "law-by-industry/ecommerce-sellers-marketplaces",
+      "law-by-industry/artificial-intelligence-products"
     ],
     "faq": true
   },
@@ -225,7 +240,9 @@
     "related": [
       "founders-agreement-startups-india",
       "esop-startups-india-legal-guide",
-      "corporate-lawyer-gurgaon"
+      "corporate-lawyer-gurgaon",
+      "law-by-industry/space-technology",
+      "law-by-industry/semiconductors-deep-technology"
     ],
     "faq": true
   },
@@ -254,7 +271,10 @@
     "related": [
       "msme-delayed-payment-lawyer-gurgaon",
       "debt-recovery-lawyer-gurgaon",
-      "cheque-bounce-section-138-guide-businesses"
+      "cheque-bounce-section-138-guide-businesses",
+      "law-by-industry/auto-components-contract-manufacturing",
+      "law-by-industry/textiles-apparel-fashion-brands",
+      "law-by-industry/creators-influencers-digital-media"
     ],
     "faq": true
   },
@@ -283,7 +303,10 @@
     "related": [
       "licences-gurugram-startup-first-90-days",
       "fssai-registration-licence-2026-turnover-limits",
-      "company-registration-gurgaon"
+      "company-registration-gurgaon",
+      "law-by-industry/merchandise-exporters-importers",
+      "law-by-industry/jewellery",
+      "law-by-industry/pet-care"
     ]
   },
   "licences-gurugram-startup-first-90-days": {
@@ -295,7 +318,9 @@
     "related": [
       "business-registrations-licences-india",
       "mca-filings-after-company-incorporation-india",
-      "employment-labour-lawyer-gurgaon"
+      "employment-labour-lawyer-gurgaon",
+      "law-by-industry/co-working-flexible-office-operators",
+      "law-by-industry/fitness-wellness-salons"
     ],
     "faq": true
   },
@@ -307,7 +332,11 @@
     "image_alt": "A spice stall in a Delhi market",
     "related": [
       "business-registrations-licences-india",
-      "licences-gurugram-startup-first-90-days"
+      "licences-gurugram-startup-first-90-days",
+      "law-by-industry/packaged-food-beverages-cloud-kitchens",
+      "law-by-industry/restaurants-qsr-franchising",
+      "law-by-industry/nutraceuticals-health-supplements",
+      "law-by-industry/quick-commerce-dark-stores"
     ],
     "faq": true
   },
@@ -334,7 +363,8 @@
     "related": [
       "homebuyer-rwa-rights-gurugram",
       "consumer-court-gurgaon-complaint",
-      "reply-to-legal-notice-gurugram"
+      "reply-to-legal-notice-gurugram",
+      "law-by-industry/real-estate-developers-brokers-proptech"
     ],
     "alt_lang": "rera-shikayat-vakil-gurugram"
   },
@@ -389,7 +419,9 @@
     "related": [
       "employment-labour-lawyer-gurgaon",
       "founders-agreement-startups-india",
-      "contract-drafting-lawyer-gurgaon"
+      "contract-drafting-lawyer-gurgaon",
+      "law-by-industry/restaurants-qsr-franchising",
+      "law-by-industry/edtech-coaching"
     ]
   },
   "homebuyer-rwa-rights-gurugram": {
@@ -401,7 +433,8 @@
     "image_alt": "Gurugram towers at night",
     "related": [
       "hrera-advocate-gurugram",
-      "consumer-court-gurgaon-complaint"
+      "consumer-court-gurgaon-complaint",
+      "law-by-industry/real-estate-developers-brokers-proptech"
     ]
   },
   "posh-external-member-internal-committee": {
@@ -413,7 +446,9 @@
     "image_alt": "A workplace training session",
     "related": [
       "employment-labour-lawyer-gurgaon",
-      "labour-codes-startups-india-guide"
+      "labour-codes-startups-india-guide",
+      "law-by-industry/fitness-wellness-salons",
+      "law-by-industry/private-schools-colleges-skilling"
     ]
   },
   "company-registration-gurgaon": {
@@ -452,7 +487,9 @@
     "related": [
       "labour-codes-startups-india-guide",
       "posh-external-member-internal-committee",
-      "non-compete-clause-india-section-27-startups"
+      "non-compete-clause-india-section-27-startups",
+      "law-by-industry/staffing-recruitment-hr-technology",
+      "law-by-industry/auto-components-contract-manufacturing"
     ]
   },
   "contract-drafting-lawyer-gurgaon": {
@@ -465,7 +502,9 @@
     "related": [
       "legal-retainer-outside-counsel-startups",
       "non-compete-clause-india-section-27-startups",
-      "dpdp-lawyer-gurugram"
+      "dpdp-lawyer-gurugram",
+      "law-by-industry/restaurants-qsr-franchising",
+      "law-by-industry/co-working-flexible-office-operators"
     ]
   },
   "consumer-court-gurgaon-complaint": {
@@ -609,7 +648,9 @@
       "textile-law-changes-2026-tsrs-returns",
       "varun-bhutani-advocate-gurugram",
       "business-registrations-licences-india",
-      "startup-msme-help-desk"
+      "startup-msme-help-desk",
+      "law-by-industry/textiles-apparel-fashion-brands",
+      "law-by-industry/beauty-personal-care-cosmetics"
     ]
   },
   "startup-insights/2026-12-08": {
@@ -709,7 +750,10 @@
       "consumer-court-gurgaon-complaint",
       "send-legal-notice-recovery-of-money-india",
       "homebuyer-rwa-rights-gurugram",
-      "startup-insights/2026-12-22"
+      "startup-insights/2026-12-22",
+      "law-by-industry/ecommerce-sellers-marketplaces",
+      "law-by-industry/travel-hotels-homestays",
+      "law-by-industry/fitness-wellness-salons"
     ]
   },
   "cyber-fraud-complaint-1930-bank-refund": {
@@ -722,7 +766,9 @@
     "related": [
       "consumer-court-gurgaon-complaint",
       "dpdp-act-compliance-startups-india",
-      "consumer-complaint-ecommerce-insurance-company"
+      "consumer-complaint-ecommerce-insurance-company",
+      "law-by-industry/payments-fintech",
+      "law-by-industry/crypto-virtual-digital-assets"
     ]
   },
   "startup-insights/2026-12-21": {
@@ -773,7 +819,9 @@
       "dpdp-act-compliance-startups-india",
       "dpdp-website-checklist-founders",
       "dpdp-lawyer-gurugram",
-      "startup-insights/2026-12-22"
+      "startup-insights/2026-12-22",
+      "law-by-industry/beauty-personal-care-cosmetics",
+      "law-by-industry/ecommerce-sellers-marketplaces"
     ]
   },
   "whatsapp-marketing-consent-dpdp-act": {
@@ -788,7 +836,9 @@
     "related": [
       "dpdp-act-compliance-startups-india",
       "dpdp-website-checklist-founders",
-      "dpdp-lawyer-gurugram"
+      "dpdp-lawyer-gurugram",
+      "law-by-industry/insurance-distribution-insurtech",
+      "law-by-industry/real-estate-developers-brokers-proptech"
     ]
   },
   "dpdp-vendor-contract-data-processor-agreement": {
@@ -820,7 +870,9 @@
       "dpdp-vendor-contract-data-processor-agreement",
       "employment-labour-lawyer-gurgaon",
       "dpdp-lawyer-gurugram",
-      "physical-ai-robot-training-data-india-law"
+      "physical-ai-robot-training-data-india-law",
+      "law-by-industry/staffing-recruitment-hr-technology",
+      "law-by-industry/global-capability-centres-it-services"
     ]
   },
   "data-breach-72-hours-dpdp-act": {
@@ -835,7 +887,9 @@
     "related": [
       "dpdp-act-compliance-startups-india",
       "dpdp-website-checklist-founders",
-      "dpdp-lawyer-gurugram"
+      "dpdp-lawyer-gurugram",
+      "law-by-industry/telecom-internet-iot",
+      "law-by-industry/online-pharmacies"
     ]
   },
   "startup-insights/2026-12-22": {
@@ -858,7 +912,8 @@
       "dpdp-act-employee-data-hr",
       "dpdp-vendor-contract-data-processor-agreement",
       "india-legal-counsel-foreign-companies",
-      "dpdp-lawyer-gurugram"
+      "dpdp-lawyer-gurugram",
+      "law-by-industry/artificial-intelligence-products"
     ]
   },
   "robotics-law-india-robot-makers": {
@@ -874,7 +929,10 @@
       "physical-ai-robot-training-data-india-law",
       "dpdp-vendor-contract-data-processor-agreement",
       "india-legal-counsel-foreign-companies",
-      "labour-codes-startups-india-guide"
+      "labour-codes-startups-india-guide",
+      "law-by-industry/drones",
+      "law-by-industry/artificial-intelligence-products",
+      "law-by-industry/semiconductors-deep-technology"
     ]
   },
   "law-in-the-news": {
@@ -904,7 +962,7 @@
     "image_alt": "Law books on a shelf"
   },
   "law-by-industry/nutraceuticals-health-supplements": {
-    "title": "Nutraceuticals and Supplements Law in India for Founders",
+    "title": "Nutraceutical and Supplement Law in India: FSSAI Rules",
     "description": "Where supplement brands in India face notices, seizures and licence suspension, and the FSS Act sections and regulations behind each problem.",
     "type": "article",
     "date": "2026-12-24",
@@ -912,11 +970,14 @@
       "fssai-registration-licence-2026-turnover-limits",
       "business-registrations-licences-india",
       "does-dpdp-act-apply-small-business-d2c",
-      "whatsapp-marketing-consent-dpdp-act"
+      "whatsapp-marketing-consent-dpdp-act",
+      "law-by-industry/alcoholic-beverages",
+      "law-by-industry/agritech-food-processing",
+      "law-by-industry/packaged-food-beverages-cloud-kitchens"
     ]
   },
   "law-by-industry/packaged-food-beverages-cloud-kitchens": {
-    "title": "Packaged Food and Cloud Kitchens: The Law Founders Face",
+    "title": "FSSAI Rules for Packaged Food and Cloud Kitchens in India",
     "description": "Where packaged food, beverage and cloud kitchen founders in India get stuck, with the FSSAI, labelling, claims and packaging law behind each problem.",
     "type": "article",
     "date": "2026-12-24",
@@ -924,11 +985,14 @@
       "fssai-registration-licence-2026-turnover-limits",
       "business-registrations-licences-india",
       "does-dpdp-act-apply-small-business-d2c",
-      "labour-codes-startups-india-guide"
+      "labour-codes-startups-india-guide",
+      "law-by-industry/restaurants-qsr-franchising",
+      "law-by-industry/nutraceuticals-health-supplements",
+      "law-by-industry/alcoholic-beverages"
     ]
   },
   "law-by-industry/payments-fintech": {
-    "title": "Payments and Fintech Law in India for Founders",
+    "title": "Payment Aggregator Rules in India: RBI, KYC, UPI Charges",
     "description": "RBI authorisation, merchant KYC, frozen accounts, UPI charges and data rules for payment companies in India, with the text of the law.",
     "type": "article",
     "date": "2026-12-24",
@@ -938,11 +1002,14 @@
       "nbfc-fintech-lawyer-gurgaon",
       "cyber-fraud-complaint-1930-bank-refund",
       "dpdp-act-compliance-startups-india",
-      "data-breach-72-hours-dpdp-act"
+      "data-breach-72-hours-dpdp-act",
+      "law-by-industry/digital-lending-nbfcs",
+      "law-by-industry/crypto-virtual-digital-assets",
+      "law-by-industry/wealth-management-investment-advice"
     ]
   },
   "law-by-industry/digital-lending-nbfcs": {
-    "title": "Digital Lending and NBFC Law in India: A Founder's Guide",
+    "title": "RBI Digital Lending Rules: NBFCs, Fintechs and Loan Apps",
     "description": "Where lending startups and NBFCs get stuck in India: RBI registration, fintech tie-ups, fund flow, app data, recovery conduct and the Rs 10 crore capital rule.",
     "type": "article",
     "date": "2026-12-24",
@@ -952,11 +1019,14 @@
       "nbfc-fintech-lawyer-gurgaon",
       "debt-recovery-lawyer-gurgaon",
       "cheque-bounce-section-138-guide-businesses",
-      "dpdp-act-compliance-startups-india"
+      "dpdp-act-compliance-startups-india",
+      "law-by-industry/crypto-virtual-digital-assets",
+      "law-by-industry/wealth-management-investment-advice",
+      "law-by-industry/insurance-distribution-insurtech"
     ]
   },
   "law-by-industry/logistics-courier-last-mile-delivery": {
-    "title": "Logistics and Last-Mile Delivery Law in India for Founders",
+    "title": "Courier and Logistics Law in India: Liability, Riders, GST",
     "description": "Gig worker levies, carrier liability, e-way bill detention and other legal problems Indian logistics and delivery founders face, with the law.",
     "type": "article",
     "date": "2026-12-24",
@@ -964,11 +1034,14 @@
       "labour-codes-startups-india-guide",
       "msme-delayed-payment-recovery-msmed-act",
       "dpdp-vendor-contract-data-processor-agreement",
-      "consumer-complaint-ecommerce-insurance-company"
+      "consumer-complaint-ecommerce-insurance-company",
+      "law-by-industry/home-services-gig-work-platforms",
+      "law-by-industry/ride-hailing-mobility-aggregators",
+      "law-by-industry/ecommerce-sellers-marketplaces"
     ]
   },
   "law-by-industry/home-services-gig-work-platforms": {
-    "title": "Home Services and Gig-Work Platforms: the Law in India",
+    "title": "Gig Worker Law in India: Rules for Home Service Platforms",
     "description": "What the Social Security Code, State gig worker Acts, GST and consumer rules require of home services and gig-work platforms in India.",
     "type": "article",
     "date": "2026-12-24",
@@ -976,11 +1049,14 @@
       "labour-codes-startups-india-guide",
       "consumer-complaint-ecommerce-insurance-company",
       "dpdp-act-compliance-startups-india",
-      "dpdp-vendor-contract-data-processor-agreement"
+      "dpdp-vendor-contract-data-processor-agreement",
+      "law-by-industry/ride-hailing-mobility-aggregators",
+      "law-by-industry/ecommerce-sellers-marketplaces",
+      "law-by-industry/quick-commerce-dark-stores"
     ]
   },
   "law-by-industry/saas-software-exporters": {
-    "title": "SaaS and Software Exporters in India: Law for Founders",
+    "title": "SaaS and Software Export Law in India: GST, RBI, DPDP",
     "description": "Where Indian SaaS and software exporters get stuck: GST export refunds, RBI export declarations, data protection, CERT-In reporting and code ownership.",
     "type": "article",
     "date": "2026-12-24",
@@ -990,7 +1066,10 @@
       "dpdp-vendor-contract-data-processor-agreement",
       "data-breach-72-hours-dpdp-act",
       "india-legal-counsel-foreign-companies",
-      "esop-startups-india-legal-guide"
+      "esop-startups-india-legal-guide",
+      "law-by-industry/global-capability-centres-it-services",
+      "law-by-industry/semiconductors-deep-technology",
+      "law-by-industry/space-technology"
     ]
   },
   "law-in-the-news/us-2026-12-24-tesla-cybercab-self-certification": {
@@ -1000,7 +1079,7 @@
     "date": "2026-12-24"
   },
   "law-by-industry/ecommerce-sellers-marketplaces": {
-    "title": "E-commerce Seller and Marketplace Law in India",
+    "title": "E-commerce Rules 2026 in India: Sellers and Marketplaces",
     "description": "New e-commerce rules from 1 January 2027, BIS marks, label declarations, GST and marketplace terms for online sellers, with the text of the law.",
     "type": "article",
     "date": "2026-12-24",
@@ -1010,11 +1089,14 @@
       "consumer-complaint-ecommerce-insurance-company",
       "does-dpdp-act-apply-small-business-d2c",
       "business-registrations-licences-india",
-      "trademark-registration-startups-india"
+      "trademark-registration-startups-india",
+      "law-by-industry/quick-commerce-dark-stores",
+      "law-by-industry/logistics-courier-last-mile-delivery",
+      "law-by-industry/home-services-gig-work-platforms"
     ]
   },
   "law-by-industry/electric-vehicles-batteries-ev-fleets": {
-    "title": "EV, Battery and EV Fleet Law in India for Founders",
+    "title": "EV and Battery Law in India: Subsidy, Recall and Fleets",
     "description": "Subsidy clawback, recall, battery take-back, fleet licences and gig worker duties for Indian EV, battery and fleet founders, with the law behind each.",
     "type": "article",
     "date": "2026-12-24",
@@ -1022,11 +1104,14 @@
       "labour-codes-startups-india-guide",
       "business-registrations-licences-india",
       "consumer-complaint-ecommerce-insurance-company",
-      "dpdp-act-compliance-startups-india"
+      "dpdp-act-compliance-startups-india",
+      "law-by-industry/auto-components-contract-manufacturing",
+      "law-by-industry/solar-renewable-energy",
+      "law-by-industry/recycling-waste-management-epr"
     ]
   },
   "law-by-industry/quick-commerce-dark-stores": {
-    "title": "Quick Commerce and Dark Stores in India: The Law",
+    "title": "Dark Store Licence and Quick Commerce Law in India",
     "description": "Food licences for dark stores, price and dark pattern rules from 1 January 2027, rider welfare duties and FDI limits for quick commerce in India.",
     "type": "article",
     "date": "2026-12-24",
@@ -1034,11 +1119,14 @@
       "fssai-registration-licence-2026-turnover-limits",
       "labour-codes-startups-india-guide",
       "dpdp-act-compliance-startups-india",
-      "consumer-complaint-ecommerce-insurance-company"
+      "consumer-complaint-ecommerce-insurance-company",
+      "law-by-industry/logistics-courier-last-mile-delivery",
+      "law-by-industry/home-services-gig-work-platforms",
+      "law-by-industry/ride-hailing-mobility-aggregators"
     ]
   },
   "law-by-industry/beauty-personal-care-cosmetics": {
-    "title": "Cosmetics and Beauty Brand Law in India for Founders",
+    "title": "Cosmetic Licence, Label and Claims Law in India",
     "description": "Where beauty brands in India lose stock, listings and money, and the licence, label, claims and import rules behind each problem.",
     "type": "article",
     "date": "2026-12-24",
@@ -1046,11 +1134,14 @@
       "trademark-registration-startups-india",
       "does-dpdp-act-apply-small-business-d2c",
       "whatsapp-marketing-consent-dpdp-act",
-      "business-registrations-licences-india"
+      "business-registrations-licences-india",
+      "law-by-industry/textiles-apparel-fashion-brands",
+      "law-by-industry/jewellery",
+      "law-by-industry/toys-childrens-products"
     ]
   },
   "law-by-industry/textiles-apparel-fashion-brands": {
-    "title": "Textile and Fashion Brand Law in India for Founders",
+    "title": "Garment Label and Design Law in India for Fashion Brands",
     "description": "Garment labels, copied designs, late-paying buyers, handloom and organic claims, and labour duties: the Indian law behind each problem for fashion brands.",
     "type": "article",
     "date": "2026-12-24",
@@ -1059,11 +1150,14 @@
       "msme-delayed-payment-recovery-msmed-act",
       "trademark-registration-startups-india",
       "labour-codes-startups-india-guide",
-      "does-dpdp-act-apply-small-business-d2c"
+      "does-dpdp-act-apply-small-business-d2c",
+      "law-by-industry/jewellery",
+      "law-by-industry/toys-childrens-products",
+      "law-by-industry/furniture-home-decor"
     ]
   },
   "law-by-industry/artificial-intelligence-products": {
-    "title": "AI Product Law in India: A Guide for Founders",
+    "title": "AI Law in India: Labels, Training Data and Privacy Duties",
     "description": "Training data, labels on generated content, personal data, RBI vendor terms and AI claims: the law Indian AI founders run into, with the text.",
     "type": "article",
     "date": "2026-12-24",
@@ -1073,11 +1167,14 @@
       "physical-ai-robot-training-data-india-law",
       "robotics-law-india-robot-makers",
       "dpdp-act-compliance-startups-india",
-      "dpdp-vendor-contract-data-processor-agreement"
+      "dpdp-vendor-contract-data-processor-agreement",
+      "law-by-industry/saas-software-exporters",
+      "law-by-industry/global-capability-centres-it-services",
+      "law-by-industry/semiconductors-deep-technology"
     ]
   },
   "law-by-industry/edtech-coaching": {
-    "title": "Edtech and Coaching Law in India for Founders",
+    "title": "Coaching Centre Registration and Edtech Law in India",
     "description": "Topper ads, fee refunds, dark patterns, State registration and children's data rules for edtech and coaching in India, with the text of the law.",
     "type": "article",
     "date": "2026-12-24",
@@ -1087,7 +1184,10 @@
       "dpdp-act-compliance-startups-india",
       "whatsapp-marketing-consent-dpdp-act",
       "non-compete-clause-india-section-27-startups",
-      "consumer-complaint-ecommerce-insurance-company"
+      "consumer-complaint-ecommerce-insurance-company",
+      "law-by-industry/staffing-recruitment-hr-technology",
+      "law-by-industry/real-estate-developers-brokers-proptech",
+      "law-by-industry/co-working-flexible-office-operators"
     ]
   },
   "textile-law-changes-2026-tsrs-returns": {
@@ -1101,12 +1201,13 @@
       "law-by-industry/textiles-apparel-fashion-brands",
       "weave-women-entrepreneurs-workshop-ims-noida",
       "trademark-registration-startups-india",
-      "labour-codes-startups-india-guide"
+      "labour-codes-startups-india-guide",
+      "law-by-industry/merchandise-exporters-importers"
     ],
     "faq": true
   },
   "law-by-industry/online-gaming": {
-    "title": "Online Gaming Law in India for Founders",
+    "title": "Online Gaming Act 2025: The Ban, E-Sports and GST in India",
     "description": "The 2026 ban on online money games, e-sports registration, GST demands, advertising and children's data in India, with the text of the law.",
     "type": "article",
     "date": "2026-12-24",
@@ -1114,22 +1215,28 @@
       "dpdp-act-compliance-startups-india",
       "dpdp-website-checklist-founders",
       "whatsapp-marketing-consent-dpdp-act",
-      "startup-legal-guides-india"
+      "startup-legal-guides-india",
+      "law-by-industry/creators-influencers-digital-media",
+      "law-by-industry/artificial-intelligence-products",
+      "law-by-industry/saas-software-exporters"
     ]
   },
   "law-by-industry/medical-devices-diagnostics": {
-    "title": "Medical Devices and Diagnostics Law in India",
+    "title": "Medical Device Licence in India: Import, Labels and Price",
     "description": "Licences, labels, price rules, imports and unpaid hospital bills for device and diagnostics founders, with the exact Indian law behind each.",
     "type": "article",
     "date": "2026-12-24",
     "related": [
       "msme-delayed-payment-recovery-msmed-act",
       "business-registrations-licences-india",
-      "dpdp-act-compliance-startups-india"
+      "dpdp-act-compliance-startups-india",
+      "law-by-industry/medical-tourism-foreign-patients",
+      "law-by-industry/fitness-wellness-salons",
+      "law-by-industry/healthtech-telemedicine"
     ]
   },
   "law-by-industry/online-pharmacies": {
-    "title": "Online Pharmacy Law in India for Founders",
+    "title": "Online Pharmacy Licence in India: Law on Home Delivery",
     "description": "Drug licences, prescription checks, home delivery limits and record duties for online pharmacies in India, with the sections and rules behind each.",
     "type": "article",
     "date": "2026-12-24",
@@ -1137,11 +1244,14 @@
       "dpdp-act-compliance-startups-india",
       "business-registrations-licences-india",
       "dpdp-vendor-contract-data-processor-agreement",
-      "data-breach-72-hours-dpdp-act"
+      "data-breach-72-hours-dpdp-act",
+      "law-by-industry/pharmaceutical-manufacturing",
+      "law-by-industry/medical-devices-diagnostics",
+      "law-by-industry/medical-tourism-foreign-patients"
     ]
   },
   "law-by-industry/real-estate-developers-brokers-proptech": {
-    "title": "Real Estate Law in India: Developers, Brokers, Proptech",
+    "title": "RERA Rules for Developers and Agents: India and Haryana",
     "description": "Where developers, brokers and proptech founders get stuck under RERA and HRERA: registration, delay interest, project accounts, advertising and sales calls.",
     "type": "article",
     "date": "2026-12-24",
@@ -1151,11 +1261,14 @@
       "hrera-advocate-gurugram",
       "homebuyer-rwa-rights-gurugram",
       "whatsapp-marketing-consent-dpdp-act",
-      "labour-codes-startups-india-guide"
+      "labour-codes-startups-india-guide",
+      "law-by-industry/co-working-flexible-office-operators",
+      "law-by-industry/travel-hotels-homestays",
+      "law-by-industry/private-schools-colleges-skilling"
     ]
   },
   "law-by-industry/co-working-flexible-office-operators": {
-    "title": "Co-working and Flexible Offices in India: The Law",
+    "title": "Coworking Space GST Registration and Lease Law in India",
     "description": "GST registration at shared addresses, blocked credit on fit-outs, head leases, lock-in dues and fire rules for co-working operators in India.",
     "type": "article",
     "date": "2026-12-24",
@@ -1165,7 +1278,10 @@
       "business-registrations-licences-india",
       "licences-gurugram-startup-first-90-days",
       "contract-drafting-lawyer-gurgaon",
-      "dpdp-act-compliance-startups-india"
+      "dpdp-act-compliance-startups-india",
+      "law-by-industry/travel-hotels-homestays",
+      "law-by-industry/private-schools-colleges-skilling",
+      "law-by-industry/edtech-coaching"
     ]
   },
   "law-by-industry/medical-tourism-foreign-patients": {
@@ -1179,11 +1295,14 @@
       "india-legal-counsel-foreign-companies",
       "dpdp-vendor-contract-data-processor-agreement",
       "data-breach-72-hours-dpdp-act",
-      "consumer-court-gurgaon-complaint"
+      "consumer-court-gurgaon-complaint",
+      "law-by-industry/fitness-wellness-salons",
+      "law-by-industry/healthtech-telemedicine",
+      "law-by-industry/online-pharmacies"
     ]
   },
   "law-by-industry/creators-influencers-digital-media": {
-    "title": "Creator, Influencer and Digital Media Law in India",
+    "title": "Influencer Law in India: Paid Post Labels and Copyright",
     "description": "Paid post labels, betting ads, finance content, late payments, copyright strikes and account blocks for creators and agencies, with the text of the law.",
     "type": "article",
     "date": "2026-12-24",
@@ -1193,11 +1312,14 @@
       "msme-delayed-payment-recovery-msmed-act",
       "does-dpdp-act-apply-small-business-d2c",
       "trademark-registration-startups-india",
-      "whatsapp-marketing-consent-dpdp-act"
+      "whatsapp-marketing-consent-dpdp-act",
+      "law-by-industry/artificial-intelligence-products",
+      "law-by-industry/saas-software-exporters",
+      "law-by-industry/global-capability-centres-it-services"
     ]
   },
   "law-by-industry/solar-renewable-energy": {
-    "title": "Solar and Renewable Energy Law in India for Founders",
+    "title": "Solar Law in India: ALMM Cells, Grid Access, Curtailment",
     "description": "Approved solar cells, grid connectivity, curtailment, captive power, late payment and rooftop complaints: the law behind each for Indian solar founders.",
     "type": "article",
     "date": "2026-12-24",
@@ -1205,11 +1327,14 @@
       "msme-delayed-payment-recovery-msmed-act",
       "business-registrations-licences-india",
       "labour-codes-startups-india-guide",
-      "consumer-complaint-ecommerce-insurance-company"
+      "consumer-complaint-ecommerce-insurance-company",
+      "law-by-industry/recycling-waste-management-epr",
+      "law-by-industry/merchandise-exporters-importers",
+      "law-by-industry/electric-vehicles-batteries-ev-fleets"
     ]
   },
   "law-by-industry/healthtech-telemedicine": {
-    "title": "Healthtech and Telemedicine Law in India for Founders",
+    "title": "Telemedicine Law in India: Rules for Health Apps",
     "description": "Where telemedicine and health app founders in India get stuck: doctor payments, prescriptions, software licences, health data, and the law on each.",
     "type": "article",
     "date": "2026-12-24",
@@ -1217,11 +1342,12 @@
       "law-by-industry/online-pharmacies",
       "law-by-industry/medical-devices-diagnostics",
       "data-breach-72-hours-dpdp-act",
-      "dpdp-vendor-contract-data-processor-agreement"
+      "dpdp-vendor-contract-data-processor-agreement",
+      "law-by-industry/pharmaceutical-manufacturing"
     ]
   },
   "law-by-industry/agritech-food-processing": {
-    "title": "Agritech and Food Processing: The Law Founders Face",
+    "title": "Agritech Law in India: Fertiliser, Seed and Pesticide Rules",
     "description": "Where agritech and food processing founders in India get stuck on inputs, online sales, farm buying, residues and exports, and the law behind it.",
     "type": "article",
     "date": "2026-12-24",
@@ -1229,11 +1355,14 @@
       "fssai-registration-licence-2026-turnover-limits",
       "msme-delayed-payment-recovery-msmed-act",
       "business-registrations-licences-india",
-      "dpdp-act-compliance-startups-india"
+      "dpdp-act-compliance-startups-india",
+      "law-by-industry/packaged-food-beverages-cloud-kitchens",
+      "law-by-industry/restaurants-qsr-franchising",
+      "law-by-industry/nutraceuticals-health-supplements"
     ]
   },
   "law-by-industry/global-capability-centres-it-services": {
-    "title": "Global Capability Centres and IT Services: Indian Law",
+    "title": "GCC Law in India: Transfer Pricing, Secondment, Job Cuts",
     "description": "Transfer pricing margins, secondments, GST refunds, job cuts and SEZ space: the Indian law that GCCs and IT services companies run into, with the text.",
     "type": "article",
     "date": "2026-12-24",
@@ -1243,11 +1372,14 @@
       "labour-codes-startups-india-guide",
       "dpdp-act-employee-data-hr",
       "india-legal-counsel-foreign-companies",
-      "posh-external-member-internal-committee"
+      "posh-external-member-internal-committee",
+      "law-by-industry/semiconductors-deep-technology",
+      "law-by-industry/space-technology",
+      "law-by-industry/drones"
     ]
   },
   "law-by-industry/auto-components-contract-manufacturing": {
-    "title": "Auto Component Manufacturing Law in India for Founders",
+    "title": "Auto Component Makers in India: Payment, Labour, BIS Law",
     "description": "Late payments, press injuries, contract labour, quality control orders, tooling tax and recalls for Indian auto component makers, with the law behind each.",
     "type": "article",
     "date": "2026-12-24",
@@ -1257,11 +1389,14 @@
       "msme-delayed-payment-recovery-msmed-act",
       "labour-codes-startups-india-guide",
       "contract-drafting-lawyer-gurgaon",
-      "robotics-law-india-robot-makers"
+      "robotics-law-india-robot-makers",
+      "law-by-industry/solar-renewable-energy",
+      "law-by-industry/recycling-waste-management-epr",
+      "law-by-industry/merchandise-exporters-importers"
     ]
   },
   "law-by-industry/staffing-recruitment-hr-technology": {
-    "title": "Staffing and Recruitment Law in India for Founders",
+    "title": "Contract Labour Licence and Staffing Agency Law in India",
     "description": "Contractor licences, core activity limits, wage and provident fund liability, GST and candidate data: the law Indian staffing founders run into, with sources.",
     "type": "article",
     "date": "2026-12-24",
@@ -1271,11 +1406,14 @@
       "labour-codes-startups-india-guide",
       "dpdp-act-employee-data-hr",
       "msme-delayed-payment-recovery-msmed-act",
-      "dpdp-vendor-contract-data-processor-agreement"
+      "dpdp-vendor-contract-data-processor-agreement",
+      "law-by-industry/real-estate-developers-brokers-proptech",
+      "law-by-industry/co-working-flexible-office-operators",
+      "law-by-industry/travel-hotels-homestays"
     ]
   },
   "law-by-industry/travel-hotels-homestays": {
-    "title": "Hotel, Homestay and Travel Law in India for Founders",
+    "title": "Homestay Registration and Hotel Law in India",
     "description": "Law for hotels, homestays and travel sites in India: foreign guest reports, registration, fire safety, booking pages, service charge, GST and platforms.",
     "type": "article",
     "date": "2026-12-24",
@@ -1285,11 +1423,14 @@
       "fssai-registration-licence-2026-turnover-limits",
       "business-registrations-licences-india",
       "dpdp-website-checklist-founders",
-      "consumer-complaint-ecommerce-insurance-company"
+      "consumer-complaint-ecommerce-insurance-company",
+      "law-by-industry/private-schools-colleges-skilling",
+      "law-by-industry/edtech-coaching",
+      "law-by-industry/staffing-recruitment-hr-technology"
     ]
   },
   "law-by-industry/restaurants-qsr-franchising": {
-    "title": "Restaurants, QSR Chains and Franchising in India: The Law",
+    "title": "Franchise Agreement and Restaurant Law in India",
     "description": "Franchise agreements, brand use after exit, service charge, music licences, blocked GST credit and menu rules for restaurant founders in India.",
     "type": "article",
     "date": "2026-12-24",
@@ -1297,11 +1438,14 @@
       "non-compete-clause-india-section-27-startups",
       "trademark-registration-startups-india",
       "fssai-registration-licence-2026-turnover-limits",
-      "labour-codes-startups-india-guide"
+      "labour-codes-startups-india-guide",
+      "law-by-industry/nutraceuticals-health-supplements",
+      "law-by-industry/alcoholic-beverages",
+      "law-by-industry/agritech-food-processing"
     ]
   },
   "law-by-industry/drones": {
-    "title": "Drone Law in India for Founders: Imports to Contracts",
+    "title": "Drone Rules in India: Import, Registration and Contracts",
     "description": "Seized parts, wrong registrations, type certificates, flying permissions, ended defence orders and export control for Indian drone companies, with the law.",
     "type": "article",
     "date": "2026-12-24",
@@ -1309,11 +1453,14 @@
       "robotics-law-india-robot-makers",
       "business-registrations-licences-india",
       "dpdp-act-compliance-startups-india",
-      "dpdp-vendor-contract-data-processor-agreement"
+      "dpdp-vendor-contract-data-processor-agreement",
+      "law-by-industry/telecom-internet-iot",
+      "law-by-industry/online-gaming",
+      "law-by-industry/creators-influencers-digital-media"
     ]
   },
   "law-by-industry/wealth-management-investment-advice": {
-    "title": "Wealth Management and Investment Advice Law in India",
+    "title": "SEBI Investment Adviser Registration and Wealth Law",
     "description": "SEBI registration, commission and fee limits, advertising, portfolio management and AI rules for wealth and advisory founders, with the text of the law.",
     "type": "article",
     "date": "2026-12-24",
@@ -1323,11 +1470,14 @@
       "nbfc-fintech-lawyer-gurgaon",
       "dpdp-act-compliance-startups-india",
       "dpdp-vendor-contract-data-processor-agreement",
-      "term-sheet-startups-india"
+      "term-sheet-startups-india",
+      "law-by-industry/insurance-distribution-insurtech",
+      "law-by-industry/payments-fintech",
+      "law-by-industry/digital-lending-nbfcs"
     ]
   },
   "law-by-industry/ride-hailing-mobility-aggregators": {
-    "title": "Ride-Hailing and Bike Taxi Law in India for Founders",
+    "title": "Are Bike Taxis Legal in India? Ride-Hailing App Law",
     "description": "State licences, permits, fare caps, tipping prompts and GST on the subscription model: the law Indian ride-hailing founders run into, with the text.",
     "type": "article",
     "date": "2026-12-24",
@@ -1337,11 +1487,14 @@
       "labour-codes-startups-india-guide",
       "consumer-complaint-ecommerce-insurance-company",
       "dpdp-act-compliance-startups-india",
-      "business-registrations-licences-india"
+      "business-registrations-licences-india",
+      "law-by-industry/ecommerce-sellers-marketplaces",
+      "law-by-industry/quick-commerce-dark-stores",
+      "law-by-industry/logistics-courier-last-mile-delivery"
     ]
   },
   "law-by-industry/consumer-electronics-hardware": {
-    "title": "Consumer Electronics Law in India: BIS, Imports, E-Waste",
+    "title": "BIS Registration for Electronics: Imports and E-Waste Law",
     "description": "What electronics brands, importers and makers face in India: BIS registration, port checks, e-waste targets, radio approval and IMEI rules, with the law quoted.",
     "type": "article",
     "date": "2026-12-24",
@@ -1351,22 +1504,28 @@
       "robotics-law-india-robot-makers",
       "msme-delayed-payment-recovery-msmed-act",
       "dpdp-act-compliance-startups-india",
-      "trademark-registration-startups-india"
+      "trademark-registration-startups-india",
+      "law-by-industry/pet-care",
+      "law-by-industry/beauty-personal-care-cosmetics",
+      "law-by-industry/textiles-apparel-fashion-brands"
     ]
   },
   "law-by-industry/pharmaceutical-manufacturing": {
-    "title": "Pharmaceutical Manufacturing Law in India",
+    "title": "Pharma Manufacturing Law in India: Schedule M and Samples",
     "description": "Failed samples, Schedule M, price demands, sudden bans and brand-owner liability for medicine makers in India, with the exact law behind each.",
     "type": "article",
     "date": "2026-12-24",
     "related": [
       "business-registrations-licences-india",
       "trademark-registration-startups-india",
-      "msme-delayed-payment-recovery-msmed-act"
+      "msme-delayed-payment-recovery-msmed-act",
+      "law-by-industry/medical-devices-diagnostics",
+      "law-by-industry/medical-tourism-foreign-patients",
+      "law-by-industry/fitness-wellness-salons"
     ]
   },
   "law-by-industry/recycling-waste-management-epr": {
-    "title": "Recycling, Waste Management and EPR Law in India",
+    "title": "EPR Registration and Recycling Law in India",
     "description": "EPR certificate audits, registration, GST on scrap, port hold-ups and unpaid municipal bills for Indian recyclers and waste firms, with the law behind each.",
     "type": "article",
     "date": "2026-12-24",
@@ -1374,11 +1533,14 @@
       "msme-delayed-payment-recovery-msmed-act",
       "business-registrations-licences-india",
       "labour-codes-startups-india-guide",
-      "contract-drafting-lawyer-gurgaon"
+      "contract-drafting-lawyer-gurgaon",
+      "law-by-industry/merchandise-exporters-importers",
+      "law-by-industry/electric-vehicles-batteries-ev-fleets",
+      "law-by-industry/auto-components-contract-manufacturing"
     ]
   },
   "law-by-industry/alcoholic-beverages": {
-    "title": "Alcoholic Beverages in India: The Law Founders Face",
+    "title": "Liquor Brand Law: Haryana and Delhi Excise, FSSAI Labels",
     "description": "Where alcohol brand founders in India get stuck, with State excise in Haryana and Delhi, FSSAI labels, advertising bans and unpaid dues explained.",
     "type": "article",
     "date": "2026-12-24",
@@ -1388,11 +1550,14 @@
       "fssai-registration-licence-2026-turnover-limits",
       "trademark-registration-startups-india",
       "msme-delayed-payment-recovery-msmed-act",
-      "business-registrations-licences-india"
+      "business-registrations-licences-india",
+      "law-by-industry/agritech-food-processing",
+      "law-by-industry/packaged-food-beverages-cloud-kitchens",
+      "law-by-industry/restaurants-qsr-franchising"
     ]
   },
   "law-by-industry/merchandise-exporters-importers": {
-    "title": "Export and Import Law in India for Founders",
+    "title": "Export Import Law in India: Payment Limit, IEC, BIS, FTA",
     "description": "Late export payments, BIS certificates, FTA duty claims, IEC lapses and GST refunds: the Indian law behind each problem for exporters and importers.",
     "type": "article",
     "date": "2026-12-24",
@@ -1400,11 +1565,14 @@
       "business-registrations-licences-india",
       "msme-delayed-payment-recovery-msmed-act",
       "textile-law-changes-2026-tsrs-returns",
-      "india-legal-counsel-foreign-companies"
+      "india-legal-counsel-foreign-companies",
+      "law-by-industry/electric-vehicles-batteries-ev-fleets",
+      "law-by-industry/auto-components-contract-manufacturing",
+      "law-by-industry/solar-renewable-energy"
     ]
   },
   "law-by-industry/toys-childrens-products": {
-    "title": "Toy Law in India: BIS Mark, Imports, GST and Baby Goods",
+    "title": "BIS Certification for Toys in India: Law, Imports and GST",
     "description": "Where toy and children's product businesses in India get stuck: the BIS mark, the March 2027 standard change, imports, GST, feeding bottles and children's data.",
     "type": "article",
     "date": "2026-12-24",
@@ -1412,11 +1580,14 @@
       "trademark-registration-startups-india",
       "does-dpdp-act-apply-small-business-d2c",
       "business-registrations-licences-india",
-      "dpdp-act-compliance-startups-india"
+      "dpdp-act-compliance-startups-india",
+      "law-by-industry/furniture-home-decor",
+      "law-by-industry/consumer-electronics-hardware",
+      "law-by-industry/pet-care"
     ]
   },
   "law-by-industry/fitness-wellness-salons": {
-    "title": "Gym, Spa and Salon Law in India for Founders",
+    "title": "Gym Membership Refund, Spa and Salon Law in India",
     "description": "Where gyms, spas and salons in India lose money or a licence: refunds, injury claims, injections, spa rules, women's safety, supplements and GST.",
     "type": "article",
     "date": "2026-12-24",
@@ -1424,11 +1595,14 @@
       "posh-external-member-internal-committee",
       "labour-codes-startups-india-guide",
       "does-dpdp-act-apply-small-business-d2c",
-      "fssai-registration-licence-2026-turnover-limits"
+      "fssai-registration-licence-2026-turnover-limits",
+      "law-by-industry/healthtech-telemedicine",
+      "law-by-industry/online-pharmacies",
+      "law-by-industry/pharmaceutical-manufacturing"
     ]
   },
   "law-by-industry/private-schools-colleges-skilling": {
-    "title": "Private School, College and Skilling Law in India",
+    "title": "Private School Fee Rules in Haryana and Delhi: The Law",
     "description": "School fees and recognition in Haryana and Delhi, RTE seats, child safety, college refunds, ITI affiliation and PMKVY: the law for education founders.",
     "type": "article",
     "date": "2026-12-24",
@@ -1436,22 +1610,27 @@
       "law-by-industry/edtech-coaching",
       "labour-codes-startups-india-guide",
       "posh-external-member-internal-committee",
-      "data-breach-72-hours-dpdp-act"
+      "data-breach-72-hours-dpdp-act",
+      "law-by-industry/staffing-recruitment-hr-technology",
+      "law-by-industry/real-estate-developers-brokers-proptech"
     ]
   },
   "law-by-industry/telecom-internet-iot": {
-    "title": "Telecom, ISP and IoT Law in India for Founders",
+    "title": "ISP Licence Migration, Telecom and IoT Law in India",
     "description": "Where Indian ISPs, telecom and IoT companies get stuck: licence migration, revenue-based fees, cable permissions, device certificates and outage reports.",
     "type": "article",
     "date": "2026-12-24",
     "related": [
       "law-by-industry/consumer-electronics-hardware",
       "data-breach-72-hours-dpdp-act",
-      "dpdp-act-compliance-startups-india"
+      "dpdp-act-compliance-startups-india",
+      "law-by-industry/online-gaming",
+      "law-by-industry/creators-influencers-digital-media",
+      "law-by-industry/artificial-intelligence-products"
     ]
   },
   "law-by-industry/furniture-home-decor": {
-    "title": "Furniture Law in India: BIS Mark, Imports and Timber",
+    "title": "BIS Certification for Furniture in India: Law and Imports",
     "description": "What furniture makers, importers and interior brands face in India: the BIS mark, port hold-ups, refunds, copied designs and timber proof, with the law quoted.",
     "type": "article",
     "date": "2026-12-24",
@@ -1461,11 +1640,14 @@
       "trademark-registration-startups-india",
       "msme-delayed-payment-recovery-msmed-act",
       "consumer-complaint-ecommerce-insurance-company",
-      "business-registrations-licences-india"
+      "business-registrations-licences-india",
+      "law-by-industry/consumer-electronics-hardware",
+      "law-by-industry/pet-care",
+      "law-by-industry/beauty-personal-care-cosmetics"
     ]
   },
   "law-by-industry/crypto-virtual-digital-assets": {
-    "title": "Crypto and Virtual Digital Asset Law in India",
+    "title": "Crypto Law in India: 30% Tax, TDS and FIU Registration",
     "description": "FIU-IND registration, KYC, 30 per cent tax, 1 per cent TDS, FEMA inquiries and hacks: the law for crypto businesses in India, with its text.",
     "type": "article",
     "date": "2026-12-24",
@@ -1475,22 +1657,28 @@
       "nbfc-fintech-lawyer-gurgaon",
       "cyber-fraud-complaint-1930-bank-refund",
       "data-breach-72-hours-dpdp-act",
-      "dpdp-act-compliance-startups-india"
+      "dpdp-act-compliance-startups-india",
+      "law-by-industry/wealth-management-investment-advice",
+      "law-by-industry/insurance-distribution-insurtech",
+      "law-by-industry/payments-fintech"
     ]
   },
   "law-by-industry/space-technology": {
-    "title": "Space Technology in India: Law for Founders",
+    "title": "IN-SPACe Authorisation and Space Law in India",
     "description": "Where Indian space startups get stuck: IN-SPACe authorisation, liability, foreign investment, spectrum, satellite data, export control and GST.",
     "type": "article",
     "date": "2026-12-24",
     "related": [
       "india-legal-counsel-foreign-companies",
       "term-sheet-startups-india",
-      "robotics-law-india-robot-makers"
+      "robotics-law-india-robot-makers",
+      "law-by-industry/drones",
+      "law-by-industry/telecom-internet-iot",
+      "law-by-industry/online-gaming"
     ]
   },
   "law-by-industry/jewellery": {
-    "title": "Jewellery Business Law in India for Founders",
+    "title": "BIS Hallmark Rules and Jewellery Business Law in India",
     "description": "Hallmarking, gold savings schemes, cash limits, lab-grown diamond claims and import curbs: the Indian law behind each problem for jewellers.",
     "type": "article",
     "date": "2026-12-24",
@@ -1498,11 +1686,14 @@
       "trademark-registration-startups-india",
       "labour-codes-startups-india-guide",
       "does-dpdp-act-apply-small-business-d2c",
-      "business-registrations-licences-india"
+      "business-registrations-licences-india",
+      "law-by-industry/toys-childrens-products",
+      "law-by-industry/furniture-home-decor",
+      "law-by-industry/consumer-electronics-hardware"
     ]
   },
   "law-by-industry/insurance-distribution-insurtech": {
-    "title": "Insurance Distribution and Insurtech Law in India",
+    "title": "IRDAI Registration and Insurance Distribution Law in India",
     "description": "IRDAI registration, seller tagging, commission, premium handling, dark patterns and calls for insurance sellers in India, with the text of the law.",
     "type": "article",
     "date": "2026-12-24",
@@ -1511,11 +1702,14 @@
     "related": [
       "dpdp-act-compliance-startups-india",
       "whatsapp-marketing-consent-dpdp-act",
-      "consumer-complaint-ecommerce-insurance-company"
+      "consumer-complaint-ecommerce-insurance-company",
+      "law-by-industry/payments-fintech",
+      "law-by-industry/digital-lending-nbfcs",
+      "law-by-industry/crypto-virtual-digital-assets"
     ]
   },
   "law-by-industry/semiconductors-deep-technology": {
-    "title": "Semiconductor and Deep Tech Law in India: Founder Guide",
+    "title": "Semiconductor Law in India: Semicon 2.0, SCOMET, Layouts",
     "description": "What chip and deep-tech founders face in India: Semicon 2.0 ownership terms, layout registration, SCOMET export control, patent filing and import checks.",
     "type": "article",
     "date": "2026-12-24",
@@ -1523,18 +1717,24 @@
       "robotics-law-india-robot-makers",
       "term-sheet-startups-india",
       "esop-startups-india-legal-guide",
-      "founders-agreement-startups-india"
+      "founders-agreement-startups-india",
+      "law-by-industry/space-technology",
+      "law-by-industry/drones",
+      "law-by-industry/telecom-internet-iot"
     ]
   },
   "law-by-industry/pet-care": {
-    "title": "Pet Care Law in India: Shops, Food, Clinics, Boarding",
+    "title": "Pet Shop Registration and Pet Business Law in India",
     "description": "Where pet care founders in India lose time and stock, and the registration, pet food, import, medicine and exotic animal rules behind it.",
     "type": "article",
     "date": "2026-12-24",
     "related": [
       "business-registrations-licences-india",
       "does-dpdp-act-apply-small-business-d2c",
-      "consumer-court-gurgaon-complaint"
+      "consumer-court-gurgaon-complaint",
+      "law-by-industry/beauty-personal-care-cosmetics",
+      "law-by-industry/textiles-apparel-fashion-brands",
+      "law-by-industry/jewellery"
     ]
   }
 }

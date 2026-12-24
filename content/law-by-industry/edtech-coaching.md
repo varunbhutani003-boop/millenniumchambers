@@ -1,4 +1,4 @@
-# Edtech and Coaching in India: the law founders run into
+# Coaching Centre Registration and Edtech Law in India
 
 ## Law by Industry, Edtech and coaching, updated 24 December 2026
 

@@ -1,4 +1,4 @@
-# Jewellery in India: the law founders run into
+# BIS Hallmark Rules and Jewellery Business Law in India
 
 ## Law by Industry, Jewellery, updated 24 December 2026
 

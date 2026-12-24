@@ -1,4 +1,4 @@
-# Digital Lending and NBFCs in India: the law founders run into
+# RBI Digital Lending Rules: NBFCs, Fintechs and Loan Apps
 
 ## Law by Industry, Digital lending and NBFCs, updated 24 December 2026
 

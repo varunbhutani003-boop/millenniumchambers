@@ -1,4 +1,4 @@
-# Private Schools, Colleges and Skilling Institutes: the law founders run into
+# Private School Fee Rules in Haryana and Delhi: The Law
 
 ## Law by Industry, Private schools, colleges and skilling institutes, updated 24 December 2026
 

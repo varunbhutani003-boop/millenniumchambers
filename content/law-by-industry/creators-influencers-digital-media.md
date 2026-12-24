@@ -1,4 +1,4 @@
-# Creators, Influencers and Digital Media in India: the law founders run into
+# Influencer Law in India: Paid Post Labels and Copyright
 
 ## Law by Industry, Creators, influencers and digital media, updated 24 December 2026
 

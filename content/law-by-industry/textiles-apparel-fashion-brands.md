@@ -1,4 +1,4 @@
-# Textiles, Apparel and Fashion Brands in India: the law founders run into
+# Garment Label and Design Law in India for Fashion Brands
 
 ## Law by Industry, Textiles, apparel and fashion brands, updated 24 December 2026
 

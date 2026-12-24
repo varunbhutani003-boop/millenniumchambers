@@ -1,4 +1,4 @@
-# Auto components and contract manufacturing in India: the law founders run into
+# Auto Component Makers in India: Payment, Labour, BIS Law
 
 ## Law by Industry, Auto components and contract manufacturing, updated 24 December 2026
 

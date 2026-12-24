@@ -1,4 +1,4 @@
-# Co-working and Flexible Offices in India: The Law Operators Run Into
+# Coworking Space GST Registration and Lease Law in India
 
 ## Law by Industry, Co-working and flexible office operators, updated 24 December 2026
 

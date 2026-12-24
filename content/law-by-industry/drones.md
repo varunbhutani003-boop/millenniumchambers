@@ -1,4 +1,4 @@
-# Drones in India: the law founders run into
+# Drone Rules in India: Import, Registration and Contracts
 
 ## Law by Industry, Drones, updated 24 December 2026
 

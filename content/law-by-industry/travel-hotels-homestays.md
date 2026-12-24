@@ -1,4 +1,4 @@
-# Travel, Hotels and Homestays in India: the law founders run into
+# Homestay Registration and Hotel Law in India
 
 ## Law by Industry, Travel, hotels and homestays, updated 24 December 2026
 

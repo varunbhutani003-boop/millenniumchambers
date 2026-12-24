@@ -1,4 +1,4 @@
-# Semiconductors and deep technology in India: the law founders run into
+# Semiconductor Law in India: Semicon 2.0, SCOMET, Layouts
 
 ## Law by Industry, Semiconductors and deep technology, updated 24 December 2026
 

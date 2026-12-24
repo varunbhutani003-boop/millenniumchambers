@@ -1,4 +1,4 @@
-# Crypto and Virtual Digital Assets in India: the law founders run into
+# Crypto Law in India: 30% Tax, TDS and FIU Registration
 
 ## Law by Industry, Crypto and virtual digital assets, updated 24 December 2026
 

@@ -1,4 +1,4 @@
-# Pet Care in India: the law founders run into
+# Pet Shop Registration and Pet Business Law in India
 
 ## Law by Industry, Pet care, updated 24 December 2026
 

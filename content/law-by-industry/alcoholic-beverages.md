@@ -1,4 +1,4 @@
-# Alcoholic Beverages in India: the law founders run into
+# Liquor Brand Law: Haryana and Delhi Excise, FSSAI Labels
 
 ## Law by Industry, Alcoholic beverages, updated 24 December 2026
 

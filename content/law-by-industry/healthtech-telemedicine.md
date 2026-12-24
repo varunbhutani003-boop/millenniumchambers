@@ -1,4 +1,4 @@
-# Healthtech and Telemedicine in India: the law founders run into
+# Telemedicine Law in India: Rules for Health Apps
 
 ## Law by Industry, Healthtech and telemedicine, updated 24 December 2026
 

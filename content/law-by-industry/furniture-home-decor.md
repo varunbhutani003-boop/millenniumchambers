@@ -1,4 +1,4 @@
-# Furniture and home decor in India: the law founders run into
+# BIS Certification for Furniture in India: Law and Imports
 
 ## Law by Industry, Furniture and home decor, updated 24 December 2026
 

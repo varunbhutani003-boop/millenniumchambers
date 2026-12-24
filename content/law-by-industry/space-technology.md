@@ -1,4 +1,4 @@
-# Space Technology in India: the law founders run into
+# IN-SPACe Authorisation and Space Law in India
 
 ## Law by Industry, Space technology, updated 24 December 2026
 

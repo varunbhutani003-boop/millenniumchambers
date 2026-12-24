@@ -1,4 +1,4 @@
-# Payments and Fintech in India: the law founders run into
+# Payment Aggregator Rules in India: RBI, KYC, UPI Charges
 
 ## Law by Industry, Payments and fintech, updated 24 December 2026
 

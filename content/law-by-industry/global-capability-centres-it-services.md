@@ -1,4 +1,4 @@
-# Global Capability Centres and IT Services in India: the law that applies
+# GCC Law in India: Transfer Pricing, Secondment, Job Cuts
 
 ## Law by Industry, Global capability centres and IT services, updated 24 December 2026
 

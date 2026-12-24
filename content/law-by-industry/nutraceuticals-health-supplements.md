@@ -1,4 +1,4 @@
-# Nutraceuticals and Health Supplements in India: the law founders run into
+# Nutraceutical and Supplement Law in India: FSSAI Rules
 
 ## Law by Industry, Nutraceuticals and health supplements, updated 24 December 2026
 

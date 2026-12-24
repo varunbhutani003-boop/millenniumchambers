@@ -1,4 +1,4 @@
-# Insurance Distribution and Insurtech in India: the law founders run into
+# IRDAI Registration and Insurance Distribution Law in India
 
 ## Law by Industry, Insurance distribution and insurtech, updated 24 December 2026
 

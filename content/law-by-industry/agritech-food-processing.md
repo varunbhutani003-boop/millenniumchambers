@@ -1,4 +1,4 @@
-# Agritech and Food Processing in India: the law founders run into
+# Agritech Law in India: Fertiliser, Seed and Pesticide Rules
 
 ## Law by Industry, Agritech and food processing, updated 24 December 2026
 

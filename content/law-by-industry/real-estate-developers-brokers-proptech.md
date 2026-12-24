@@ -1,4 +1,4 @@
-# Real Estate in India: the law developers, brokers and proptech founders run into
+# RERA Rules for Developers and Agents: India and Haryana
 
 ## Law by Industry, Real estate developers, brokers and proptech, updated 24 December 2026
 

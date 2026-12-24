@@ -1,4 +1,4 @@
-# Wealth Management and Investment Advice in India: the law founders run into
+# SEBI Investment Adviser Registration and Wealth Law
 
 ## Law by Industry, Wealth management and investment advice, updated 24 December 2026
 

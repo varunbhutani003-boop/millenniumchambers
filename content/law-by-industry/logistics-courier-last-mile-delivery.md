@@ -1,4 +1,4 @@
-# Logistics, courier and last-mile delivery in India: the law founders run into
+# Courier and Logistics Law in India: Liability, Riders, GST
 
 ## Law by Industry, Logistics, courier and last-mile delivery, updated 24 December 2026
 

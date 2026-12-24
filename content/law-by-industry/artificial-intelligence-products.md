@@ -1,4 +1,4 @@
-# Artificial Intelligence Products in India: the law founders run into
+# AI Law in India: Labels, Training Data and Privacy Duties
 
 ## Law by Industry, Artificial intelligence products, updated 24 December 2026
 

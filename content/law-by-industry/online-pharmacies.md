@@ -1,4 +1,4 @@
-# Online Pharmacies in India: the law founders run into
+# Online Pharmacy Licence in India: Law on Home Delivery
 
 ## Law by Industry, Online pharmacies, updated 24 December 2026
 

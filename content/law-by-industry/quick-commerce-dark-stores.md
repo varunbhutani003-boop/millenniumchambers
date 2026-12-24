@@ -1,4 +1,4 @@
-# Quick Commerce and Dark Stores in India: The Law Founders Run Into
+# Dark Store Licence and Quick Commerce Law in India
 
 ## Law by Industry, Quick commerce and dark stores, updated 24 December 2026
 

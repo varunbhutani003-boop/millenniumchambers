@@ -1,4 +1,4 @@
-# Packaged Food, Beverages and Cloud Kitchens in India: the law founders run into
+# FSSAI Rules for Packaged Food and Cloud Kitchens in India
 
 ## Law by Industry, Packaged food, beverages and cloud kitchens, updated 24 December 2026
 

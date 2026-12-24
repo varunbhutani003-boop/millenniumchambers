@@ -1,4 +1,4 @@
-# Pharmaceutical Manufacturing in India: the law founders run into
+# Pharma Manufacturing Law in India: Schedule M and Samples
 
 ## Law by Industry, Pharmaceutical manufacturing, updated 24 December 2026
 

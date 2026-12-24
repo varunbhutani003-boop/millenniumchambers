@@ -1,4 +1,4 @@
-# Medical Tourism in India: the law hospitals and facilitators run into
+# Medical Tourism Law in India: Hospitals and Facilitators
 
 ## Law by Industry, Medical tourism and hospitals serving foreign patients, updated 24 December 2026
 

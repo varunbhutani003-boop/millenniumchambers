@@ -1,4 +1,4 @@
-# E-commerce Sellers and Marketplaces in India: the law founders run into
+# E-commerce Rules 2026 in India: Sellers and Marketplaces
 
 ## Law by Industry, E-commerce sellers and marketplaces, updated 24 December 2026
 

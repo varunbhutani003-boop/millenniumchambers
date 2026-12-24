@@ -1,4 +1,4 @@
-# SaaS and Software Exporters in India: the law founders run into
+# SaaS and Software Export Law in India: GST, RBI, DPDP
 
 ## Law by Industry, SaaS and software exporters, updated 24 December 2026
 

@@ -1,4 +1,4 @@
-# Restaurants, QSR Chains and Franchising in India: the law founders run into
+# Franchise Agreement and Restaurant Law in India
 
 ## Law by Industry, Restaurants, QSR chains and franchising, updated 24 December 2026
 

@@ -1,4 +1,4 @@
-# Electric vehicles, batteries and EV fleets in India: the law founders run into
+# EV and Battery Law in India: Subsidy, Recall and Fleets
 
 ## Law by Industry, Electric vehicles, batteries and EV fleets, updated 24 December 2026
 

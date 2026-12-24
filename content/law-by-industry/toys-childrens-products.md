@@ -1,4 +1,4 @@
-# Toys and Children's Products in India: the law founders run into
+# BIS Certification for Toys in India: Law, Imports and GST
 
 ## Law by Industry, Toys and children's products, updated 24 December 2026
 

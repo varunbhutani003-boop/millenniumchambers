@@ -1,4 +1,4 @@
-# Home Services and Gig-Work Platforms in India: the law founders run into
+# Gig Worker Law in India: Rules for Home Service Platforms
 
 ## Law by Industry, Home services and gig-work platforms, updated 24 December 2026
 

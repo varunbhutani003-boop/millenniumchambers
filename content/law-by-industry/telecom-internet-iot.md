@@ -1,4 +1,4 @@
-# Telecom, internet service and IoT devices in India: the law founders run into
+# ISP Licence Migration, Telecom and IoT Law in India
 
 ## Law by Industry, Telecom, internet service and IoT devices, updated 24 December 2026
 

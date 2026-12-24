@@ -1,4 +1,4 @@
-# Consumer electronics and hardware in India: the law founders run into
+# BIS Registration for Electronics: Imports and E-Waste Law
 
 ## Law by Industry, Consumer electronics and hardware, updated 24 December 2026
 

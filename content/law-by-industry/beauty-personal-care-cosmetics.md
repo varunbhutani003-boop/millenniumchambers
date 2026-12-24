@@ -1,4 +1,4 @@
-# Beauty and Personal Care in India: the law founders run into
+# Cosmetic Licence, Label and Claims Law in India
 
 ## Law by Industry, Beauty and personal care (D2C cosmetics), updated 24 December 2026
 
