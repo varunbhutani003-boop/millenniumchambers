@@ -870,7 +870,8 @@ def build_home():
     area_html = "".join(f"<li><h3>{esc(a)}</h3><p>{esc(b)}</p></li>" for a, b in areas)
     reviews = "".join(f'<li><blockquote><p>{esc(t)}</p><footer>{esc(n)}, Google review</footer></blockquote></li>' for n, t in REVIEWS)
     guides = "".join(f'<li><a href="/{s}"><strong>{esc(t)}</strong><span>{esc(d)}</span></a></li>' for s, t, d in GUIDES)
-    videos = [("TBYqLXT53zU", "Startup loan guarantee up to ₹20 crore: three checks before you apply"),
+    videos = [("KGMC34rtDEY", "Dark patterns on three real screens: basket sneaking, drip pricing and false urgency"),
+              ("TBYqLXT53zU", "Startup loan guarantee up to ₹20 crore: three checks before you apply"),
               ("r7C3XZ8Vo5Y", "Telecom Regulatory Sandbox Rules, 2026: what startups should know"),
               ("MrQHZOz9YGk", "NCLAT on share-purchase money and Section 5(8) IBC")]
     vid_html = "".join(
