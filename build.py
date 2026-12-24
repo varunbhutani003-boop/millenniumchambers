@@ -878,7 +878,7 @@ def build_home():
         f'<img src="https://i.ytimg.com/vi/{v}/hqdefault.jpg" alt="{esc(t)} (video thumbnail)" loading="lazy" width="480" height="360">'
         f'<span class="play" aria-hidden="true"></span><strong>{esc(t)}</strong></a></li>' for v, t in videos)
     faq = [
-        ("Where is Millennium Chambers located?", "Millennium Chambers is at 325H, Sector 38, Gurugram (Gurgaon), Haryana 122001, and works with founders and companies across India, and with companies and law firms abroad on their Indian matters."),
+        ("Where is Millennium Chambers located?", "Millennium Chambers is at 325H, Sector 38, Cabin Number 4, Gurugram (Gurgaon), Haryana 122001, and works with founders and companies across India, and with companies and law firms abroad on their Indian matters."),
         ("Does Millennium Chambers work with companies outside India?", "Yes. It acts as India-side counsel for foreign companies and law firms: recovering dues from Indian parties, enforcing foreign judgments and arbitral awards, compliance with Indian law, licences and registrations, and setting up in India."),
         ("Is Millennium Chambers an advocate's office in Gurgaon?", "Yes. It is the practice of Advocate Varun Bhutani, enrolled with the Bar Council of Delhi (Enrolment No. D/9450/2018), with its office in Sector 38, Gurugram, the city also known as Gurgaon."),
         ("What kind of matters does Millennium Chambers handle?", "Corporate, commercial and regulatory work for startups and growing companies: incorporation and fundraising documents, commercial contracts, DPDP Act and Labour Code compliance, consumer protection, FSSAI labelling and claims for food and nutraceutical brands, trademarks, commercial leases, legal notices and arbitration support."),
@@ -896,7 +896,7 @@ def build_home():
     <h1>Advocate &amp; startup lawyer in Gurugram (Gurgaon)</h1>
     <p class="lead">Millennium Chambers is the practice of Advocate Varun Bhutani in Sector 38, Gurugram (Gurgaon), advising founders and growing companies on corporate, commercial and regulatory matters, from incorporation and fundraising to contracts, compliance and disputes.</p>
     <p class="rot-line">Working with <span class="rotate" data-words="startup founders|MSME owners|consumer and D2C brands|NBFCs and fintechs|foreign companies entering India">startup founders</span></p>
-    <p class="cta"><a class="btn" href="/startup-corporate-law-practice-areas-gurugram">Practice areas</a> <a class="btn ghost" href="#guides">Guides for founders</a> <a class="btn ghost" href="/startup-msme-help-desk">Startup &amp; MSME Help Desk</a></p>
+    <p class="cta"><a class="btn" href="/startup-corporate-law-practice-areas-gurugram">Practice areas</a> <a class="btn ghost" href="#guides">Guides for founders</a> <a class="btn ghost" href="/startup-msme-help-desk">Startup &amp; MSME Help Desk</a> <a class="btn ghost" href="#contact">Contact</a></p>
    </div>
    <figure class="hero-photo"><a href="/varun-bhutani-advocate-gurugram"><img src="/assets/img/varun-bhutani-et-legalworld.webp" alt="Advocate Varun Bhutani in an interview with ET LegalWorld" width="900" height="1200" loading="eager"><span class="photo-tag">As featured on ET LegalWorld</span></a></figure>
   </div>
@@ -936,6 +936,8 @@ def build_home():
     <details class="fold"><summary><h3>All pages by topic</h3></summary><div class="fold-body">
     <p><a class="more" href="/startup-msme-help-desk">Startup &amp; MSME Help Desk: one number for registrations, unpaid dues, notices, contracts and compliance</a></p>
     <p><a class="more" href="/startup-lawyer-gurgaon-gurugram">Startup lawyer in Gurgaon: how we work with founders</a></p>
+    <p><a class="more" href="/dpdp-lawyer-gurugram">DPDP lawyer in Gurugram: data protection compliance for companies</a> · <a class="more" href="/dpdp-website-checklist-founders">DPDP website checklist</a></p>
+    <p><a class="more" href="/corporate-lawyer-gurgaon">Corporate lawyer in Gurgaon: company law and funding</a> · <a class="more" href="/fractional-general-counsel-gurugram">Fractional general counsel</a></p>
     <p><a class="more" href="/debt-recovery-lawyer-gurgaon">Debt recovery lawyer in Gurgaon: routes to recover loans and unpaid dues</a></p>
     <p><a class="more" href="/nbfc-fintech-lawyer-gurgaon">NBFC and fintech lawyer in Gurgaon: lending documents, RBI compliance and recovery</a></p>
     <p><a class="more" href="/business-registrations-licences-india">Starting up? Business registrations and licences: Udyam, GST, FSSAI, IEC and more</a></p>
