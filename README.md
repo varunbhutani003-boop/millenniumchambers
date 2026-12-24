@@ -72,7 +72,7 @@ One page for each industry, written for founders in that industry: where they ge
 
 To add an industry:
 
-1. Create `content/law-by-industry/<industry-slug>.md`. First line `# <Industry> in India: the law founders run into` (or a plainer headline of the same kind), then `## Law by Industry, <Industry>, updated <D Month YYYY>`, an opening paragraph that stays visible, a line starting `**In short:**`, then these sections in this order:
+1. Create `content/law-by-industry/<industry-slug>.md`. First line `# <title>`, the same words as `title` in `pages.json`: the phrase people type into Google for that industry (for example `BIS Certification for Toys in India: Law, Imports and GST`), then `## Law by Industry, <Industry>, updated <D Month YYYY>`, an opening paragraph that stays visible, a line starting `**In short:**`, then these sections in this order:
    - `### Where founders get stuck`
    - `### The law behind each problem`
    - `### What a business in this industry must have in place`
@@ -83,11 +83,11 @@ To add an industry:
    - `### Sources`
 
    End with a link line back to `/law-by-industry`.
-2. Add `"law-by-industry/<industry-slug>"` to `pages.json` with `title` (60 characters or fewer), `description` (one sentence), `"type": "article"`, `"date": "<YYYY-MM-DD>"`, an `image` and `image_alt` only if a picture already in `docs/assets/img/` fits, and `related` (two to four existing slugs on the same subject).
-3. In `content/law-by-industry.md`, add one line at the top of the list, in the same form as the Startup Insights list: `- **[<Industry>](/law-by-industry/<industry-slug>)** (updated <D Month YYYY>). <One sentence on the main problem and the main law.>`
+2. Add `"law-by-industry/<industry-slug>"` to `pages.json` with `title` (60 characters or fewer), `description` (one sentence), `"type": "article"`, `"date": "<YYYY-MM-DD>"`, an `image` and `image_alt` only if a picture already in `docs/assets/img/` fits, and `related` (two to four existing guides on the same subject, plus three industry pages from the same sector).
+3. In `content/law-by-industry.md`, add one line at the top of the sector heading it belongs to, in the same form as the Startup Insights list: `- **[<Industry>](/law-by-industry/<industry-slug>)** (updated <D Month YYYY>). <One sentence on the main problem and the main law.>`
 4. If `content/law-by-industry.md` does not exist yet, create it (`# Law by Industry`, `## The law founders run into, one industry at a time`, two short paragraphs on what the pages cover and that they are general information, then the list) and add `"law-by-industry"` to `pages.json` (`title`, `description`, `"type": "article"`, `"nav": "Law by Industry"`). The menu link appears by itself once it is listed.
 
-To bring a page up to date: change the sections that have moved, change the date in the sub-title, in `pages.json` and in the hub line, and move the hub line to the top.
+To bring a page up to date: change the sections that have moved, change the date in the sub-title, in `pages.json` and in the hub line, and keep the hub line under its sector heading. Do not change a page's title or headline when updating it.
 
 Order of industries (take the first one that has no page; a newer instruction from Varun on which industry comes next wins over this order):
 

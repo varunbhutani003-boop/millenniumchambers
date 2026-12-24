@@ -733,6 +733,15 @@ def build_inner(slug, meta):
     kind = meta.get("type", "page")
     cat = guide_cat(slug)
     trail = [("Guides", "/" + GUIDES_HUB), (cat, "/" + GUIDES_HUB + "#" + cat_id(cat))] if cat else None
+    if slug.startswith("law-by-industry/"):
+        trail = [("Law by Industry", "/law-by-industry")]
+    if slug == "law-by-industry":
+        names = re.findall(r"\*\*\[(.+?)\]\(/(law-by-industry/[a-z0-9-]+)\)", body_md)
+        extra.append({"@type": "CollectionPage", "@id": DOMAIN + "/" + slug + "#page", "url": DOMAIN + "/" + slug,
+                      "name": h1, "description": meta["description"], "inLanguage": "en-IN", "dateModified": pdate,
+                      "publisher": {"@id": DOMAIN + "/#firm"},
+                      "mainEntity": {"@type": "ItemList", "numberOfItems": len(names), "itemListElement": [
+                          {"@type": "ListItem", "position": i, "name": n, "url": DOMAIN + "/" + u} for i, (n, u) in enumerate(names, 1)]}})
     if slug == GUIDES_HUB:
         article = article.replace("<p>{{guide-categories}}</p>", guide_hub_sections())
         extra.append({"@type": "CollectionPage", "@id": DOMAIN + "/" + slug + "#page", "url": DOMAIN + "/" + slug,
@@ -745,7 +754,7 @@ def build_inner(slug, meta):
                                                        for i, x in enumerate(slugs, 1)]} for name, slugs in GUIDE_CATS]})
         extra.append(person_schema())
     short = re.search(r"\*\*In short:\*\* (.+)", body_md)
-    sources = re.search(r"^## Sources\n\n((?:- .+\n?)+)", body_md, flags=re.M)
+    sources = re.search(r"^#{2,3} Sources\n\n(?:[^-\n].*\n\n)?((?:- .+\n?)+)", body_md, flags=re.M)
     if kind == "article":
         cites = []
         for line in (sources.group(1).strip().split("\n") if sources else []):
@@ -756,6 +765,7 @@ def build_inner(slug, meta):
                       "author": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
                       "publisher": {"@id": DOMAIN + "/#firm"}, "dateModified": pdate, "inLanguage": "en-IN",
                       **({"articleSection": cat, "isPartOf": {"@id": DOMAIN + "/" + GUIDES_HUB + "#page"}} if cat else {}),
+                      **({"isPartOf": {"@id": DOMAIN + "/law-by-industry#page"}, "articleSection": "Law by Industry"} if slug.startswith("law-by-industry/") else {}),
                       **({"datePublished": meta["date"]} if meta.get("date") else {}),
                       "mainEntityOfPage": DOMAIN + "/" + slug, **({"image": img_abs} if img else {})})
         extra.append(person_schema())
