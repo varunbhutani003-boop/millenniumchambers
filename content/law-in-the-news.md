@@ -19,6 +19,7 @@ The United States pages explain what has happened there and what it means for In
 
 The judgment, notification, Bill or official release that people are searching for, reproduced from the official source with a short note on what it says.
 
+- **[Failed UPI, card and ATM payments: the RBI Directions in full](/law-in-the-news/source-2026-12-25-rbi-digital-payments-customer-protection)** (25 December 2026). The Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026, reproduced in full from the Reserve Bank's website, with a note on refund timelines and the compensation of ₹100 a day.
 - **[E-commerce rules from 1 January 2027: the Gazette text](/law-in-the-news/source-2026-12-24-ecommerce-amendment-rules-2026)** (24 December 2026). The Consumer Protection (E-Commerce) (Amendment) Rules, 2026, G.S.R. 789(E), reproduced in full from the Gazette of India, with a note on what changes for platforms and sellers.
 
 More from the practice: [Startup Insights](/startup-insights), weekly funding and regulatory updates for Indian founders.
