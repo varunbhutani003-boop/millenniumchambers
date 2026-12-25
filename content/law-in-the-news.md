@@ -8,6 +8,7 @@ The United States pages explain what has happened there and what it means for In
 
 ### India
 
+- **[Bank cyber incidents: the six-hour rule every company shares](/law-in-the-news/india-2026-12-25-bank-cyber-incidents-six-hour-reporting)** (25 December 2026). CERT-In's 2022 Directions require a cyber incident to be reported within six hours of noticing it, and they apply to companies in general.
 - **[Fog delays at Delhi airport: what an airline owes a passenger](/law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights)** (24 December 2026). The DGCA rule gives meals after a two-hour delay and a refund option after six hours, but excuses the airline from meals and hotel when the cause is weather.
 
 ### United States
