@@ -317,7 +317,7 @@
  },
  "law-in-the-news": {
   "date": "2026-12-26",
-  "hash": "209600e709a5"
+  "hash": "a5be692c4789"
  },
  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
   "date": "2026-12-23",
@@ -338,6 +338,10 @@
  "law-in-the-news/source-2026-12-25-rbi-digital-payments-customer-protection": {
   "date": "2026-12-25",
   "hash": "3034de0143c9"
+ },
+ "law-in-the-news/source-2026-12-26-epfo-vishwas-2026-pf-damages-release": {
+  "date": "2026-12-26",
+  "hash": "d15f1e986d35"
  },
  "law-in-the-news/us-2026-12-24-tesla-cybercab-self-certification": {
   "date": "2026-12-23",
