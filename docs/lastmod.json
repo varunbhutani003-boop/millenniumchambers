@@ -316,8 +316,8 @@
   "hash": "993a23aa050b"
  },
  "law-in-the-news": {
-  "date": "2026-12-25",
-  "hash": "e4678dc7ce5c"
+  "date": "2026-12-26",
+  "hash": "a53f78d33c46"
  },
  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
   "date": "2026-12-23",
@@ -338,6 +338,10 @@
  "law-in-the-news/us-2026-12-24-tesla-cybercab-self-certification": {
   "date": "2026-12-23",
   "hash": "d49eb0efc090"
+ },
+ "law-in-the-news/us-2026-12-26-standard-deduction-2027-indian-students": {
+  "date": "2026-12-26",
+  "hash": "79acbf853745"
  },
  "legal-notice-jawab-vakil-gurgaon": {
   "date": "2026-12-16",
