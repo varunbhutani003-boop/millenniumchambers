@@ -13,6 +13,7 @@ The United States pages explain what has happened there and what it means for In
 
 ### United States
 
+- **[US standard deduction for 2027: the rule for Indian students](/law-in-the-news/us-2026-12-26-standard-deduction-2027-indian-students)** (26 December 2026). The IRS has fixed the 2027 figures, and the tax treaty with India lets Indian students and business apprentices claim a deduction that other non-residents do not get.
 - **[Tesla Cybercab: how a car with no steering wheel reaches a buyer](/law-in-the-news/us-2026-12-24-tesla-cybercab-self-certification)** (24 December 2026). In the United States the maker certifies its own vehicle against the federal safety standards, and the regulator has an open inquiry into how Tesla did so.
 
 ### India, from the source
