@@ -317,7 +317,7 @@
  },
  "law-in-the-news": {
   "date": "2026-12-26",
-  "hash": "a53f78d33c46"
+  "hash": "209600e709a5"
  },
  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
   "date": "2026-12-23",
@@ -326,6 +326,10 @@
  "law-in-the-news/india-2026-12-25-bank-cyber-incidents-six-hour-reporting": {
   "date": "2026-12-25",
   "hash": "d46801be2fa4"
+ },
+ "law-in-the-news/india-2026-12-26-rbi-forced-insurance-loan-bundling": {
+  "date": "2026-12-26",
+  "hash": "c2950ed2fbdd"
  },
  "law-in-the-news/source-2026-12-24-ecommerce-amendment-rules-2026": {
   "date": "2026-12-23",
