@@ -78,7 +78,7 @@ From 1 January 2027 the amended rules add sub-rule (15):
 
 > (15) Every e-commerce entity shall comply with the Guidelines for Prevention and Regulation of Dark Patterns, 2023 and also conduct yearly self-audit to ensure that its platform is free from dark patterns and a certificate to this effect shall be displayed prominently.
 
-Sponsored listings must also be marked, and a "reduced" price must be shown beside the lowest price of the previous thirty days. See the [Gazette text](/law-in-the-news/source-2026-12-24-ecommerce-amendment-rules-2026).
+Sponsored listings must also be marked, and a "reduced" price must be shown beside the lowest price of the previous thirty days.
 
 **Service charge.** The CCPA's guidelines of 4 July 2022 say, in the Ministry's summary:
 
