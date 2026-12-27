@@ -8,9 +8,9 @@ The United States pages explain what has happened there and what it means for In
 
 ### India
 
+- **[BGIS 2027 and its prize pool: what the gaming law allows](/law-in-the-news/india-2026-12-27-bgis-2027-esports-prize-money-law)** (27 December 2026). The Promotion and Regulation of Online Gaming Act, 2025 bans online money games but lets a registered e-sport carry performance-based prize money, provided nobody places a stake.
 - **[Forced insurance with a loan: the RBI rule from 1 January](/law-in-the-news/india-2026-12-26-rbi-forced-insurance-loan-bundling)** (26 December 2026). Reserve Bank directions in force from 1 January 2027 bar a bank from tying insurance or another third-party product to a loan, and require a full refund where mis-selling is established.
 - **[Bank cyber incidents: the six-hour rule every company shares](/law-in-the-news/india-2026-12-25-bank-cyber-incidents-six-hour-reporting)** (25 December 2026). CERT-In's 2022 Directions require a cyber incident to be reported within six hours of noticing it, and they apply to companies in general.
-- **[Fog delays at Delhi airport: what an airline owes a passenger](/law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights)** (24 December 2026). The DGCA rule gives meals after a two-hour delay and a refund option after six hours, but excuses the airline from meals and hotel when the cause is weather.
 
 ### United States
 
