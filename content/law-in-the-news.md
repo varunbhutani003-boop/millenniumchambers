@@ -22,8 +22,8 @@ The United States pages explain what has happened there and what it means for In
 
 The judgment, notification, Bill or official release that people are searching for, reproduced from the official source with a short note on what it says.
 
+- **[MSME delayed payments: the Government's reply in full](/law-in-the-news/source-2026-12-28-msme-delayed-payments-rajya-sabha-reply)** (28 December 2026). The Government's press release on what Central bodies owe to MSME suppliers, the delayed payment cases pending in each State and the provisions of the MSMED (Amendment) Act, 2026 now in force, reproduced in full from the Press Information Bureau.
 - **[Indian Standard Time Rules, 2026: the official release](/law-in-the-news/source-2026-12-27-indian-standard-time-rules-2026-release)** (27 December 2026). The Government's press release on the rules that make Indian Standard Time the common time reference for legal and commercial purposes, reproduced in full from the Press Information Bureau, with a note on the 180-day period before they come into force.
 - **[EPFO VISHWAS, 2026: the official release on PF damages](/law-in-the-news/source-2026-12-26-epfo-vishwas-2026-pf-damages-release)** (26 December 2026). The Government's press release on the scheme for settling old provident fund damages at reduced rates, reproduced in full from the Press Information Bureau, with a note on the reported extension of the closing date to 28 June 2027.
-- **[Failed UPI, card and ATM payments: the RBI Directions in full](/law-in-the-news/source-2026-12-25-rbi-digital-payments-customer-protection)** (25 December 2026). The Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026, reproduced in full from the Reserve Bank's website, with a note on refund timelines and the compensation of ₹100 a day.
 
 More from the practice: [Startup Insights](/startup-insights), weekly funding and regulatory updates for Indian founders.
