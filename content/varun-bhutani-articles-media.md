@@ -29,6 +29,7 @@ Since Bar & Bench published the column on 21 December 2026, other publications h
 - **Kerala AI News:** [republished in full](https://www.keralaainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
 - **Tamil AI News:** [republished in full](https://www.tamilainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
 - **Kannada AI News:** [republished in full](https://www.kannadaainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
+- **Newshunt:** [republished in full](https://newshunt.io/opinions/86930806260223/bar-bench-dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-a480ebe016e617e9), with the author's name and firm at the end and a link to the original.
 - **HackerNews24:** [listed with a link to the original](https://www.hackernews24.com/story/20284).
 - **AmicusOne:** [summarised on Instagram](https://www.instagram.com/p/DhN1rLdj9gG/), with a link to the original.
 
@@ -74,7 +75,7 @@ The main obligations apply from 13 May 2027.
 The column advises against it. A copied policy describes another company's vendors and practices, and may later be used as evidence against the business that copied it.
 
 **Where else has the column been carried?**
-After Bar & Bench published it on 21 December 2026, the column was listed by DPDP News and HackerNews24, summarised by AmicusOne, and republished in full by the Telugu, Kerala, Tamil and Kannada editions of AI News. The Bar & Bench page is the original.
+After Bar & Bench published it on 21 December 2026, the column was listed by DPDP News and HackerNews24, summarised by AmicusOne, and republished in full by Newshunt and by the Telugu, Kerala, Tamil and Kannada editions of AI News. The Bar & Bench page is the original.
 
 **Who wrote "DPDP is not a paper tiger"?**
 Varun Bhutani, an advocate in Gurugram and the Managing Advocate of Millennium Chambers, wrote it for Bar & Bench.

@@ -391,6 +391,7 @@ COLUMN_COVERAGE = [
     ("Kerala AI News", BNB_TITLE, _AI_NEWS.format("kerala")),
     ("Tamil AI News", BNB_TITLE, _AI_NEWS.format("tamil")),
     ("Kannada AI News", BNB_TITLE, _AI_NEWS.format("kannada")),
+    ("Newshunt", BNB_TITLE, "https://newshunt.io/opinions/86930806260223/bar-bench-dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-a480ebe016e617e9"),  # added 29 December 2026
     ("HackerNews24", BNB_TITLE, "https://www.hackernews24.com/story/20284"),
     ("AmicusOne", "AmicusOne summary of the column on Instagram", "https://www.instagram.com/p/DhN1rLdj9gG/"),
 ]
