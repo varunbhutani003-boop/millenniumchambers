@@ -368,16 +368,16 @@
   "hash": "bdf9fd43c924"
  },
  "mca-filings-after-company-incorporation-india": {
-  "date": "2026-12-23",
-  "hash": "623596c54311"
+  "date": "2026-12-29",
+  "hash": "afd06ad9f9e6"
  },
  "msme-delayed-payment-lawyer-gurgaon": {
-  "date": "2026-12-16",
-  "hash": "c241a321ae4d"
+  "date": "2026-12-29",
+  "hash": "8a210c2983ed"
  },
  "msme-delayed-payment-recovery-msmed-act": {
-  "date": "2026-12-23",
-  "hash": "c850e452dd79"
+  "date": "2026-12-29",
+  "hash": "c734cd9b8b16"
  },
  "nbfc-fintech-lawyer-gurgaon": {
   "date": "2026-12-16",
@@ -428,8 +428,8 @@
   "hash": "f910822aa291"
  },
  "startup-insights": {
-  "date": "2026-12-22",
-  "hash": "003af8686672"
+  "date": "2026-12-29",
+  "hash": "aeab49ee045d"
  },
  "startup-insights/2026-10-30": {
   "date": "2026-12-21",
@@ -478,6 +478,10 @@
  "startup-insights/2026-12-22": {
   "date": "2026-12-22",
   "hash": "49caf86ee552"
+ },
+ "startup-insights/2026-12-29": {
+  "date": "2026-12-29",
+  "hash": "760589cbe08f"
  },
  "startup-lawyer-delhi": {
   "date": "2026-12-16",

@@ -50,8 +50,8 @@
 - [Trademark Registration for Startups in India](https://www.millenniumchambers.in/trademark-registration-startups-india/): Step-by-step trademark registration in India for startups: search, class, filing, examination report, objection, opposition and fees on IP India.
 - [Licences a Gurugram Startup Needs in Its First 90 Days](https://www.millenniumchambers.in/licences-gurugram-startup-first-90-days/): Checklist of registrations and licences for a new Gurugram startup in its first 90 days: GST, Shops Act, professional tax, PF/ESI and more.
 - [FSSAI Registration and Licence: The 2026 Turnover Limits](https://www.millenniumchambers.in/fssai-registration-licence-2026-turnover-limits/): FSSAI turnover limit from 1 April 2026: registration up to Rs 1.5 crore, State Licence up to Rs 50 crore, Central above that. Old and new limits compared.
-- [MCA Filings After Incorporating a Company in India](https://www.millenniumchambers.in/mca-filings-after-company-incorporation-india/): MCA filings in one table: AOC-4 up to 31 December 2026 and MGT-7A up to 31 January 2027 without additional fee, INC-20A, DPT-3, DIR-3 KYC and more.
-- [Textile Law Changes 2026: New Returns, Discount Rules and Label Penalties](https://www.millenniumchambers.in/textile-law-changes-2026-tsrs-returns/): GST-registered textile makers must now file returns with the Textile Commissioner. What else changes: discounts from 1 January 2027, labels, designs, night shifts.
+- [MCA Filings After Incorporating a Company in India](https://www.millenniumchambers.in/mca-filings-after-company-incorporation-india/): AOC-4 is free of late fee up to 31 December 2026 and MGT-7A up to 31 January 2027. After that, Rs 100 a day from the original due date. All forms in one table.
+- [Textile Law Changes 2026: New Returns, Discount Rules and Label Penalties](https://www.millenniumchambers.in/textile-law-changes-2026-tsrs-returns/): GST-registered textile makers must file returns with the Textile Commissioner. Also new: discount rules from 1 January 2027, labels, designs, night shifts.
 
 ## Guides: Employment
 
@@ -61,7 +61,7 @@
 
 ## Guides: Recovery and legal notices
 
-- [MSME Payment Recovery Under the MSMED Act: A Guide for Startups](https://www.millenniumchambers.in/msme-delayed-payment-recovery-msmed-act/): How MSMEs recover delayed payments under the MSMED Act: the 45-day rule, compound interest at 3x the RBI rate, Samadhaan portal and MSEFC process.
+- [MSME Payment Recovery Under the MSMED Act: A Guide for Startups](https://www.millenniumchambers.in/msme-delayed-payment-recovery-msmed-act/): How MSMEs recover delayed payments under the MSMED Act: the 45-day rule, compound interest at 3x the RBI rate, the ODR portal and MSEFC process.
 - [How to Reply to a Legal Notice: A Guide for Businesses in Gurugram](https://www.millenniumchambers.in/reply-to-legal-notice-gurugram/): How to reply to a legal notice in India: how many days you have, what the reply must contain, and mistakes that hurt you later in court.
 - [How to Send a Legal Notice for Recovery of Money](https://www.millenniumchambers.in/send-legal-notice-recovery-of-money-india/): How to send a legal notice for money owed: when a notice is compulsory, whether you need a lawyer, what to write, how to send it and the three-year time limit.
 
@@ -88,7 +88,7 @@
 - [Employment and Labour Lawyer in Gurgaon (Gurugram)](https://www.millenniumchambers.in/employment-labour-lawyer-gurgaon/): Labour and employment law for Gurugram employers: Labour Codes compliance, appointment letters, terminations, POSH and employee disputes.
 - [Contract Drafting and Review Lawyer in Gurgaon (Gurugram)](https://www.millenniumchambers.in/contract-drafting-lawyer-gurgaon/): Drafting and review of commercial contracts in Gurugram: vendor, customer, SaaS, NDAs and service agreements, and what a review looks for.
 - [Consumer Court in Gurgaon (Gurugram): How to File a Complaint Online](https://www.millenniumchambers.in/consumer-court-gurgaon-complaint/): No fee up to Rs 5 lakh, two years to file, no lawyer needed. Fee table, e-Jagriti steps, documents and the Gurugram consumer commission address.
-- [MSME Delayed Payment Lawyer in Gurgaon (Gurugram)](https://www.millenniumchambers.in/msme-delayed-payment-lawyer-gurgaon/): MSME payment claims for Gurugram businesses: Samadhaan filing, MSEFC conciliation and arbitration, and interest on delayed payments.
+- [MSME Delayed Payment Lawyer in Gurgaon (Gurugram)](https://www.millenniumchambers.in/msme-delayed-payment-lawyer-gurgaon/): MSME payment claims for Gurugram businesses: ODR portal filing, MSEFC conciliation and arbitration, and interest on delayed payments.
 - [Cheque Bounce Lawyer in Gurgaon (Gurugram)](https://www.millenniumchambers.in/cheque-bounce-lawyer-gurgaon/): Cheque bounce matters in Gurugram: Section 138 legal notice, complaint before the Gurugram court, defence and settlement, by an advocate in Sector 38.
 - [DPDP Lawyer in Gurugram (Gurgaon)](https://www.millenniumchambers.in/dpdp-lawyer-gurugram/): DPDP Act compliance support for Gurugram companies: data mapping, consent and privacy notices, vendor contracts and grievance redressal.
 - [Corporate Lawyer in Gurgaon (Gurugram)](https://www.millenniumchambers.in/corporate-lawyer-gurgaon/): Corporate law work in Gurugram: company law compliance, shareholder and funding documents, commercial contracts and board matters.
@@ -164,6 +164,7 @@
 - [DPDP Consent Manager registration from 13 November 2026; RBI moves FEMA compounding to Regional Offices](https://www.millenniumchambers.in/startup-insights/2026-11-02/): Consent Manager registration under the DPDP Rules opens on 13 November 2026, and RBI shifts some FEMA compounding to its Regional Offices.
 - [MCA extends FY 2025-26 annual filing deadlines; first MSMED (Amendment) Act provisions in force](https://www.millenniumchambers.in/startup-insights/2026-10-30/): MCA's General Circular No. 05/2026 extends the FY 2025-26 annual filing windows; first MSMED (Amendment) Act, 2026 provisions in force from 15 October 2026.
 - [DPIIT revises the startup credit guarantee scheme; RBI issues AI guidance for lenders and fintechs](https://www.millenniumchambers.in/startup-insights/2026-12-21/): DPIIT's revised Credit Guarantee Scheme for Startups keeps the ₹20 Cr cap; RBI issues AI guidance for lenders and fintechs; two weeks of funding rounds.
+- [GST amendment bills cleared by Parliament: what changes in 2027](https://www.millenniumchambers.in/startup-insights/2026-12-29/): GST arrest power to go, prosecution from ₹5 Cr and no notice below ₹10,000 once the bills get assent. Also: AI consultation, AOC-4 deadline, funding rounds.
 - [New e-commerce rules from 1 January 2027: what online sellers must change](https://www.millenniumchambers.in/startup-insights/2026-12-22/): From 1 January 2027 online sellers must show the 30-day lowest price with a discount, label sponsored listings and audit dark patterns yearly. What to change.
 
 ## Law in the News (current topics)
