@@ -8,9 +8,9 @@ The United States pages explain what has happened there and what it means for In
 
 ### India
 
+- **[Jio drops its ₹199 pack: what TRAI's tariff rules allow](/law-in-the-news/india-2026-12-29-jio-plan-withdrawn-trai-tariff-rules)** (29 December 2026). Prepaid mobile prices are left to the operator under the Telecommunication Tariff Order, 1999, which still requires thirty days' notice before a tariff plan is ended and a report to TRAI within seven working days.
 - **[New BIS standard for children's plastic tableware: is it binding?](/law-in-the-news/india-2026-12-28-bis-standard-children-plastic-tableware)** (28 December 2026). IS 20326:2026 bars BPA and PVC in children's plastic bowls, cups and cutlery, and under the Bureau of Indian Standards Act, 2016 it becomes compulsory only if the Government notifies the goods by a Gazette order.
 - **[BGIS 2027 and its prize pool: what the gaming law allows](/law-in-the-news/india-2026-12-27-bgis-2027-esports-prize-money-law)** (27 December 2026). The Promotion and Regulation of Online Gaming Act, 2025 bans online money games but lets a registered e-sport carry performance-based prize money, provided nobody places a stake.
-- **[Forced insurance with a loan: the RBI rule from 1 January](/law-in-the-news/india-2026-12-26-rbi-forced-insurance-loan-bundling)** (26 December 2026). Reserve Bank directions in force from 1 January 2027 bar a bank from tying insurance or another third-party product to a loan, and require a full refund where mis-selling is established.
 
 ### United States
 
