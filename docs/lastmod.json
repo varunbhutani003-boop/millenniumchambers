@@ -317,7 +317,7 @@
  },
  "law-in-the-news": {
   "date": "2026-12-29",
-  "hash": "2c39c7a33035"
+  "hash": "eae6510aab7d"
  },
  "law-in-the-news/india-2026-12-27-bgis-2027-esports-prize-money-law": {
   "date": "2026-12-27",
@@ -331,10 +331,6 @@
   "date": "2026-12-29",
   "hash": "f23447ed5897"
  },
- "law-in-the-news/source-2026-12-26-epfo-vishwas-2026-pf-damages-release": {
-  "date": "2026-12-26",
-  "hash": "d15f1e986d35"
- },
  "law-in-the-news/source-2026-12-27-indian-standard-time-rules-2026-release": {
   "date": "2026-12-27",
   "hash": "b89607aaa170"
@@ -342,6 +338,10 @@
  "law-in-the-news/source-2026-12-28-msme-delayed-payments-rajya-sabha-reply": {
   "date": "2026-12-28",
   "hash": "f3e19640da79"
+ },
+ "law-in-the-news/source-2026-12-29-used-vehicle-dealer-transfer-rules-release": {
+  "date": "2026-12-29",
+  "hash": "0ee9438440c8"
  },
  "law-in-the-news/us-2026-12-27-h1b-100000-payment-weighted-draw": {
   "date": "2026-12-27",
