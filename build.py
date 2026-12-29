@@ -354,7 +354,7 @@ def org_schema():
                        "Arbitration", "NBFC and fintech regulation", "Non-convertible debentures and structured finance", "MSME payment recovery",
                        "Cross-border debt recovery in India", "Enforcement of foreign judgments and arbitral awards in India", "FEMA and foreign investment", "India market entry and licences"],
         "founder": {"@id": DOMAIN + "/varun-bhutani-advocate-gurugram#varun"},
-        "sameAs": [FIRM["linkedin_firm"], FIRM["youtube"], "https://www.crunchbase.com/organization/millennium-chambers-1c85", "https://www.f6s.com/millennium-chambers", "https://g.page/r/CW2Gd4iYXakHEBM"],
+        "sameAs": [FIRM["linkedin_firm"], FIRM["youtube"], "https://www.crunchbase.com/organization/millennium-chambers-1c85", "https://www.f6s.com/millennium-chambers", "https://g.page/r/CW2Gd4iYXakHEBM", "https://www.blinx.biz/millennium-chambers"],
     }
 
 BNB_COLUMN = "https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders"
