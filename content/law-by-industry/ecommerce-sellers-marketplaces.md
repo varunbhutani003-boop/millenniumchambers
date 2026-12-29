@@ -40,7 +40,7 @@ The detailed duties are in the Consumer Protection (E-Commerce) Rules, 2020, mad
 
 > (15) Every e-commerce entity shall comply with the Guidelines for Prevention and Regulation of Dark Patterns, 2023 and also conduct yearly self-audit to ensure that its platform is free from dark patterns and a certificate to this effect shall be displayed prominently.
 
-Sub-rule (13) names the seller as well as the platform. A seller who runs a sale must be able to show the lowest price of the previous thirty days. The substituted rule 4(5) also requires the grievance officer to acknowledge a complaint within forty-eight hours, give the complainant a copy of it as recorded and redress it within one month.
+Sub-rule (13) names the seller as well as the platform. A seller who runs a sale must be able to show the lowest price of the previous thirty days. The substituted rule 4(5) also requires the grievance officer to acknowledge a complaint within forty-eight hours, give the complainant a copy of it as recorded and redress it within one month. The audit itself is explained in the [dark pattern self-audit guide, with a certificate template](/dark-pattern-self-audit-certificate-rule-4-15).
 
 For sellers on a marketplace, rule 6(5) now has a new clause (j), which requires the seller to give the marketplace, for display:
 

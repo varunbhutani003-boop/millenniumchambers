@@ -115,6 +115,7 @@ REVIEWS = [
 ]
 
 GUIDES = [
+    ("dark-pattern-self-audit-certificate-rule-4-15", "Dark pattern self-audit", "13 checks, certificate wording and a Word template for online sellers."),
     ("textile-law-changes-2026-tsrs-returns", "Textile law changes 2026", "New returns for textile makers, discount rules, labels and designs."),
     ("credit-guarantee-scheme-startups-cgss-2026", "Startup loan guarantee scheme", "The December 2026 revision: cover up to Rs 20 crore, fees from 0.37% and who qualifies."),
     ("dpdp-act-compliance-startups-india", "DPDP Act compliance for startups", "Phased deadlines to May 2027, consent, user rights and penalties."),
@@ -149,6 +150,7 @@ GUIDE_CATS = [
                                     "does-dpdp-act-apply-small-business-d2c", "whatsapp-marketing-consent-dpdp-act",
                                     "dpdp-vendor-contract-data-processor-agreement", "dpdp-act-employee-data-hr",
                                     "data-breach-72-hours-dpdp-act"]),
+    ("Selling online", ["dark-pattern-self-audit-certificate-rule-4-15"]),
     ("Registrations and licences", ["licences-gurugram-startup-first-90-days", "mca-filings-after-company-incorporation-india",
                                     "trademark-registration-startups-india", "fssai-registration-licence-2026-turnover-limits",
                                     "textile-law-changes-2026-tsrs-returns"]),
@@ -165,6 +167,7 @@ assert sorted(_seen) == sorted(_G), "every guide must sit in exactly one categor
 
 GUIDES_HUB = "startup-legal-guides-india"
 GUIDE_CAT_BLURB = {
+    "Selling online": "The e-commerce rules that apply from 1 January 2027 to websites, apps and marketplaces.",
     "Funding and founders": "Raising money and splitting ownership: the startup loan guarantee scheme, founders' agreements, term sheets and ESOPs.",
     "Data protection (DPDP Act)": "The Digital Personal Data Protection Act, 2023 for a small team: deadlines, website checks, consent, vendors, employee data and breaches.",
     "Registrations and licences": "What a new company must register for and file: first licences, MCA filings, trademarks and FSSAI.",
@@ -445,7 +448,7 @@ def about_folds():
 def esc(s):
     return html.escape(s, quote=True)
 
-CSS_VER = "16"
+CSS_VER = "17"
 
 def page(slug, title, description, body, h1, *, schema_extra=None, image=None, image_alt=None, lead=None, crumbs=True, kind="page", lang="en", trail=None):
     url = DOMAIN + ("/" if slug == "" else "/" + slug)

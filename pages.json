@@ -210,6 +210,7 @@
     "image": "/assets/img/laptop-and-papers.webp",
     "image_alt": "A laptop and papers on a desk",
     "related": [
+      "dark-pattern-self-audit-certificate-rule-4-15",
       "dpdp-act-compliance-startups-india",
       "dpdp-lawyer-gurugram",
       "does-dpdp-act-apply-small-business-d2c",
@@ -824,6 +825,23 @@
       "law-by-industry/ecommerce-sellers-marketplaces"
     ]
   },
+  "dark-pattern-self-audit-certificate-rule-4-15": {
+    "title": "Dark Pattern Self-Audit Certificate: Format and 13 Checks",
+    "description": "From 1 January 2027 online sellers must run a yearly dark pattern self-audit and display a certificate. 13 checks, certificate wording and a Word template.",
+    "type": "article",
+    "date": "2026-12-29",
+    "faq": true,
+    "nav": "Dark pattern self-audit and certificate",
+    "image": "/assets/img/founders-meeting.webp",
+    "image_alt": "Founders in a meeting",
+    "related": [
+      "law-by-industry/ecommerce-sellers-marketplaces",
+      "dpdp-website-checklist-founders",
+      "startup-insights/2026-12-22",
+      "law-by-industry/quick-commerce-dark-stores",
+      "whatsapp-marketing-consent-dpdp-act"
+    ]
+  },
   "whatsapp-marketing-consent-dpdp-act": {
     "title": "WhatsApp Marketing Consent Under the DPDP Act: Sample Text",
     "description": "What a WhatsApp marketing consent must say under the DPDP Act from 13 May 2027, with sample wording, opt-out rules and what to do with old lists.",
@@ -902,7 +920,10 @@
     "title": "E-Commerce Rules From 1 January 2027 | Startup Insights",
     "description": "From 1 January 2027 online sellers must show the 30-day lowest price with a discount, label sponsored listings and audit dark patterns yearly. What to change.",
     "type": "article",
-    "date": "2026-12-22"
+    "date": "2026-12-22",
+    "related": [
+      "dark-pattern-self-audit-certificate-rule-4-15"
+    ]
   },
   "physical-ai-robot-training-data-india-law": {
     "title": "Physical AI Training Data from India: What the Law Says",
@@ -1128,6 +1149,7 @@
     "image": "/assets/img/laptop-and-papers.webp",
     "image_alt": "A laptop beside printed planning sheets on a wooden desk",
     "related": [
+      "dark-pattern-self-audit-certificate-rule-4-15",
       "consumer-complaint-ecommerce-insurance-company",
       "does-dpdp-act-apply-small-business-d2c",
       "business-registrations-licences-india",
@@ -1158,6 +1180,7 @@
     "type": "article",
     "date": "2026-12-24",
     "related": [
+      "dark-pattern-self-audit-certificate-rule-4-15",
       "fssai-registration-licence-2026-turnover-limits",
       "labour-codes-startups-india-guide",
       "dpdp-act-compliance-startups-india",

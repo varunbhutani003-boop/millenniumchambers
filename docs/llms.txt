@@ -45,6 +45,10 @@
 - [DPDP Act and Employee Data: What Employers Must Do](https://www.millenniumchambers.in/dpdp-act-employee-data-hr/): Employers do not need consent for ordinary HR work under section 7(i) of the DPDP Act. What still needs consent, how long to keep records, and vendors.
 - [Data Breach Under the DPDP Act: What to Do in the First 72 Hours](https://www.millenniumchambers.in/data-breach-72-hours-dpdp-act/): Who to tell after a data breach under the DPDP Act and Rules, what the 72-hour report contains, the CERT-In six-hour duty, and a plan for a small company.
 
+## Guides: Selling online
+
+- [Dark Pattern Self-Audit and Certificate: What Rule 4(15) Requires From 1 January 2027](https://www.millenniumchambers.in/dark-pattern-self-audit-certificate-rule-4-15/): From 1 January 2027 online sellers must run a yearly dark pattern self-audit and display a certificate. 13 checks, certificate wording and a Word template.
+
 ## Guides: Registrations and licences
 
 - [Trademark Registration for Startups in India](https://www.millenniumchambers.in/trademark-registration-startups-india/): Step-by-step trademark registration in India for startups: search, class, filing, examination report, objection, opposition and fees on IP India.

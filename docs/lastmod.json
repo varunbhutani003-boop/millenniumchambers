@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-24",
-  "hash": "135122501b4b"
+  "date": "2026-12-29",
+  "hash": "4e7c4c2ed23e"
  },
  "business-registrations-licences-india": {
   "date": "2026-12-16",
@@ -46,6 +46,10 @@
  "cyber-fraud-complaint-1930-bank-refund": {
   "date": "2026-12-23",
   "hash": "dec8d5baed12"
+ },
+ "dark-pattern-self-audit-certificate-rule-4-15": {
+  "date": "2026-12-29",
+  "hash": "1d84fb84aeeb"
  },
  "data-breach-72-hours-dpdp-act": {
   "date": "2026-12-29",
@@ -168,8 +172,8 @@
   "hash": "25e4f2497120"
  },
  "law-by-industry/ecommerce-sellers-marketplaces": {
-  "date": "2026-12-24",
-  "hash": "ecb3ef0b93b8"
+  "date": "2026-12-29",
+  "hash": "804a5829dcf6"
  },
  "law-by-industry/edtech-coaching": {
   "date": "2026-12-24",
@@ -476,8 +480,8 @@
   "hash": "63cb13164e29"
  },
  "startup-insights/2026-12-22": {
-  "date": "2026-12-22",
-  "hash": "49caf86ee552"
+  "date": "2026-12-29",
+  "hash": "904e3d22dee8"
  },
  "startup-insights/2026-12-29": {
   "date": "2026-12-29",
