@@ -14,6 +14,10 @@ MCA filings are the forms a company files with the Registrar of Companies on the
 | MSME-1 | Dues to micro and small suppliers beyond 45 days | Half-yearly |
 | DIR-3 KYC Web | Director's KYC | Once in three financial years, by 30 June |
 
+### If you miss 31 December 2026 or 31 January 2027
+
+The form can still be filed, but the relief is lost. The additional fee for AOC-4, MGT-7 and MGT-7A is Rs 100 for each day of delay, for each form, with no upper limit, and it runs from the original due date and not from the end of the extension. For a company that held its AGM on 30 September 2026, AOC-4 was originally due by 30 October 2026, so a filing on 1 January 2027 is 63 days late and pays an additional fee of Rs 6,300. The annual return was due by 29 November 2026 and is counted from there after 31 January 2027. Late filing can also lead to separate penalties on the company and its officers.
+
 ## What a new private company has to file, and which forms it can file on its own
 
 The certificate of incorporation is the start of a company's filing life, not the end of it. A handful of forms fall due in the first six months and another set repeats every year, whether or not the company has earned anything. Missing them is expensive: most late filings attract an additional fee that grows by the day, and a company that does not file for long enough can be struck off and its directors disqualified.
@@ -126,6 +130,9 @@ The first auditor is appointed within 30 days of incorporation and intimated in 
 **What is the last date for AOC-4 and MGT-7A for FY 2025-26?**
 Without additional fees, AOC-4 can be filed up to 31 December 2026 and MGT-7 or MGT-7A up to 31 January 2027, under MCA General Circular No. 05/2026.
 
+**What is the late fee for AOC-4 after 31 December 2026?**
+Rs 100 a day, with no upper limit, counted from the original due date. For an AGM held on 30 September 2026 that means from 30 October 2026, so the fee is Rs 6,300 on 1 January 2027 and grows by Rs 100 a day.
+
 **Does a company with no business have to file annual returns?**
 Yes. A company with no turnover still has its accounts audited and files its annual forms.
 
@@ -135,6 +142,7 @@ For a small company, yes for many routine forms: ADT-1, DIR-3 KYC Web, MSME-1, D
 ## Sources
 
 - MCA General Circular No. 05/2026 (annual filing for financial year 2025-26)
-- Companies Act, 2013, Sections 10A, 92, 96, 137 and 139
+- Companies Act, 2013, Sections 10A, 92, 96, 137, 139 and 403
+- Companies (Registration Offices and Fees) Rules, 2014 (additional fee for delay)
 
 Related guides: [Business registrations and licences in India](/business-registrations-licences-india) · [Licences a Gurugram startup needs in its first 90 days](/licences-gurugram-startup-first-90-days) · [Founders' agreements for startups](/founders-agreement-startups-india) · [ESOPs for startups in India](/esop-startups-india-legal-guide) · Written by [Varun Bhutani, Advocate, Gurugram](/varun-bhutani-advocate-gurugram)

@@ -264,7 +264,7 @@
   },
   "msme-delayed-payment-recovery-msmed-act": {
     "title": "MSME Delayed Payment: 45-Day Rule, Interest & MSEFC",
-    "description": "How MSMEs recover delayed payments under the MSMED Act: the 45-day rule, compound interest at 3x the RBI rate, Samadhaan portal and MSEFC process.",
+    "description": "How MSMEs recover delayed payments under the MSMED Act: the 45-day rule, compound interest at 3x the RBI rate, the ODR portal and MSEFC process.",
     "type": "article",
     "image": "/assets/img/rupee-coins-notes.webp",
     "image_alt": "Rupee coins and banknotes",
@@ -341,8 +341,8 @@
     "faq": true
   },
   "mca-filings-after-company-incorporation-india": {
-    "title": "MCA Filings: AOC-4 by 31 Dec 2026, Forms & Due Dates",
-    "description": "MCA filings in one table: AOC-4 up to 31 December 2026 and MGT-7A up to 31 January 2027 without additional fee, INC-20A, DPT-3, DIR-3 KYC and more.",
+    "title": "MCA Filings: AOC-4 & MGT-7A Due Dates, Late Fee FY 2025-26",
+    "description": "AOC-4 is free of late fee up to 31 December 2026 and MGT-7A up to 31 January 2027. After that, Rs 100 a day from the original due date. All forms in one table.",
     "type": "article",
     "image": "/assets/img/desk-filings.webp",
     "image_alt": "A laptop on a desk ready for online filings",
@@ -522,7 +522,7 @@
   },
   "msme-delayed-payment-lawyer-gurgaon": {
     "title": "MSME Delayed Payment Lawyer in Gurgaon | MSEFC Claims",
-    "description": "MSME payment claims for Gurugram businesses: Samadhaan filing, MSEFC conciliation and arbitration, and interest on delayed payments.",
+    "description": "MSME payment claims for Gurugram businesses: ODR portal filing, MSEFC conciliation and arbitration, and interest on delayed payments.",
     "type": "page",
     "faq": true,
     "image": "/assets/img/rupee-coins-notes.webp",
@@ -892,6 +892,12 @@
       "law-by-industry/online-pharmacies"
     ]
   },
+  "startup-insights/2026-12-29": {
+    "title": "GST Amendment Bills 2026 Cleared by Parliament: What Changes",
+    "description": "GST arrest power to go, prosecution from ₹5 Cr and no notice below ₹10,000 once the bills get assent. Also: AI consultation, AOC-4 deadline, funding rounds.",
+    "type": "article",
+    "date": "2026-12-29"
+  },
   "startup-insights/2026-12-22": {
     "title": "E-Commerce Rules From 1 January 2027 | Startup Insights",
     "description": "From 1 January 2027 online sellers must show the 30-day lowest price with a discount, label sponsored listings and audit dark patterns yearly. What to change.",
@@ -1228,7 +1234,7 @@
   },
   "textile-law-changes-2026-tsrs-returns": {
     "title": "Textile Law Changes 2026: TSRS Returns, Discounts, Labels",
-    "description": "GST-registered textile makers must now file returns with the Textile Commissioner. What else changes: discounts from 1 January 2027, labels, designs, night shifts.",
+    "description": "GST-registered textile makers must file returns with the Textile Commissioner. Also new: discount rules from 1 January 2027, labels, designs, night shifts.",
     "type": "article",
     "date": "2026-12-24",
     "image": "/assets/img/hand-weaving.webp",

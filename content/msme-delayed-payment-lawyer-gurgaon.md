@@ -18,7 +18,7 @@ A micro or small enterprise in Gurugram that is owed money by a buyer does not h
 
 - **Compound interest.** Under Section 16, a buyer who pays late owes compound interest, with monthly rests, at three times the bank rate notified by the Reserve Bank of India, from the due date. A contract cannot reduce this.
 
-- **A statutory forum.** Under Section 18, the supplier can refer the dispute to the MSEFC, usually filed online on the MSME Samadhaan portal. The Council first tries conciliation. If that fails, it decides the dispute as an arbitration, or refers it to an institution.
+- **A statutory forum.** Under Section 18, the supplier can refer the dispute to the MSEFC, filed online on the MSME ODR portal (odr.msme.gov.in), which replaced MSME Samadhaan for new cases from 15 October 2025. The Council first tries conciliation. If that fails, it decides the dispute as an arbitration, or refers it to an institution.
 
 - **The 75% deposit.** Under Section 19, a buyer who wants to challenge the Council's award in court must first deposit 75% of the amount awarded.
 

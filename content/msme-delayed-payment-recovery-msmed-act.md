@@ -20,7 +20,7 @@ If the buyer pays late, it owes **compound interest with monthly rests at three 
 
 ### Recovery through the MSE Facilitation Council (section 18)
 
-A supplier (or either party to the dispute) can refer the dispute to the **Micro and Small Enterprises Facilitation Council (MSEFC)** of the state where the supplier is located. Applications can be filed online on the Government of India's MSME Samadhaan portal. The process works in two stages:
+A supplier (or either party to the dispute) can refer the dispute to the **Micro and Small Enterprises Facilitation Council (MSEFC)** of the state where the supplier is located. Since 15 October 2025 new cases are filed only on the Government of India's MSME ODR portal, odr.msme.gov.in. The older MSME Samadhaan portal no longer takes new cases. The process works in two stages:
 - **Conciliation:** the Council first tries to settle the dispute, either itself or through an institution, using the conciliation provisions of the Arbitration and Conciliation Act, 1996.
 - **Arbitration:** if conciliation fails, the Council takes up the dispute for arbitration or refers it to an arbitral institution. The Act expects the reference to be decided within 90 days.
 
@@ -29,6 +29,10 @@ In *Gujarat State Civil Supplies Corporation v. Mahakali Foods* (2022), the Supr
 ### Challenging an award: the 75% deposit (section 19)
 
 A buyer that wants to set aside an MSEFC award or decree must first deposit **75% of the amount awarded**. The court may release part of this deposit to the supplier while the challenge is pending. This makes delaying tactics expensive for buyers.
+
+### The 2026 amendment: what is in force
+
+The Micro, Small and Medium Enterprises Development (Amendment) Act, 2026 has been brought into force in part. Sections 2 to 7, 11 and 13 to 17 apply from 15 October 2026 and section 12 from 15 December 2026. Sections 8, 9 and 10, which rewrite the procedure in section 18, add a new section 18A on recovery and replace section 19, had not been notified as on 20 December 2026. Until they are, the process and the 75% deposit described above continue as they are.
 
 ### Registration timing: an open question
 
@@ -47,7 +51,7 @@ In *Silpi Industries v. Kerala SRTC* (2021) the Supreme Court said a supplier mu
 - Record acceptance of goods or services, for example sign-offs or delivery emails.
 - Raise invoices promptly and track due dates.
 - Send a written reminder or legal notice citing sections 15 and 16 before filing.
-- File on MSME Samadhaan with invoices, purchase orders and correspondence.
+- File on the MSME ODR portal (odr.msme.gov.in) with invoices, purchase orders and correspondence.
 
 ## Common questions
 
@@ -56,6 +60,9 @@ Section 15 of the MSMED Act, 2006 caps the agreed payment period at 45 days from
 
 **What interest is payable on delayed MSME payments?**
 Compound interest with monthly rests at three times the bank rate notified by the Reserve Bank of India, under Section 16. A contract cannot reduce it.
+
+**Where do I file an MSME delayed payment case now?**
+On the MSME ODR portal, odr.msme.gov.in. Since 15 October 2025 the older MSME Samadhaan portal does not accept new cases.
 
 **Can a medium enterprise use the MSEFC route?**
 No. The delayed-payment provisions protect a supplier that is a micro or small enterprise. Medium enterprises are outside them.
@@ -69,6 +76,7 @@ Yes. Section 19 requires a deposit of 75% of the amount awarded before a court w
 ## Sources
 
 - Micro, Small and Medium Enterprises Development Act, 2006, Sections 15 to 24
+- [Press Information Bureau, delayed payments to micro and small enterprises (28 December 2026)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355993&reg=3&lang=1), for the commencement dates and the ODR portal
 - Gujarat State Civil Supplies Corporation v. Mahakali Foods, Supreme Court of India (2022)
 - Silpi Industries v. Kerala SRTC, Supreme Court of India (2021)
 - NBCC (India) Ltd. v. State of West Bengal, Supreme Court of India (January 2025)
