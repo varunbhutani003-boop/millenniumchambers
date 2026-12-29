@@ -32,16 +32,9 @@ The Schedule to the Act sets penalties of up to Rs 250 crore for failing to take
 
 ### What a review of 300 business websites showed
 
-Since late October 2026, Millennium Chambers has read the public legal pages of more than 300 Indian business websites. Varun Bhutani set out the results in his Bar & Bench column of 21 December 2026, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders).
+Since late October 2026, Millennium Chambers has read the public legal pages of more than 300 Indian business websites. More than half named no grievance officer, although naming one has been a legal duty since 2011. Varun Bhutani wrote about the review in his Bar & Bench column of 21 December 2026, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders).
 
-| What the review looked for | Result |
-| --- | --- |
-| No grievance officer named | More than half |
-| Unfilled blanks in a live privacy policy | About four in ten |
-| Foreign template, or not updated in years | About one in five |
-| Broadly in order | Fewer than one in ten |
-
-Naming a grievance officer has been a legal duty since 2011. To run the same checks on your own site, use the [DPDP website checklist](/dpdp-website-checklist-founders).
+To check your own site, use the [DPDP website checklist](/dpdp-website-checklist-founders).
 
 **Where the column has been carried.** The Bar & Bench page is the original. It has since been summarised in the [DPDP News digest of 22 December 2026](https://www.dpdpnews.in/digest/2026-12-22) and by [AmicusOne on Instagram](https://www.instagram.com/p/DhN1rLdj9gG/), republished in full by [Newshunt](https://newshunt.io/opinions/86930806260223/bar-bench-dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-a480ebe016e617e9), and listed by [HackerNews24](https://www.hackernews24.com/story/20284). His other writing is on the [articles and interviews page](/varun-bhutani-articles-media).
 
@@ -50,8 +43,8 @@ Naming a grievance officer has been a legal duty since 2011. To run the same che
 **When does a business have to comply with the DPDP Act?**
 The main duties on consent, notice, security, breach reporting and erasure apply from 13 May 2027. The DPDP Rules, 2025, notified in November 2025, bring the Act into force in stages.
 
-**How many Indian business websites are ready for the DPDP Act?**
-Few, on the evidence of one review. Millennium Chambers read the legal pages of more than 300 Indian business websites and found fewer than one in ten broadly in order. More than half named no grievance officer. The findings were published in Bar & Bench on 21 December 2026.
+**Do most Indian business websites name a grievance officer?**
+No. Millennium Chambers read the legal pages of more than 300 Indian business websites and more than half named no grievance officer. The Information Technology rules on sensitive personal data have required one since 2011.
 
 **Does the DPDP Act apply to a small startup?**
 Yes. There is no turnover or user threshold for the main obligations. The government can exempt notified startups from some duties, but until such a notification covers a business, the full Act applies to it.
