@@ -316,8 +316,8 @@
   "hash": "993a23aa050b"
  },
  "law-in-the-news": {
-  "date": "2026-12-28",
-  "hash": "bb59095d0f04"
+  "date": "2026-12-29",
+  "hash": "309510b4c6b5"
  },
  "law-in-the-news/india-2026-12-26-rbi-forced-insurance-loan-bundling": {
   "date": "2026-12-26",
@@ -343,10 +343,6 @@
   "date": "2026-12-28",
   "hash": "f3e19640da79"
  },
- "law-in-the-news/us-2026-12-26-standard-deduction-2027-indian-students": {
-  "date": "2026-12-26",
-  "hash": "79acbf853745"
- },
  "law-in-the-news/us-2026-12-27-h1b-100000-payment-weighted-draw": {
   "date": "2026-12-27",
   "hash": "d134cc6d9c74"
@@ -354,6 +350,10 @@
  "law-in-the-news/us-2026-12-28-section-301-india-tariff-comments-5-january": {
   "date": "2026-12-28",
   "hash": "597421aba234"
+ },
+ "law-in-the-news/us-2026-12-29-california-automated-decision-rules-1-january": {
+  "date": "2026-12-29",
+  "hash": "0de433f34a15"
  },
  "legal-notice-jawab-vakil-gurgaon": {
   "date": "2026-12-16",
