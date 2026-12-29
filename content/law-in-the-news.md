@@ -14,9 +14,9 @@ The United States pages explain what has happened there and what it means for In
 
 ### United States
 
+- **[California's automated decision rules apply from 1 January](/law-in-the-news/us-2026-12-29-california-automated-decision-rules-1-january)** (29 December 2026). California's privacy regulator requires a business that lets software make hiring, lending, housing, education or healthcare decisions to give a notice and an opt-out from 1 January 2027, and Indian companies that sell such tools there will be asked to support it.
 - **[US Section 301 duty on Indian goods: comments close 5 January](/law-in-the-news/us-2026-12-28-section-301-india-tariff-comments-5-january)** (28 December 2026). The United States trade office has proposed an additional duty of up to 25 per cent on Indian goods, with 17 per cent if a trade agreement is reached, and written comments are due by 5 January 2027.
 - **[H-1B approvals in 2026: the $100,000 payment and the draw](/law-in-the-news/us-2026-12-27-h1b-100000-payment-weighted-draw)** (27 December 2026). A court order has set aside the guidance behind the 100,000 dollar payment while the government appeals, and the H-1B draw now gives a higher-paid job up to four entries.
-- **[US standard deduction for 2027: the rule for Indian students](/law-in-the-news/us-2026-12-26-standard-deduction-2027-indian-students)** (26 December 2026). The IRS has fixed the 2027 figures, and the tax treaty with India lets Indian students and business apprentices claim a deduction that other non-residents do not get.
 
 ### India, from the source
 
