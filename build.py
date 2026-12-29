@@ -383,20 +383,16 @@ def column_schema():
             "subjectOf": [{"@type": "WebPage", "url": u, "name": n, "publisher": {"@type": "Organization", "name": pub}}
                           for pub, n, u in COLUMN_COVERAGE]}
 
-# Other publications that republished, summarised or listed the column (checked live on 24 December 2026).
-_AI_NEWS = "https://www.{}ainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9"
+# Other publications that republished, summarised or listed the column (checked live on 29 December 2026; the four regional AI News copies were taken down).
 COLUMN_COVERAGE = [
     ("DPDP News", "DPDP News daily digest, 22 December 2026", "https://www.dpdpnews.in/digest/2026-12-22"),
-    ("Telugu AI News", BNB_TITLE, _AI_NEWS.format("telugu")),
-    ("Kerala AI News", BNB_TITLE, _AI_NEWS.format("kerala")),
-    ("Tamil AI News", BNB_TITLE, _AI_NEWS.format("tamil")),
-    ("Kannada AI News", BNB_TITLE, _AI_NEWS.format("kannada")),
     ("Newshunt", BNB_TITLE, "https://newshunt.io/opinions/86930806260223/bar-bench-dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-a480ebe016e617e9"),  # added 29 December 2026
     ("HackerNews24", BNB_TITLE, "https://www.hackernews24.com/story/20284"),
     ("AmicusOne", "AmicusOne summary of the column on Instagram", "https://www.instagram.com/p/DhN1rLdj9gG/"),
 ]
 
-COLUMN_PAGES = {"varun-bhutani-articles-media", "varun-bhutani-advocate-gurugram", "dpdp-act-compliance-startups-india", "dpdp-website-checklist-founders", "dpdp-lawyer-gurugram", "does-dpdp-act-apply-small-business-d2c"}
+COLUMN_PAGES = {"varun-bhutani-articles-media", "varun-bhutani-advocate-gurugram", "dpdp-act-compliance-startups-india", "dpdp-website-checklist-founders", "dpdp-lawyer-gurugram", "does-dpdp-act-apply-small-business-d2c",
+                "data-breach-72-hours-dpdp-act", "whatsapp-marketing-consent-dpdp-act", "dpdp-vendor-contract-data-processor-agreement", "dpdp-act-employee-data-hr"}
 
 def person_schema():
     return {

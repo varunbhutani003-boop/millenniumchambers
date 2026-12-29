@@ -43,6 +43,8 @@ Small vendors are the other half of the problem. The freelance developer, the pa
 
 List every vendor with access to personal data. Mark the ones that hold the most data or the most sensitive data. Sign with those first and leave the rest in a dated plan.
 
+Varun Bhutani's Bar & Bench column, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders), shows why a small brand cannot borrow a larger company's policy when its vendors are different.
+
 ### Common questions
 
 **Is an NDA enough for the DPDP Act?**

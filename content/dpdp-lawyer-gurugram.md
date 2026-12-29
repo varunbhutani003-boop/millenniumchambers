@@ -2,9 +2,9 @@
 
 ## Digital Personal Data Protection Act compliance for startups and growing companies
 
-Every business in Gurugram that collects personal data through an app, a website, a CRM or an HR system is a "data fiduciary" under the Digital Personal Data Protection Act, 2023 (DPDP Act). The DPDP Rules, 2025 were notified in November 2025 and bring the main obligations into force in stages, with the core duties on consent, notices, security and breach reporting applying from May 2027. Millennium Chambers, the practice of Advocate Varun Bhutani at 325H, Sector 38, Gurugram, advises startups and companies on getting compliant, working with a technology partner where data flows need to be mapped and changed.
+Every business in Gurugram that collects personal data through an app, a website, a CRM or an HR system is a "data fiduciary" under the Digital Personal Data Protection Act, 2023 (DPDP Act). The DPDP Rules, 2025 were notified in November 2025 and bring the main obligations into force in stages, with the core duties on consent, notices, security and breach reporting applying from 13 May 2027. Millennium Chambers, the practice of Advocate Varun Bhutani at 325H, Sector 38, Gurugram, advises startups and companies on getting compliant, working with a technology partner where data flows need to be mapped and changed.
 
-Varun is an Associated Advisor to Forvis Mazars on DPDP Act engagements, reviewing client contracts and documents against the Act and the Rules and giving legal opinions. He has also worked on ISO 27001 implementation in organisations including an RBI-regulated NBFC, with technology companies on compliance and evidence collection, and with entities governed by the GDPR. His column on the Act, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders), was published in Bar & Bench on 21 December 2026.
+Varun is an Associated Advisor to Forvis Mazars on DPDP Act engagements, reviewing client contracts and documents against the Act and the Rules and giving legal opinions. He has also worked on ISO 27001 implementation in organisations including an RBI-regulated NBFC, with technology companies on compliance and evidence collection, and with entities governed by the GDPR.
 
 ### What the DPDP Act requires of a business
 
@@ -30,7 +30,28 @@ The Schedule to the Act sets penalties of up to Rs 250 crore for failing to take
 4. **Product and process changes**, with the tech partner: consent capture and logs, rights-request handling, deletion and access controls.
 5. **Training and a review cycle**, so the compliance keeps up with product changes.
 
+### What a review of 300 business websites showed
+
+Since late October 2026, Millennium Chambers has read the public legal pages of more than 300 Indian business websites. Varun Bhutani set out the results in his Bar & Bench column of 21 December 2026, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders).
+
+| What the review looked for | Result |
+| --- | --- |
+| No grievance officer named | More than half |
+| Unfilled blanks in a live privacy policy | About four in ten |
+| Foreign template, or not updated in years | About one in five |
+| Broadly in order | Fewer than one in ten |
+
+Naming a grievance officer has been a legal duty since 2011. To run the same checks on your own site, use the [DPDP website checklist](/dpdp-website-checklist-founders).
+
+**Where the column has been carried.** The Bar & Bench page is the original. It has since been summarised in the [DPDP News digest of 22 December 2026](https://www.dpdpnews.in/digest/2026-12-22) and by [AmicusOne on Instagram](https://www.instagram.com/p/DhN1rLdj9gG/), republished in full by [Newshunt](https://newshunt.io/opinions/86930806260223/bar-bench-dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-a480ebe016e617e9), and listed by [HackerNews24](https://www.hackernews24.com/story/20284). His other writing is on the [articles and interviews page](/varun-bhutani-articles-media).
+
 ### Questions founders ask
+
+**When does a business have to comply with the DPDP Act?**
+The main duties on consent, notice, security, breach reporting and erasure apply from 13 May 2027. The DPDP Rules, 2025, notified in November 2025, bring the Act into force in stages.
+
+**How many Indian business websites are ready for the DPDP Act?**
+Few, on the evidence of one review. Millennium Chambers read the legal pages of more than 300 Indian business websites and found fewer than one in ten broadly in order. More than half named no grievance officer. The findings were published in Bar & Bench on 21 December 2026.
 
 **Does the DPDP Act apply to a small startup?**
 Yes. There is no turnover or user threshold for the main obligations. The government can exempt notified startups from some duties, but until such a notification covers a business, the full Act applies to it.

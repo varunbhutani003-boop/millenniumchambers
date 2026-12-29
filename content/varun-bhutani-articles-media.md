@@ -24,11 +24,7 @@ All his writing for the publication is on his [Bar & Bench author page](https://
 
 Since Bar & Bench published the column on 21 December 2026, other publications have republished, summarised or listed it. Each link opens the page concerned.
 
-- **DPDP News:** listed in the [daily digest of 22 December 2026](https://www.dpdpnews.in/digest/2026-12-22), with the author's name and firm.
-- **Telugu AI News:** [republished in full](https://www.teluguainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
-- **Kerala AI News:** [republished in full](https://www.keralaainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
-- **Tamil AI News:** [republished in full](https://www.tamilainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
-- **Kannada AI News:** [republished in full](https://www.kannadaainews.in/news/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-4354e0d9), credited to Varun Bhutani and Bar & Bench.
+- **DPDP News:** summarised in the [daily digest of 22 December 2026](https://www.dpdpnews.in/digest/2026-12-22), with the author's name and firm.
 - **Newshunt:** [republished in full](https://newshunt.io/opinions/86930806260223/bar-bench-dpdp-is-not-a-paper-tiger-a-candid-note-to-founders-a480ebe016e617e9), with the author's name and firm at the end and a link to the original.
 - **HackerNews24:** [listed with a link to the original](https://www.hackernews24.com/story/20284).
 - **AmicusOne:** [summarised on Instagram](https://www.instagram.com/p/DhN1rLdj9gG/), with a link to the original.
@@ -75,7 +71,7 @@ The main obligations apply from 13 May 2027.
 The column advises against it. A copied policy describes another company's vendors and practices, and may later be used as evidence against the business that copied it.
 
 **Where else has the column been carried?**
-After Bar & Bench published it on 21 December 2026, the column was listed by DPDP News and HackerNews24, summarised by AmicusOne, and republished in full by Newshunt and by the Telugu, Kerala, Tamil and Kannada editions of AI News. The Bar & Bench page is the original.
+After Bar & Bench published it on 21 December 2026, the column was summarised by DPDP News and AmicusOne, republished in full by Newshunt and listed by HackerNews24. The Bar & Bench page is the original.
 
 **Who wrote "DPDP is not a paper tiger"?**
 Varun Bhutani, an advocate in Gurugram and the Managing Advocate of Millennium Chambers, wrote it for Bar & Bench.

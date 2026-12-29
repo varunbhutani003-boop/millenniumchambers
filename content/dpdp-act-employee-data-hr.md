@@ -58,6 +58,8 @@ So the payroll processor, the HR software, the background-check agency and the a
 
 Until the new law takes over, the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 still apply. They ask for written consent before collecting sensitive data such as biometrics, medical records and bank details, so do not drop existing consent forms yet.
 
+The same order of work, starting with one spreadsheet of what data you hold and why, is set out for founders in Varun Bhutani's Bar & Bench column, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders).
+
 ### Common questions
 
 **Does an employer need consent to process employee data under the DPDP Act?**

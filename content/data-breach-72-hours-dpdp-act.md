@@ -52,6 +52,8 @@ The duty is still yours. Section 8(1) of the DPDP Act makes the business respons
 
 Keep one page with the names and mobile numbers of the person in charge, the developer, the hosting provider, the main vendors and your lawyer, along with a draft customer message. Then rehearse once. Most teams find that nobody knows who holds the database password.
 
+Varun Bhutani's Bar & Bench column, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders), explains how the Board weighs a penalty under section 33(2) and why a small company should rehearse a breach once.
+
 ### Common questions
 
 **Does a small breach have to be reported under the DPDP Act?**

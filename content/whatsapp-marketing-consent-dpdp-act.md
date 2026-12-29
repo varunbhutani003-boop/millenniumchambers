@@ -55,6 +55,8 @@ Section 6(10) of the DPDP Act puts the burden of proving notice and consent on t
 
 WhatsApp's own business policy asks for opt-in permission before a business messages someone, and it can restrict an account that customers block or report. Promotional SMS and calls are separately regulated by TRAI under the Telecom Commercial Communications Customer Preference Regulations, 2018. A consent that satisfies one of these does not automatically satisfy the others.
 
+If the WhatsApp tool leaks your customers' numbers, the Act looks to the brand first. Varun Bhutani makes that point in his Bar & Bench column, [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders).
+
 ### Common questions
 
 **Is a pre-ticked box valid consent under the DPDP Act?**
