@@ -148,6 +148,8 @@ He holds an LL.M. in Corporate Law from MUIT University, Noida (2020) and a B.A.
 
 - Blinx: [Millennium Chambers, Gurugram](https://www.blinx.biz/millennium-chambers)
 
+- Trustpilot: [Millennium Chambers](https://www.trustpilot.com/review/millenniumchambers.in)
+
 - F6S: [Varun Bhutani](https://www.f6s.com/varun-bhutani) and [Millennium Chambers](https://www.f6s.com/millennium-chambers)
 
 - Sessionize speaker profile: [sessionize.com/varunbhutani](https://sessionize.com/varunbhutani)
