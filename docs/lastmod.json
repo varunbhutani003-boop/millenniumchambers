@@ -320,8 +320,8 @@
   "hash": "993a23aa050b"
  },
  "law-in-the-news": {
-  "date": "2026-12-29",
-  "hash": "eae6510aab7d"
+  "date": "2026-12-30",
+  "hash": "b2daf536f8bb"
  },
  "law-in-the-news/india-2026-12-27-bgis-2027-esports-prize-money-law": {
   "date": "2026-12-27",
@@ -347,10 +347,6 @@
   "date": "2026-12-29",
   "hash": "0ee9438440c8"
  },
- "law-in-the-news/us-2026-12-27-h1b-100000-payment-weighted-draw": {
-  "date": "2026-12-27",
-  "hash": "d134cc6d9c74"
- },
  "law-in-the-news/us-2026-12-28-section-301-india-tariff-comments-5-january": {
   "date": "2026-12-28",
   "hash": "597421aba234"
@@ -358,6 +354,10 @@
  "law-in-the-news/us-2026-12-29-california-automated-decision-rules-1-january": {
   "date": "2026-12-29",
   "hash": "0de433f34a15"
+ },
+ "law-in-the-news/us-2026-12-30-eb5-minimum-investment-1-january": {
+  "date": "2026-12-30",
+  "hash": "215d3e2f50cd"
  },
  "legal-notice-jawab-vakil-gurgaon": {
   "date": "2026-12-16",
