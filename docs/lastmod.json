@@ -321,11 +321,7 @@
  },
  "law-in-the-news": {
   "date": "2026-12-30",
-  "hash": "b2daf536f8bb"
- },
- "law-in-the-news/india-2026-12-27-bgis-2027-esports-prize-money-law": {
-  "date": "2026-12-27",
-  "hash": "a57aa9966cd4"
+  "hash": "516331c476be"
  },
  "law-in-the-news/india-2026-12-28-bis-standard-children-plastic-tableware": {
   "date": "2026-12-28",
@@ -334,6 +330,10 @@
  "law-in-the-news/india-2026-12-29-jio-plan-withdrawn-trai-tariff-rules": {
   "date": "2026-12-29",
   "hash": "f23447ed5897"
+ },
+ "law-in-the-news/india-2026-12-30-patanjali-foods-buyback-sebi-rules": {
+  "date": "2026-12-30",
+  "hash": "d08479100e80"
  },
  "law-in-the-news/source-2026-12-27-indian-standard-time-rules-2026-release": {
   "date": "2026-12-27",
