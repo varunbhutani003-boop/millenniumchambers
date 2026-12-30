@@ -321,43 +321,87 @@
  },
  "law-in-the-news": {
   "date": "2026-12-30",
-  "hash": "67083e450d24"
+  "hash": "9166cb55cb1f"
+ },
+ "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
+  "date": "2026-12-24",
+  "hash": "9d890c3f7bf0"
+ },
+ "law-in-the-news/india-2026-12-25-bank-cyber-incidents-six-hour-reporting": {
+  "date": "2026-12-25",
+  "hash": "ddbee7bcdba4"
+ },
+ "law-in-the-news/india-2026-12-26-rbi-forced-insurance-loan-bundling": {
+  "date": "2026-12-26",
+  "hash": "caf3b0ef1141"
+ },
+ "law-in-the-news/india-2026-12-27-bgis-2027-esports-prize-money-law": {
+  "date": "2026-12-27",
+  "hash": "da2f79cffac4"
  },
  "law-in-the-news/india-2026-12-28-bis-standard-children-plastic-tableware": {
   "date": "2026-12-28",
-  "hash": "512a31de2e6e"
+  "hash": "e0a5b85775a1"
  },
  "law-in-the-news/india-2026-12-29-jio-plan-withdrawn-trai-tariff-rules": {
   "date": "2026-12-29",
-  "hash": "f23447ed5897"
+  "hash": "1e694161a714"
  },
  "law-in-the-news/india-2026-12-30-patanjali-foods-buyback-sebi-rules": {
   "date": "2026-12-30",
-  "hash": "d08479100e80"
+  "hash": "4b15180f4110"
+ },
+ "law-in-the-news/source-2026-12-24-ecommerce-amendment-rules-2026": {
+  "date": "2026-12-24",
+  "hash": "170d5adab56e"
+ },
+ "law-in-the-news/source-2026-12-25-rbi-digital-payments-customer-protection": {
+  "date": "2026-12-25",
+  "hash": "c516232b09ee"
+ },
+ "law-in-the-news/source-2026-12-26-epfo-vishwas-2026-pf-damages-release": {
+  "date": "2026-12-26",
+  "hash": "7bcc57d1a2d2"
+ },
+ "law-in-the-news/source-2026-12-27-indian-standard-time-rules-2026-release": {
+  "date": "2026-12-27",
+  "hash": "08693f4c01b8"
  },
  "law-in-the-news/source-2026-12-28-msme-delayed-payments-rajya-sabha-reply": {
   "date": "2026-12-28",
-  "hash": "f3e19640da79"
+  "hash": "ef5ffca04adf"
  },
  "law-in-the-news/source-2026-12-29-used-vehicle-dealer-transfer-rules-release": {
   "date": "2026-12-29",
-  "hash": "0ee9438440c8"
+  "hash": "85ffdd585b74"
  },
  "law-in-the-news/source-2026-12-30-rbi-forex-customer-service-circular": {
   "date": "2026-12-30",
-  "hash": "34a44ec531ee"
+  "hash": "5147f704e6f7"
+ },
+ "law-in-the-news/us-2026-12-24-tesla-cybercab-self-certification": {
+  "date": "2026-12-24",
+  "hash": "43501975961b"
+ },
+ "law-in-the-news/us-2026-12-26-standard-deduction-2027-indian-students": {
+  "date": "2026-12-26",
+  "hash": "8d841a28da11"
+ },
+ "law-in-the-news/us-2026-12-27-h1b-100000-payment-weighted-draw": {
+  "date": "2026-12-27",
+  "hash": "f4f0b6aa8097"
  },
  "law-in-the-news/us-2026-12-28-section-301-india-tariff-comments-5-january": {
   "date": "2026-12-28",
-  "hash": "597421aba234"
+  "hash": "cb929d1b9fcb"
  },
  "law-in-the-news/us-2026-12-29-california-automated-decision-rules-1-january": {
   "date": "2026-12-29",
-  "hash": "0de433f34a15"
+  "hash": "f6ababb0333d"
  },
  "law-in-the-news/us-2026-12-30-eb5-minimum-investment-1-january": {
   "date": "2026-12-30",
-  "hash": "215d3e2f50cd"
+  "hash": "339b97f2e3cc"
  },
  "legal-notice-jawab-vakil-gurgaon": {
   "date": "2026-12-16",
