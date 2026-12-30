@@ -14,9 +14,9 @@ The United States pages explain what has happened there and what it means for In
 
 ### United States
 
+- **[US EB-5 investor visa: minimum rises to $1.25 million](/law-in-the-news/us-2026-12-30-eb5-minimum-investment-1-january)** (30 December 2026). A Federal Register notice of 28 December 2026 raises the EB-5 minimum investment to 1,250,000 dollars, or 937,500 dollars for targeted employment areas and infrastructure projects, for petitions filed on or after 1 January 2027.
 - **[California's automated decision rules apply from 1 January](/law-in-the-news/us-2026-12-29-california-automated-decision-rules-1-january)** (29 December 2026). California's privacy regulator requires a business that lets software make hiring, lending, housing, education or healthcare decisions to give a notice and an opt-out from 1 January 2027, and Indian companies that sell such tools there will be asked to support it.
 - **[US Section 301 duty on Indian goods: comments close 5 January](/law-in-the-news/us-2026-12-28-section-301-india-tariff-comments-5-january)** (28 December 2026). The United States trade office has proposed an additional duty of up to 25 per cent on Indian goods, with 17 per cent if a trade agreement is reached, and written comments are due by 5 January 2027.
-- **[H-1B approvals in 2026: the $100,000 payment and the draw](/law-in-the-news/us-2026-12-27-h1b-100000-payment-weighted-draw)** (27 December 2026). A court order has set aside the guidance behind the 100,000 dollar payment while the government appeals, and the H-1B draw now gives a higher-paid job up to four entries.
 
 ### India, from the source
 
