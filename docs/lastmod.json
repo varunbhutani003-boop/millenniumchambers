@@ -321,7 +321,7 @@
  },
  "law-in-the-news": {
   "date": "2026-12-30",
-  "hash": "516331c476be"
+  "hash": "67083e450d24"
  },
  "law-in-the-news/india-2026-12-28-bis-standard-children-plastic-tableware": {
   "date": "2026-12-28",
@@ -335,10 +335,6 @@
   "date": "2026-12-30",
   "hash": "d08479100e80"
  },
- "law-in-the-news/source-2026-12-27-indian-standard-time-rules-2026-release": {
-  "date": "2026-12-27",
-  "hash": "b89607aaa170"
- },
  "law-in-the-news/source-2026-12-28-msme-delayed-payments-rajya-sabha-reply": {
   "date": "2026-12-28",
   "hash": "f3e19640da79"
@@ -346,6 +342,10 @@
  "law-in-the-news/source-2026-12-29-used-vehicle-dealer-transfer-rules-release": {
   "date": "2026-12-29",
   "hash": "0ee9438440c8"
+ },
+ "law-in-the-news/source-2026-12-30-rbi-forex-customer-service-circular": {
+  "date": "2026-12-30",
+  "hash": "34a44ec531ee"
  },
  "law-in-the-news/us-2026-12-28-section-301-india-tariff-comments-5-january": {
   "date": "2026-12-28",
