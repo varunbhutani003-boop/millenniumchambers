@@ -14,7 +14,7 @@ Advocate Varun Bhutani of Millennium Chambers, Sector 38, Gurugram, has handled 
 
 - **Labour Code compliance.** Wages and the 50% wage definition, fixed-term employee gratuity, registrations, registers and returns, and contributions for gig and platform workers. See [the Labour Codes guide](/labour-codes-startups-india-guide).
 
-- **Haryana registrations.** Registration under the Haryana shops and establishments law, and employer registrations for provident fund and ESI.
+- **Haryana registrations.** Registration under the Haryana shops and establishments law with 20 or more workers, or the online intimation for smaller establishments, and employer registrations for provident fund and ESI.
 
 - **Terminations and exits.** Termination for performance or misconduct, the inquiry process where needed, notice pay, full and final settlement, relieving documents, and separation agreements.
 

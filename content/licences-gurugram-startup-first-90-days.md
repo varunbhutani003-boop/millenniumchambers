@@ -2,7 +2,7 @@
 
 ## Why the order matters
 
-**In short:** Most Gurugram startups need five things first: the entity with PAN and TAN, a free Udyam registration, shops and establishments registration with the Haryana Labour Department, a trademark filing, and GST registration if it is triggered. FSSAI, IEC, trade licence and sector approvals follow only if the business model needs them.
+**In short:** Most Gurugram startups need five things first: the entity with PAN and TAN, a free Udyam registration, an online intimation to the Haryana Labour Department under the shops law (registration once there are 20 or more workers), a trademark filing, and GST registration if it is triggered. FSSAI, IEC, trade licence and sector approvals follow only if the business model needs them.
 
 A new business in Gurugram can collect a dozen registrations in its first quarter, or it can take the four or five it actually needs and add the rest when the business triggers them. The second approach is cheaper and leaves fewer returns to file. This guide sets out a practical order for a typical startup with an office in Gurugram, a small team and customers across India.
 
@@ -16,9 +16,11 @@ Most registrations attach to the entity that holds them. A founder who takes GST
 
 Udyam registration is free, online and based on Aadhaar and PAN. It takes a few minutes and brings the business within the delayed-payment protection of the MSMED Act, which matters as soon as the first large customer pays late. See [MSME payment recovery](/msme-delayed-payment-recovery-msmed-act).
 
-### 3. Register the premises under the shops and establishments law
+### 3. File the shops law intimation, or register if you have 20 or more workers
 
-An office or shop in Gurugram is registered with the Haryana Labour Department online. The certificate also serves as address proof for the bank and for other applications.
+The rule in Haryana now depends on headcount. Under the Haryana Shops and Commercial Establishments (Amendment) Act, 2025 (Haryana Act No. 13 of 2026), in force from 12 November 2025, an office or shop with fewer than 20 workers files a one-time online intimation with the Labour Department within one month of starting business, and receives an ID number. It does not take a registration certificate. An establishment with 20 or more workers applies online for registration, also within one month of starting business.
+
+Section 13A, added to the Punjab Shops and Commercial Establishments Act, 1958 as it applies to Haryana, reads: "The employer of every establishment employing less than twenty workers shall, within a period of one month from the date of commencement of his business, submit online intimation to the Inspector in such form, as may be prescribed. The employer providing intimation shall be provided a Basic Information Performa ID Number." Source: [Bill No. 39 of 2025, Haryana Vidhan Sabha](https://haryanaassembly.gov.in/wp-content/uploads/2025/12/Bill-39-eng.pdf).
 
 ### 4. File the trademark
 
@@ -28,7 +30,7 @@ The brand name can be searched and filed as soon as it is chosen. Filing early f
 
 ### 5. Take GST registration when it is triggered
 
-GST registration is compulsory above the turnover threshold, and from the first sale for a business that supplies goods to another state or sells goods through an online marketplace. A software or services startup billing customers in other states is often below the threshold at first, but many register early because business customers ask for a GST invoice. Once registered, returns are due even in a month with no sales.
+GST registration is compulsory above the turnover threshold, and from the first sale for a business that supplies goods to another state. Selling goods through an online marketplace also needs registration from the first sale, with one exception: since 1 October 2023 a seller below the threshold who sells only within one state can use an enrolment number from the GST portal instead ([Notification No. 34/2023-Central Tax](https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf)). A software or services startup billing customers in other states is often below the threshold at first, but many register early because business customers ask for a GST invoice. Once registered, returns are due even in a month with no sales.
 
 ### 6. Apply for Startup India recognition
 
@@ -76,7 +78,7 @@ Terms of use, a privacy notice that matches what the product actually collects, 
 
 - Entity incorporated, PAN, TAN and bank account in place.
 
-- Udyam and shops and establishments registrations taken.
+- Udyam registration taken, and the shops law intimation filed (or registration taken with 20 or more workers).
 
 - Trademark filed in the company's name.
 
@@ -94,7 +96,10 @@ Terms of use, a privacy notice that matches what the product actually collects, 
 No. Haryana does not levy professional tax.
 
 **When does a Gurugram startup need GST registration?**
-When it crosses the turnover threshold, or from the first sale if it supplies goods to another state or sells goods through an online marketplace.
+When it crosses the turnover threshold, or from the first sale if it supplies goods to another state. A seller of goods on an online marketplace also needs it from the first sale, unless the seller is below the threshold, sells only within one state and has taken an enrolment number on the GST portal.
+
+**Does a small office in Gurugram need shops and establishments registration?**
+Not if it has fewer than 20 workers. It files an online intimation with the Haryana Labour Department within one month of starting business. Registration is required with 20 or more workers.
 
 **Is Udyam registration free?**
 Yes. It is free, online and based on Aadhaar and PAN, and it brings a micro or small enterprise within the delayed-payment protection of the MSMED Act.

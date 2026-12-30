@@ -10,9 +10,9 @@ This page describes each registration in general terms. Fees and thresholds are 
 
 - **Udyam (MSME) registration.** A free, paperless self-declaration on the Udyam portal, based on the Aadhaar of the proprietor, partner or director and the PAN of the business. It classifies the enterprise as micro, small or medium by investment and turnover. It is optional, but it opens the delayed-payment protection of the MSMED Act and several lending and procurement benefits. See [MSME payment recovery](/msme-delayed-payment-recovery-msmed-act).
 
-- **GST registration.** No government fee. It is required once turnover crosses the threshold for the state and the type of supply (in most states Rs 40 lakh for goods and Rs 20 lakh for services), and from the first sale in some cases whatever the turnover, such as supplying goods to another state or selling goods through an online marketplace. Registration is the easy part: returns then fall due every month or quarter.
+- **GST registration.** No government fee. It is required once turnover crosses the threshold for the state and the type of supply (in most states Rs 40 lakh for goods and Rs 20 lakh for services), and from the first sale in some cases whatever the turnover, such as supplying goods to another state. Selling goods through an online marketplace also needs registration from the first sale, except for a seller below the threshold who sells only within one state and takes an enrolment number on the GST portal ([Notification No. 34/2023-Central Tax](https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf)). Registration is the easy part: returns then fall due every month or quarter.
 
-- **Shops and establishments registration.** A state registration for offices, shops and other commercial premises, applied for online through the state labour department. In Haryana and Delhi the certificate is usually issued quickly and is often the first address proof a bank asks for.
+- **Shops and establishments registration.** A state registration for offices, shops and other commercial premises, applied for online through the state labour department. The certificate is often the first address proof a bank asks for. In Haryana, since 12 November 2025, an establishment with fewer than 20 workers files a one-time online intimation instead, and only one with 20 or more workers registers ([Bill No. 39 of 2025, Haryana Vidhan Sabha](https://haryanaassembly.gov.in/wp-content/uploads/2025/12/Bill-39-eng.pdf)). See [the first 90 days in Gurugram](/licences-gurugram-startup-first-90-days).
 
 - **Startup India (DPIIT) recognition.** A free online application for companies, LLPs and registered partnerships that meet the age and turnover limits and are working on innovation or a scalable model. Recognition allows self-certification under some labour laws, lower trademark and patent fees, and eligibility to apply for the income-tax holiday.
 
@@ -58,7 +58,7 @@ Some approvals need inspections, technical documents or a regulator's scrutiny, 
 Udyam registration. It is free, fully online, needs no documents to be uploaded and is issued on the basis of Aadhaar and PAN, usually the same day.
 
 **Does every business need GST registration?**
-No. It is compulsory only above the turnover threshold or in specified cases, such as supplying goods to another state or selling goods through an online marketplace. Many small local service businesses are below the threshold, though some register voluntarily because their customers want tax invoices.
+No. It is compulsory only above the turnover threshold or in specified cases, such as supplying goods to another state or selling goods through an online marketplace without qualifying for the exemption for small sellers who sell only within one state. Many small local service businesses are below the threshold, though some register voluntarily because their customers want tax invoices.
 
 **Does a home-based food business need an FSSAI registration?**
 Yes. Anyone who makes or sells food commercially must hold an FSSAI registration or licence, whatever the scale. The turnover decides only which category applies.

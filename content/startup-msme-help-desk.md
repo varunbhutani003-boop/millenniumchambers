@@ -51,7 +51,7 @@ A first-time founder usually does not need a long list of legal documents. The n
 **Registrations in the first three months**
 
 - **Udyam (MSME) registration**, which is free and online and brings the business within the delayed-payment protection of the MSMED Act.
-- **Shops and establishments registration** for the office.
+- **Shops and establishments registration** for the office, or in Haryana an online intimation where there are fewer than 20 workers.
 - **GST registration** when the business triggers it, or earlier where customers ask for a GST invoice.
 - **Startup India (DPIIT) recognition.** A company, LLP or registered partnership can apply free of charge, within ten years of incorporation and with turnover up to Rs 200 crore, if it is working on innovation or a scalable model.
 - **Sector registrations** where the business needs them: FSSAI for food, an Importer-Exporter Code for imports and exports of goods, Legal Metrology for packaged products.
