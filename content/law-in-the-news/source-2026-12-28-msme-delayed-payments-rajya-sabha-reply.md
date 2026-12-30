@@ -155,6 +155,6 @@ The release is reproduced under the [Copyright Policy](https://www.pib.gov.in/co
 - Press Information Bureau, [Copyright Policy](https://www.pib.gov.in/content/102_2_Copyright-Policy.aspx?reg=3&lang=1), read on 28 December 2026
 - Lok Sabha, [list of Bills](https://sansad.in/ls/legislation/bills), showing the Motor Vehicles (Amendment) Bill, 2026 (Bill No. 185 of 2026) as introduced on 28 December 2026, and the website's Copyright Policy on its [policy page](https://sansad.in/ls/privacyPolicy), both read on 28 December 2026
 
-This page is general information as on 28 December 2026 and is not legal advice. It will be taken down after three days.
+This page is general information as on 28 December 2026 and is not legal advice.
 
 [All current topics in Law in the News](/law-in-the-news)

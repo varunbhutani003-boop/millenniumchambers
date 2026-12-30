@@ -964,7 +964,7 @@
   },
   "law-in-the-news": {
     "title": "Law in the News: India and United States",
-    "description": "The law behind what India and the United States are searching for, explained in plain words with sources. One topic a day for each country, kept for three days.",
+    "description": "The law behind what India and the United States are searching for, explained in plain words with sources. Earlier topics are kept in an archive.",
     "type": "article",
     "nav": "Law in the News"
   },
@@ -1801,5 +1801,71 @@
       "law-by-industry/textiles-apparel-fashion-brands",
       "law-by-industry/jewellery"
     ]
+  },
+  "law-in-the-news/source-2026-12-27-indian-standard-time-rules-2026-release": {
+    "title": "Indian Standard Time Rules 2026: The Official Release",
+    "description": "The Government's press release on the Legal Metrology (Indian Standard Time) Rules, 2026, which make IST the common time reference 180 days after Gazette publication, reproduced in full with a short note.",
+    "type": "article",
+    "date": "2026-12-27"
+  },
+  "law-in-the-news/india-2026-12-27-bgis-2027-esports-prize-money-law": {
+    "title": "BGIS 2027 Prize Pool: What the Online Gaming Law Allows",
+    "description": "Why a ₹2 crore e-sports prize pool is lawful while online money games are banned, under the Promotion and Regulation of Online Gaming Act, 2025.",
+    "type": "article",
+    "date": "2026-12-27"
+  },
+  "law-in-the-news/us-2026-12-27-h1b-100000-payment-weighted-draw": {
+    "title": "H-1B in 2026: the $100,000 Payment and the Weighted Draw",
+    "description": "Where the 100,000 dollar H-1B payment and the wage-weighted H-1B draw stand at the end of 2026, and what they mean for Indian companies that send staff to the United States.",
+    "type": "article",
+    "date": "2026-12-27"
+  },
+  "law-in-the-news/source-2026-12-26-epfo-vishwas-2026-pf-damages-release": {
+    "title": "EPFO VISHWAS 2026: The Official Release on PF Damages",
+    "description": "The Government's press release on VISHWAS, 2026, the scheme for settling old provident fund damages at reduced rates, reproduced in full with a note on the reported extension to 28 June 2027.",
+    "type": "article",
+    "date": "2026-12-26"
+  },
+  "law-in-the-news/india-2026-12-26-rbi-forced-insurance-loan-bundling": {
+    "title": "Loan With Forced Insurance: RBI Rule From 1 January",
+    "description": "From 1 January 2027 a bank cannot make a loan conditional on buying insurance or another third-party product, and must refund the full amount where mis-selling is established.",
+    "type": "article",
+    "date": "2026-12-26"
+  },
+  "law-in-the-news/us-2026-12-26-standard-deduction-2027-indian-students": {
+    "title": "US Standard Deduction 2027 and the India Treaty Rule",
+    "description": "The United States standard deduction figures for tax year 2027 and the treaty rule that lets Indian students and business apprentices claim the deduction.",
+    "type": "article",
+    "date": "2026-12-26"
+  },
+  "law-in-the-news/source-2026-12-25-rbi-digital-payments-customer-protection": {
+    "title": "Failed UPI and Card Payments: RBI Directions in Full",
+    "description": "The Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026, issued on 24 December 2026, reproduced in full with a note on refund timelines and the compensation of ₹100 a day.",
+    "type": "article",
+    "date": "2026-12-25"
+  },
+  "law-in-the-news/india-2026-12-25-bank-cyber-incidents-six-hour-reporting": {
+    "title": "Bank Cyber Incidents: The Six-Hour Reporting Rule",
+    "description": "Why a cyber incident must be reported to CERT-In within six hours under section 70B of the IT Act, and what that means for any company, after the bank disclosures of 24 December 2026.",
+    "type": "article",
+    "date": "2026-12-25"
+  },
+  "law-in-the-news/source-2026-12-24-ecommerce-amendment-rules-2026": {
+    "title": "E-Commerce Rules From 1 January 2027: The Gazette Text",
+    "description": "The Consumer Protection (E-Commerce) (Amendment) Rules, 2026, G.S.R. 789(E), reproduced in full from the Gazette of India with a note on what changes from 1 January 2027.",
+    "type": "article",
+    "date": "2026-12-24"
+  },
+  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
+    "title": "Fog Delays at Delhi Airport: What Airlines Owe You",
+    "description": "What the DGCA rule gives a passenger when fog delays a flight: meals after two hours, a refund option after six, and the weather exception.",
+    "type": "article",
+    "date": "2026-12-24"
+  },
+  "law-in-the-news/us-2026-12-24-tesla-cybercab-self-certification": {
+    "title": "Tesla Cybercab and the US Self-Certification Rule",
+    "description": "How a car with no steering wheel can be sold in the United States: the maker certifies its own compliance, and what that means for Indian exporters of vehicles and parts.",
+    "type": "article",
+    "date": "2026-12-24"
   }
 }

@@ -23,7 +23,7 @@ Each issue is its own page. To add one:
 
 ## Law in the News
 
-A daily page on the law behind a trending search, one for India and one for the United States. At most three pages for each country; a page is removed on the third day after its date.
+A daily page on the law behind a trending search, one for India and one for the United States. At most three pages for each country are listed as current. On the third day after its date a page moves to the archive list, "Earlier topics". It is never deleted: its address stays live, so Google and shared links do not reach a missing page.
 
 To add a topic:
 
@@ -32,9 +32,11 @@ To add a topic:
 3. In `content/law-in-the-news.md`, add one line at the top of the list under `### India` or `### United States`, in the same form as the Startup Insights list, and delete the line `No topics at present.` in that section.
 4. If `"law-in-the-news"` is not yet in `pages.json`, add it (`title`, `description`, `"type": "article"`, `"nav": "Law in the News"`). The menu link appears by itself once it is listed.
 
-A third list, `### India, from the source`, holds pages that reproduce an official text which is free to republish (a judgment, Gazette notification, Act or Bill, committee report, or an official release whose terms allow it). File name `content/law-in-the-news/source-<YYYY-MM-DD>-<short-slug>.md`; sub-title `## Law in the News, From the source, <date>`; sections `### Why people are searching for it`, `### What the document says`, `### The text`, `### Permission to reproduce` and `### Sources`. Same three-page, three-day rule and the same steps as above.
+A third list, `### India, from the source`, holds pages that reproduce an official text which is free to republish (a judgment, Gazette notification, Act or Bill, committee report, or an official release whose terms allow it). File name `content/law-in-the-news/source-<YYYY-MM-DD>-<short-slug>.md`; sub-title `## Law in the News, From the source, <date>`; sections `### Why people are searching for it`, `### What the document says`, `### The text`, `### Permission to reproduce` and `### Sources`. Same rule of three current pages, then the archive, and the same steps as above.
 
-To remove a topic: delete its content file, its `pages.json` entry and its line in `content/law-in-the-news.md`; search `content/` and `pages.json` (`related` lists) for its slug and remove any other link to it. If a country's list becomes empty, put back `No topics at present.`
+To archive a topic (Varun's instruction of 30 December 2026; it replaces the earlier rule of deleting pages after three days, including where a task brief still says "remove" or "delete"): in `content/law-in-the-news.md`, cut the topic's line from its country list and paste it, unchanged, at the top of the list under `### Earlier topics`. Keep its content file and its `pages.json` entry. `build.py` then adds the "Earlier topic" note to the page by itself. If a country's list becomes empty, put back `No topics at present.` Do not write in a page that it will be taken down.
+
+If an archived page is found to be wrong, correct it and add `"updated": "<YYYY-MM-DD>"` to its `pages.json` entry. Delete a page only when Varun asks.
 
 `docs/assets/` holds the stylesheet, favicon and images. Photos are from Unsplash, free under the Unsplash License.
 

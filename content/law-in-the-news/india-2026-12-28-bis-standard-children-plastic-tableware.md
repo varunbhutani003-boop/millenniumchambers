@@ -64,6 +64,6 @@ Section 17(1) and (2), prohibitions:
 - The Week (Press Trust of India), [BPA, PVC barred in new BIS standard for children's plastic tableware](https://www.theweek.in/wire-updates/business/2026/12/25/bpa-pvc-barred-in-new-bis-standard-for-children-s-plastic-tableware.html), 25 December 2026
 - NewsBytes, [India tightens safety rules for children's feeding items](https://www.newsbytesapp.com/news/india/india-tightens-safety-rules-for-childrens-feeding-items-nationwide/tldr), 25 December 2026
 
-This page is general information as on 28 December 2026 and is not legal advice. It will be taken down after three days.
+This page is general information as on 28 December 2026 and is not legal advice.
 
 [All current topics in Law in the News](/law-in-the-news)

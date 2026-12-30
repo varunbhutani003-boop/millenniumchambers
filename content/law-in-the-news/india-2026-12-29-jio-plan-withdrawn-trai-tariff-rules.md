@@ -89,6 +89,6 @@ Clause 9(i), Publication of Tariffs:
 - Digit, [Jio discontinues ₹199 prepaid plan, raises entry cost of daily data](https://www.digit.in/news/telecom/jio-discontinues-rs-199-prepaid-plan-raises-entry-cost-of-daily-data-by-20-1-pct-check-new-starting-price.html/amp/), 21 December 2026
 - MediaOne, [Unlimited 5G data offers may change in 2027](https://www.mediaoneonline.com/tech/tech-newsunlimited-5g-data-offers-may-change-2027-348763), 24 December 2026
 
-This page is general information as on 29 December 2026 and is not legal advice. It will be taken down after three days.
+This page is general information as on 29 December 2026 and is not legal advice.
 
 [All current topics in Law in the News](/law-in-the-news)

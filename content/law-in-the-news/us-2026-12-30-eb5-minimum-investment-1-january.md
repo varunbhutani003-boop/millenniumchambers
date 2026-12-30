@@ -53,6 +53,6 @@ The notice describes the statutory rule in these words (Part I.A):
 - Erickson Immigration Group, [DHS Increases EB-5 Minimum Investment Amounts for 2027](https://eiglaw.com/dhs-increases-eb-5-minimum-investment-amounts-for-2027/), 23 December 2026
 - Reserve Bank of India, Frequently Asked Questions on the Liberalised Remittance Scheme, updated 6 April 2023, on the Reserve Bank's website (rbi.org.in, FAQs, Foreign Exchange)
 
-This page is general information as on 30 December 2026 and is not advice on United States law. The quotations are from the Federal Register notice; the text of the Act itself, the definition of a targeted employment area, visa waiting times for applicants born in India and the proposed rule of 2 July 2026 were not read for this page, so it does not state them. The Reserve Bank's questions and answers carry a 2023 date and later changes were not checked. The page will be taken down after three days.
+This page is general information as on 30 December 2026 and is not advice on United States law. The quotations are from the Federal Register notice; the text of the Act itself, the definition of a targeted employment area, visa waiting times for applicants born in India and the proposed rule of 2 July 2026 were not read for this page, so it does not state them. The Reserve Bank's questions and answers carry a 2023 date and later changes were not checked.
 
 [All current topics in Law in the News](/law-in-the-news)

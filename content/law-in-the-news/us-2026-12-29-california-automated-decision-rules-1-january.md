@@ -69,6 +69,6 @@ From section 7221, "Requests to Opt-Out of ADMT":
 - Fisher Phillips, [Employer Cheat Sheet for Workplace Laws Taking Effect January 1, 2027](https://www.fisherphillips.com/en/insights/insights/employer-cheat-sheet-for-workplace-laws-taking-effect-january-1-2027), 11 December 2026
 - ByteWire News, [California ADMT Compliance Deadline Looms Jan. 1, 2027 for Automated Hiring and Lending Decisions](https://bytewire.news/california-admt-compliance-deadline-looms-jan-1-2027-for-automated-hiring-and-lending-decisions/), 8 December 2026
 
-This page is general information as on 29 December 2026 and is not advice on United States law. The definition of "business" in the California Civil Code, its turnover and data thresholds, and the fines for a breach were not read for this page, so it does not state them. The quotations are from the text the Agency published on approval; later amendments, if any, were not checked. The page will be taken down after three days.
+This page is general information as on 29 December 2026 and is not advice on United States law. The definition of "business" in the California Civil Code, its turnover and data thresholds, and the fines for a breach were not read for this page, so it does not state them. The quotations are from the text the Agency published on approval; later amendments, if any, were not checked.
 
 [All current topics in Law in the News](/law-in-the-news)

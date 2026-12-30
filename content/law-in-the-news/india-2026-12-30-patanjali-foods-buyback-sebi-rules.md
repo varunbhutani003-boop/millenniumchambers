@@ -64,6 +64,6 @@ Regulation 24(i)(e):
 - Multibagg, [Patanjali Foods falls to ₹294.60 after buyback pause](https://www.multibagg.ai/market-pulse/articles/patanjali-foods-buyback-pause-fall), 21 December 2026
 - Angel One, [Patanjali Foods board to consider revised buyback terms on 4 January 2027](https://www.angelone.in/news/stocks/patanjali-foods-share-price-falls-board-to-consider-revised-shares-buyback-terms-on-january-4-2027), 21 December 2026
 
-This page is general information as on 30 December 2026 and is not legal advice. It will be taken down after three days.
+This page is general information as on 30 December 2026 and is not legal advice.
 
 [All current topics in Law in the News](/law-in-the-news)

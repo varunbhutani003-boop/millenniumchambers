@@ -102,6 +102,6 @@ The release is reproduced under the [Copyright Policy](https://www.pib.gov.in/co
 - SCC Online, [New vehicle transfer rules from January 2027](https://www.scconline.com/blog/post/2026/12/29/central-motor-vehicles-amendment-rules-2026/), 29 December 2026 (for the reporting of the Rules; paraphrased, nothing reproduced)
 - IBTimes India, [January 1, 2027 rule changes](https://www.ibtimes.co.in/5-major-changes-january-1-2027-bank-sms-alerts-sim-binding-new-itr-fees-more-909298), 20 December 2026 (for the reporting of the Rules; paraphrased, nothing reproduced)
 
-This page is general information as on 29 December 2026 and is not legal advice. It will be taken down after three days.
+This page is general information as on 29 December 2026 and is not legal advice.
 
 [All current topics in Law in the News](/law-in-the-news)

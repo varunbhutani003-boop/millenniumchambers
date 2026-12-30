@@ -33,8 +33,17 @@ def page_date(slug, meta=None, src=""):
     h = hashlib.sha1(src.encode()).hexdigest()[:12]
     old = LASTMOD.get(slug or "/")
     date = old["date"] if old and old.get("hash") == h else TODAY
+    if slug.startswith("law-in-the-news/") and meta and meta.get("date"):
+        date = meta.get("updated") or meta["date"]  # a news page is dated by its own day, also after it moves to the archive
     LASTMOD_NEW[slug or "/"] = {"hash": h, "date": date}
     return date
+
+def news_archive():
+    """Slugs listed under "### Earlier topics" on the Law in the News hub."""
+    p = os.path.join(ROOT, "content", "law-in-the-news.md")
+    if not os.path.exists(p):
+        return set()
+    return set(re.findall(r"\]\(/(law-in-the-news/[a-z0-9-]+)\)", open(p).read().partition("### Earlier topics")[2]))
 
 def img_size(src):
     """(width, height) of an image under docs/, read from the JPEG or WebP header; None if unknown."""
@@ -729,6 +738,11 @@ def build_inner(slug, meta):
     if slug not in NO_FOLD:
         article = fold_sections(article)
     pdate = page_date(slug, meta)
+    if slug in news_archive():
+        article = (f'<p class="note"><strong>Earlier topic.</strong> This page gives the position on '
+                   f'{datetime.date.fromisoformat(meta["date"]).strftime("%-d %B %Y")} and has not been updated since. '
+                   'Check the current position before relying on it. '
+                   '<a href="/law-in-the-news">Latest topics</a></p>') + article
     extra = []
     kind = meta.get("type", "page")
     cat = guide_cat(slug)
@@ -1073,17 +1087,19 @@ def build_extras(pages, titles):
              "- Languages of this website: English, with some pages in Hindi",
              f"- Published work: [{BNB_TITLE}]({BNB_COLUMN}), Bar & Bench, 21 December 2026",
              "- The column has also been carried by: " + ", ".join(f"[{pub}]({u})" for pub, _, u in COLUMN_COVERAGE)]
+    archived = news_archive()
     policies = ("disclaimer", "privacy-policy", "terms-of-use")
     def group(s, m):
         if s in policies: return "Optional"
         if s.startswith("startup-insights"): return "Startup Insights (dated issues)"
+        if s in archived: return "Law in the News (earlier topics, not updated)"
         if s.startswith("law-in-the-news"): return "Law in the News (current topics)"
         if s.startswith("law-by-industry"): return "Law by Industry"
         if m.get("type") == "person" or s in ("varun-bhutani-articles-media", "startup-corporate-law-practice-areas-gurugram", "startup-msme-help-desk"): return "About the practice"
         if s == GUIDES_HUB: return "Guides"
         if guide_cat(s): return "Guides: " + guide_cat(s)
         return "Guides" if m.get("type") == "article" else "Practice pages"
-    for head in ("About the practice", "Guides", *("Guides: " + n for n, _ in GUIDE_CATS), "Practice pages", "Law by Industry", "Startup Insights (dated issues)", "Law in the News (current topics)", "Optional"):
+    for head in ("About the practice", "Guides", *("Guides: " + n for n, _ in GUIDE_CATS), "Practice pages", "Law by Industry", "Startup Insights (dated issues)", "Law in the News (current topics)", "Law in the News (earlier topics, not updated)", "Optional"):
         items = [f"- [{titles[s]}]({DOMAIN}/{s}): {m['description']}" for s, m in pages.items() if group(s, m) == head]
         if items:
             lines += ["", f"## {head}", ""] + items
@@ -1108,6 +1124,8 @@ def build_extras(pages, titles):
               'Try the <a href="/">home page</a>, our <a href="/startup-legal-guides-india">guides for founders</a> or '
               '<a href="/startup-insights">Startup Insights</a>.</p></div>', "Page not found", crumbs=False)
     nf = nf.replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex">')
+    # no address of its own: a canonical pointing at /404 sends Google to a page that does not exist
+    nf = re.sub(r'<link rel="canonical"[^>]*>\n?|<meta property="og:url"[^>]*>\n?', "", nf)
     open(os.path.join(OUT, "404.html"), "w").write(rebase(nf))
     css = open(os.path.join(ROOT, "assets-src", "site.css")).read()
     open(os.path.join(OUT, "assets", "site.css"), "w").write(rebase(css) if BASE else css)

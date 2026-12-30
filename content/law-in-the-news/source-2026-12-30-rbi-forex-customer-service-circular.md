@@ -85,6 +85,6 @@ The circular is reproduced under the Copyright Policy on the Reserve Bank of Ind
 - Upstox, [RBI new forex rules: key changes set to impact international money transfers from Jan 15, 2027](https://upstox.com/news/personal-finance/latest-updates/rbi-new-forex-rules-key-changes-set-to-impact-international-money-transfers-from-jan-15-2027/article-205810/), 30 December 2026 (for the reporting of the circular; paraphrased, nothing reproduced)
 - ABC Live, [RBI forex disclosure rules: what changes by 15 January](https://abclive.in/2026/12/30/rbi-forex-disclosure-rules), 30 December 2026 (for the reporting of the circular; paraphrased, nothing reproduced)
 
-This page is general information as on 30 December 2026 and is not legal advice. It will be taken down after three days.
+This page is general information as on 30 December 2026 and is not legal advice.
 
 [All current topics in Law in the News](/law-in-the-news)
