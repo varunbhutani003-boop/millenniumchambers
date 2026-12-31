@@ -1,18 +1,19 @@
 # Cyber Fraud: How to Complain on 1930 and When the Bank Must Refund
 
-## Online payment fraud: the first steps, the bank's liability and the rules changing on 1 January 2027
+## Online payment fraud: the first steps, the bank's liability and the rules from 1 January 2027
 
-**In short:** Call 1930 at once, file a complaint on cybercrime.gov.in and inform the bank in writing. In a third-party breach, a customer who reports within three working days has zero liability under the rules in force until 31 December 2026. From 1 January 2027 that window becomes five calendar days.
+**In short:** Call 1930 at once, file a complaint on cybercrime.gov.in and inform the bank in writing. For a transaction on or after 1 January 2027, a commercial bank's customer has zero liability in a third-party breach if the fraud is reported within five calendar days of its occurrence. For a transaction up to 31 December 2026 the window is three working days from the bank's alert.
 
-When money leaves an account through a fraudulent UPI, card or net banking transaction, two things decide whether it comes back: how quickly it is reported, and who was at fault. This page explains what to do in the first hours, the Reserve Bank of India's rules on a customer's liability, and what changes from 1 January 2027.
+When money leaves an account through a fraudulent UPI, card or net banking transaction, two things decide whether it comes back: how quickly it is reported, and who was at fault. This page explains what to do in the first hours, the Reserve Bank of India's rules on a customer's liability, and what changed from 1 January 2027.
 
 Advocate Varun Bhutani of Millennium Chambers, Sector 38, Gurugram, began his career at a firm specialising in cyber law and has spoken publicly on digital scams and recovery of money. This page is general information.
 
 ### Old and new rules compared
 
-| Point | Until 31 December 2026 | From 1 January 2027 (commercial banks) |
+| Point | Transaction up to 31 December 2026 | Transaction from 1 January 2027 (commercial banks) |
 | --- | --- | --- |
-| Reporting window for zero liability in a third-party breach | Three working days | Five calendar days |
+| Reporting window for zero liability in a third-party breach | Three working days from the bank's alert | Five calendar days from the fraud |
+| Third-party breach reported later than that | Liability capped by account type for reports in four to seven working days, then the bank's policy | The bank's policy |
 | Fraud where the customer was tricked or coerced | Rules cover unauthorised transactions | Expressly covered |
 | Burden of proof | On the bank | On the bank |
 
@@ -23,7 +24,7 @@ Advocate Varun Bhutani of Millennium Chambers, Sector 38, Gurugram, began his ca
 3. **Inform your bank** through its official app, branch or helpline, block the card or UPI handle, and ask for a written or SMS acknowledgment with the time.
 4. **Save the evidence:** SMS alerts, transaction reference numbers, screenshots, call logs and the fraudster's numbers or links.
 
-### The bank's liability until 31 December 2026
+### Transactions up to 31 December 2026
 
 Under the Reserve Bank's 2017 instructions on unauthorised electronic banking transactions:
 
@@ -35,13 +36,13 @@ Under the Reserve Bank's 2017 instructions on unauthorised electronic banking tr
 
 - The burden of proving the customer's liability is on the bank.
 
-### What changes from 1 January 2027
+### Transactions from 1 January 2027
 
 The Reserve Bank issued amendment directions on 24 June 2026 that apply to electronic banking transactions from 1 January 2027. For commercial banks:
 
 - **Wider cover:** the rules extend beyond unauthorised transactions to fraud where the customer was tricked into giving credentials, or approved a transaction under coercion or duress.
 
-- **Reporting window:** in a third-party breach, the customer has zero liability if the fraud is reported within five calendar days.
+- **Reporting window:** in a third-party breach, the customer has zero liability if the fraud is reported within five calendar days of its occurrence. After that, the bank's own policy decides the customer's liability.
 
 - **Faster decisions:** the bank must resolve the complaint within 45 calendar days for domestic fraud and 60 calendar days for cross-border fraud.
 
@@ -80,7 +81,7 @@ For transactions from 1 January 2027, a commercial bank must resolve it within 4
 ## Sources
 
 - Reserve Bank of India instructions of 2017 on customer liability in unauthorised electronic banking transactions
-- Reserve Bank of India amendment directions dated 24 June 2026
+- [Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543), dated 24 June 2026
 - Information Technology Act, 2000, Section 46
 
 Related: [consumer court in Gurgaon](/consumer-court-gurgaon-complaint) | [DPDP Act compliance for startups](/dpdp-act-compliance-startups-india) | [about Advocate Varun Bhutani](/varun-bhutani-advocate-gurugram)

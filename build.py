@@ -148,7 +148,7 @@ GUIDES = [
     ("send-legal-notice-recovery-of-money-india", "Sending a legal notice for money", "When a notice is compulsory, what it contains and how to send it."),
     ("salary-not-paid-full-and-final-settlement-india", "Unpaid salary and full and final", "The two-working-day rule and how to claim unpaid wages."),
     ("consumer-complaint-ecommerce-insurance-company", "Complaints against online sellers and insurers", "Grievance officer, helpline, ombudsman and consumer commission."),
-    ("cyber-fraud-complaint-1930-bank-refund", "Cyber fraud and bank refunds", "The 1930 helpline and the RBI rules changing on 1 January 2027."),
+    ("cyber-fraud-complaint-1930-bank-refund", "Cyber fraud and bank refunds", "The 1930 helpline and the RBI rules that apply from 1 January 2027."),
 ]
 
 # Guides grouped by topic, so no page has to print all of them in one long list.

@@ -2,21 +2,21 @@
 
 ## MCA filings at a glance
 
-MCA filings are the forms a company files with the Registrar of Companies on the Ministry of Corporate Affairs portal. For the financial year 2025-26 the MCA has allowed AOC-4 to be filed up to 31 December 2026, and MGT-7 or MGT-7A up to 31 January 2027, without additional fees (General Circular No. 05/2026). A form filed after those dates pays the additional fee counted from its original due date, and the relief does not extend the time for holding the AGM.
+MCA filings are the forms a company files with the Registrar of Companies on the Ministry of Corporate Affairs portal. For the financial year 2025-26 AOC-4, MGT-7 and MGT-7A can all be filed up to 31 January 2027 without additional fees. The date for AOC-4 was 31 December 2026 until the MCA extended it by General Circular No. 07/2026 of 30 December 2026; the date for MGT-7 and MGT-7A comes from General Circular No. 05/2026. A form filed after 31 January 2027 pays the additional fee counted from its original due date, and the relief does not extend the time for holding the AGM.
 
 | Form | What it is for | Due |
 | --- | --- | --- |
 | INC-20A | Declaration that business can commence | Within 180 days of incorporation |
 | ADT-1 | Appointment of auditor | Within 15 days of the AGM that appoints the auditor |
-| AOC-4 | Audited financial statements | Within 30 days of the AGM (FY 2025-26: up to 31 December 2026 without additional fee) |
+| AOC-4 | Audited financial statements | Within 30 days of the AGM (FY 2025-26: up to 31 January 2027 without additional fee) |
 | MGT-7A or MGT-7 | Annual return | Within 60 days of the AGM (FY 2025-26: up to 31 January 2027 without additional fee) |
 | DPT-3 | Outstanding loans and money that is not a deposit | 30 June each year |
 | MSME-1 | Dues to micro and small suppliers beyond 45 days | Half-yearly |
 | DIR-3 KYC Web | Director's KYC | Once in three financial years, by 30 June |
 
-### If you miss 31 December 2026 or 31 January 2027
+### If you miss 31 January 2027
 
-The form can still be filed, but the relief is lost. The additional fee for AOC-4, MGT-7 and MGT-7A is Rs 100 for each day of delay, for each form, with no upper limit, and it runs from the original due date and not from the end of the extension. For a company that held its AGM on 30 September 2026, AOC-4 was originally due by 30 October 2026, so a filing on 1 January 2027 is 63 days late and pays an additional fee of Rs 6,300. The annual return was due by 29 November 2026 and is counted from there after 31 January 2027. Late filing can also lead to separate penalties on the company and its officers.
+The form can still be filed, but the relief is lost. The additional fee for AOC-4, MGT-7 and MGT-7A is Rs 100 for each day of delay, for each form, with no upper limit, and it runs from the original due date and not from the end of the extension. For a company that held its AGM on 30 September 2026, AOC-4 was originally due by 30 October 2026, so a filing on 1 February 2027 is 94 days late and pays an additional fee of Rs 9,400. The annual return was due by 29 November 2026, so on the same day it is 64 days late and pays Rs 6,400. Late filing can also lead to separate penalties on the company and its officers.
 
 ## What a new private company has to file, and which forms it can file on its own
 
@@ -128,10 +128,10 @@ For changes that need a resolution as well as a form, such as new shares, a chan
 The first auditor is appointed within 30 days of incorporation and intimated in Form ADT-1. Form INC-20A, the declaration of commencement of business, is due within 180 days.
 
 **What is the last date for AOC-4 and MGT-7A for FY 2025-26?**
-Without additional fees, AOC-4 can be filed up to 31 December 2026 and MGT-7 or MGT-7A up to 31 January 2027, under MCA General Circular No. 05/2026.
+31 January 2027 for both, without additional fees. AOC-4 was extended from 31 December 2026 by MCA General Circular No. 07/2026 of 30 December 2026. MGT-7 and MGT-7A were extended to the same date by General Circular No. 05/2026.
 
-**What is the late fee for AOC-4 after 31 December 2026?**
-Rs 100 a day, with no upper limit, counted from the original due date. For an AGM held on 30 September 2026 that means from 30 October 2026, so the fee is Rs 6,300 on 1 January 2027 and grows by Rs 100 a day.
+**What is the late fee for AOC-4 after 31 January 2027?**
+Rs 100 a day, with no upper limit, counted from the original due date. For an AGM held on 30 September 2026 that means from 30 October 2026, so the fee is Rs 9,400 on 1 February 2027 and grows by Rs 100 a day.
 
 **Does a company with no business have to file annual returns?**
 Yes. A company with no turnover still has its accounts audited and files its annual forms.
@@ -141,7 +141,8 @@ For a small company, yes for many routine forms: ADT-1, DIR-3 KYC Web, MSME-1, D
 
 ## Sources
 
-- MCA General Circular No. 05/2026 (annual filing for financial year 2025-26)
+- MCA General Circular No. 07/2026 dated 30 December 2026 (AOC-4 for financial year 2025-26), listed under Circulars on [mca.gov.in](https://www.mca.gov.in/content/mca/global/en/home.html)
+- MCA General Circular No. 05/2026 dated 24 October 2026 (annual filing for financial year 2025-26)
 - Companies Act, 2013, Sections 10A, 92, 96, 137, 139 and 403
 - Companies (Registration Offices and Fees) Rules, 2014 (additional fee for delay)
 
