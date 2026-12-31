@@ -321,7 +321,7 @@
  },
  "law-in-the-news": {
   "date": "2026-12-31",
-  "hash": "a6f65764e26a"
+  "hash": "02a8e34397ab"
  },
  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
   "date": "2026-12-24",
@@ -382,6 +382,10 @@
  "law-in-the-news/source-2026-12-30-rbi-forex-customer-service-circular": {
   "date": "2026-12-30",
   "hash": "5147f704e6f7"
+ },
+ "law-in-the-news/source-2026-12-31-trai-network-outage-qos-amendment-regulations": {
+  "date": "2026-12-31",
+  "hash": "a260602e32da"
  },
  "law-in-the-news/us-2026-12-24-tesla-cybercab-self-certification": {
   "date": "2026-12-24",
