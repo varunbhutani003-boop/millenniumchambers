@@ -6,6 +6,8 @@ Each issue covers the Indian startup funding rounds of the week and the regulato
 
 Also by Varun Bhutani: [DPDP is not a paper tiger: A candid note to founders](https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders), a column in Bar & Bench (21 December 2026), and the [DPDP website checklist for founders](/dpdp-website-checklist-founders).
 
+- **[Trade Marks Bill introduced, company law bill held over: 2026 funding in numbers](/startup-insights/2026-12-31)** (31 December 2026). The Winter session ended without the Corporate Laws Bill; the Trade Marks Bill goes to committee; RBI's recovery call hours apply from 1 January; trackers put 2026 funding at US$11 to 13 Bn.
+
 - **[GST amendment bills cleared by Parliament: what changes in 2027](/startup-insights/2026-12-29)** (29 December 2026). Arrest power to go and prosecution to start at ₹5 Cr once the bills get assent; the IT Ministry opens an AI consultation until 31 January; AOC-4 free window closes on 31 December; late-December funding rounds.
 
 - **[New e-commerce rules from 1 January 2027: what online sellers must change](/startup-insights/2026-12-22)** (22 December 2026). Discounts must show the lowest price of the last 30 days, sponsored listings need a label and a yearly dark-pattern self-audit begins; SEBI clears easier SME IPO terms; early-week funding rounds.
