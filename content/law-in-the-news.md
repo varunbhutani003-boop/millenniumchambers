@@ -8,9 +8,9 @@ The United States pages explain what has happened there and what it means for In
 
 ### India
 
+- **[WhatsApp SIM binding from 1 January 2027: what the rules say](/law-in-the-news/india-2026-12-31-whatsapp-sim-binding-telecom-cyber-security-rules)** (31 December 2026). New WhatsApp, Telegram and Signal accounts need the SIM of the registered number in the phone from 1 January 2027, under directions issued to the apps under the Telecommunications (Telecom Cyber Security) Rules, 2024, and existing accounts are checked in stages.
 - **[Patanjali Foods buyback on hold: what SEBI's rules say](/law-in-the-news/india-2026-12-30-patanjali-foods-buyback-sebi-rules)** (30 December 2026). A listed company must announce a buyback within two working days of the board resolution, use at least seventy-five per cent of the amount and cannot withdraw the offer after the public announcement, under the SEBI (Buy-Back of Securities) Regulations, 2018.
 - **[Jio drops its ₹199 pack: what TRAI's tariff rules allow](/law-in-the-news/india-2026-12-29-jio-plan-withdrawn-trai-tariff-rules)** (29 December 2026). Prepaid mobile prices are left to the operator under the Telecommunication Tariff Order, 1999, which still requires thirty days' notice before a tariff plan is ended and a report to TRAI within seven working days.
-- **[New BIS standard for children's plastic tableware: is it binding?](/law-in-the-news/india-2026-12-28-bis-standard-children-plastic-tableware)** (28 December 2026). IS 20326:2026 bars BPA and PVC in children's plastic bowls, cups and cutlery, and under the Bureau of Indian Standards Act, 2016 it becomes compulsory only if the Government notifies the goods by a Gazette order.
 
 ### United States
 
@@ -30,6 +30,7 @@ The judgment, notification, Bill or official release that people are searching f
 
 These pages were correct to their sources on the date shown and have not been updated since. Check the current position before relying on one.
 
+- **[New BIS standard for children's plastic tableware: is it binding?](/law-in-the-news/india-2026-12-28-bis-standard-children-plastic-tableware)** (28 December 2026). IS 20326:2026 bars BPA and PVC in children's plastic bowls, cups and cutlery, and under the Bureau of Indian Standards Act, 2016 it becomes compulsory only if the Government notifies the goods by a Gazette order.
 - **[Indian Standard Time Rules, 2026: the official release](/law-in-the-news/source-2026-12-27-indian-standard-time-rules-2026-release)** (27 December 2026). The Government's press release on the rules that make Indian Standard Time the common time reference for legal and commercial purposes, reproduced in full from the Press Information Bureau, with a note on the 180-day period before they come into force.
 - **[BGIS 2027 and its prize pool: what the gaming law allows](/law-in-the-news/india-2026-12-27-bgis-2027-esports-prize-money-law)** (27 December 2026). The Promotion and Regulation of Online Gaming Act, 2025 bans online money games but lets a registered e-sport carry performance-based prize money, provided nobody places a stake.
 - **[H-1B approvals in 2026: the $100,000 payment and the draw](/law-in-the-news/us-2026-12-27-h1b-100000-payment-weighted-draw)** (27 December 2026). A court order has set aside the guidance behind the 100,000 dollar payment while the government appeals, and the H-1B draw now gives a higher-paid job up to four entries.
