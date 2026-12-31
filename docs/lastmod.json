@@ -320,8 +320,8 @@
   "hash": "993a23aa050b"
  },
  "law-in-the-news": {
-  "date": "2026-12-30",
-  "hash": "9166cb55cb1f"
+  "date": "2026-12-31",
+  "hash": "a6f65764e26a"
  },
  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
   "date": "2026-12-24",
@@ -350,6 +350,10 @@
  "law-in-the-news/india-2026-12-30-patanjali-foods-buyback-sebi-rules": {
   "date": "2026-12-30",
   "hash": "4b15180f4110"
+ },
+ "law-in-the-news/india-2026-12-31-whatsapp-sim-binding-telecom-cyber-security-rules": {
+  "date": "2026-12-31",
+  "hash": "121a12591e08"
  },
  "law-in-the-news/source-2026-12-24-ecommerce-amendment-rules-2026": {
   "date": "2026-12-24",
