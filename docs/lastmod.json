@@ -320,8 +320,8 @@
   "hash": "993a23aa050b"
  },
  "law-in-the-news": {
-  "date": "2026-12-31",
-  "hash": "02a8e34397ab"
+  "date": "2027-01-01",
+  "hash": "606713b5b494"
  },
  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
   "date": "2026-12-24",
@@ -354,6 +354,10 @@
  "law-in-the-news/india-2026-12-31-whatsapp-sim-binding-telecom-cyber-security-rules": {
   "date": "2026-12-31",
   "hash": "121a12591e08"
+ },
+ "law-in-the-news/india-2027-01-01-uk-trade-pact-whisky-car-duty-cut": {
+  "date": "2027-01-01",
+  "hash": "3b3cc09add5d"
  },
  "law-in-the-news/source-2026-12-24-ecommerce-amendment-rules-2026": {
   "date": "2026-12-24",
