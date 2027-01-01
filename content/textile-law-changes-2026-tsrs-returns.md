@@ -12,10 +12,11 @@ For the wider picture, including late payment, handloom and "organic" claims, se
 
 | Date | What happens |
 | --- | --- |
-| 31 December 2026 | Last day, as now notified, of the duty exemption on imported cotton and of the RoSCTL rebate on garment and made-up exports |
+| 31 December 2026 | Last day, as now notified, of the RoSCTL rebate on garment and made-up exports |
 | 1 January 2027 | Amended e-commerce rules begin: thirty-day prior price, sponsored labels, yearly dark-pattern self-audit |
 | 30 April 2027 | Annual Statistical Return due, showing the position on 31 March 2027 |
 | 13 May 2027 | Main duties under the Digital Personal Data Protection Act, 2023 begin |
+| 30 June 2027 | Last day of the customs duty exemption on imported cotton, extended from 31 December 2026 |
 
 ## Compulsory returns to the Textile Commissioner
 
@@ -79,7 +80,9 @@ The India-UK trade agreement has been in force since 15 July 2026 and removes UK
 
 The agreement with the European Union was signed on 16 December 2026 but does not apply yet. Provisional application is targeted for the summer of 2027, so a quotation for spring delivery should still assume the present duty of up to 12 per cent.
 
-Two domestic supports end on 31 December 2026 as now notified: the customs duty exemption on imported cotton and the RoSCTL rebate on garment and made-up exports. No extension of either had been found when this page was written. Do not price a January order on the footing that they will continue.
+The customs duty exemption on imported cotton now runs up to 30 June 2027. It was due to end on 31 December 2026, and Notification No. 48/2026-Customs, G.S.R. 1138(E), issued that day, replaced the closing date in Notification No. 19/2026-Customs of 30 May 2026.
+
+The RoSCTL rebate on garment and made-up exports was notified only up to 31 December 2026. On 1 January 2027 no notification extending it had been found. Do not price a new export order on the footing that the rebate will continue until one is issued.
 
 ## Seven things to do before the end of January
 
@@ -110,6 +113,9 @@ Up to Rs 1,000 for a person and up to Rs 1 lakh for a company, with a further da
 **When is the first annual textile return due?**
 The return showing the position on 31 March 2027 is due by 30 April 2027. A new unit files when commercial production starts.
 
+**Is cotton import duty-free in 2027?**
+Yes, up to 30 June 2027. Notification No. 48/2026-Customs of 31 December 2026 extended the customs duty exemption on imported cotton by six months.
+
 **Can I advertise a discount from MRP after 1 January 2027?**
 An online seller announcing a price cut must also show the prior price, which is the lowest price of the last thirty days.
 
@@ -131,7 +137,8 @@ An online seller announcing a price cut must also show the prior price, which is
 - [Occupational Safety, Health and Working Conditions Code, 2020, Bill text (PRS Legislative Research)](https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf)
 - [Press Information Bureau, Labour Codes and the textile sector, 29 November 2025](https://pib.gov.in/FactsheetDetails.aspx?Id=150508)
 - [SGC, summary of the Uttar Pradesh labour rules, September 2026](https://www.sgcms.com/regulatory-updates/uttar-pradesh-code-on-wages-rules-2026/)
-- [Press Information Bureau, cotton import duty exemption to 31 December 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2330823)
+- [Notification No. 48/2026-Customs, G.S.R. 1138(E), 31 December 2026, cotton import duty exemption to 30 June 2027 (Gazette of India)](https://egazette.gov.in/WriteReadData/2026/279209.pdf)
+- [Press Information Bureau, earlier extension of the cotton exemption to 31 December 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2330823)
 - [Deccan Herald, RoSCTL extended to 31 December 2026](https://www.deccanherald.com/india/ministry-of-textiles-extends-rosctl-scheme-for-apparel-made-ups-exports-by-3-months-4165946)
 - [FashionUnited, India-EU trade agreement signed, December 2026](https://fashionunited.uk/news/business/india-and-eu-sign-landmark-free-trade-agreement-eliminating-duties-on-textiles-apparel-and-leather/2026121891908)
 - [FashionUnited, India-UK trade agreement and textiles, 16 July 2026](https://fashionunited.in/news/business/india-uk-fta-comes-into-effect-zero-duty-access-for-indian-textiles-and-apparel-in-the-uk/2026071655353)
