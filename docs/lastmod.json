@@ -321,7 +321,7 @@
  },
  "law-in-the-news": {
   "date": "2027-01-01",
-  "hash": "606713b5b494"
+  "hash": "84f55e0e1ee4"
  },
  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
   "date": "2026-12-24",
@@ -390,6 +390,10 @@
  "law-in-the-news/source-2026-12-31-trai-network-outage-qos-amendment-regulations": {
   "date": "2026-12-31",
   "hash": "a260602e32da"
+ },
+ "law-in-the-news/source-2027-01-01-fast-ds-foreign-assets-deadline-extension": {
+  "date": "2027-01-01",
+  "hash": "52e1f309446c"
  },
  "law-in-the-news/us-2026-12-24-tesla-cybercab-self-certification": {
   "date": "2026-12-24",
