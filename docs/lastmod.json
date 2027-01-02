@@ -320,8 +320,8 @@
   "hash": "993a23aa050b"
  },
  "law-in-the-news": {
-  "date": "2027-01-01",
-  "hash": "84f55e0e1ee4"
+  "date": "2027-01-02",
+  "hash": "6773a5c68143"
  },
  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
   "date": "2026-12-24",
@@ -358,6 +358,10 @@
  "law-in-the-news/india-2027-01-01-uk-trade-pact-whisky-car-duty-cut": {
   "date": "2027-01-01",
   "hash": "3b3cc09add5d"
+ },
+ "law-in-the-news/india-2027-01-02-icici-bank-app-outage-rbi-technology-rules": {
+  "date": "2027-01-02",
+  "hash": "ebab1ee07175"
  },
  "law-in-the-news/source-2026-12-24-ecommerce-amendment-rules-2026": {
   "date": "2026-12-24",
