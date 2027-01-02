@@ -8,9 +8,9 @@ The United States pages explain what has happened there and what it means for In
 
 ### India
 
+- **[ICICI Bank app outage: what RBI's technology rules require](/law-in-the-news/india-2027-01-02-icici-bank-app-outage-rbi-technology-rules)** (2 January 2027). The Reserve Bank's technology Directions require a bank to keep its service channels available and to test its recovery every half year, but they fix no maximum downtime, and compensation is owed only on a failed payment that is not reversed in time.
 - **[Whisky and car duty cuts from 1 January 2027: the UK pact](/law-in-the-news/india-2027-01-01-uk-trade-pact-whisky-car-duty-cut)** (1 January 2027). A customs notification of 30 December 2026 lowers the duty on whisky, beer, other spirits and a yearly quota of cars imported from the United Kingdom, and the lower rate is available only on proof of United Kingdom origin.
 - **[WhatsApp SIM binding from 1 January 2027: what the rules say](/law-in-the-news/india-2026-12-31-whatsapp-sim-binding-telecom-cyber-security-rules)** (31 December 2026). New WhatsApp, Telegram and Signal accounts need the SIM of the registered number in the phone from 1 January 2027, under directions issued to the apps under the Telecommunications (Telecom Cyber Security) Rules, 2024, and existing accounts are checked in stages.
-- **[Patanjali Foods buyback on hold: what SEBI's rules say](/law-in-the-news/india-2026-12-30-patanjali-foods-buyback-sebi-rules)** (30 December 2026). A listed company must announce a buyback within two working days of the board resolution, use at least seventy-five per cent of the amount and cannot withdraw the offer after the public announcement, under the SEBI (Buy-Back of Securities) Regulations, 2018.
 
 ### United States
 
@@ -30,6 +30,7 @@ The judgment, notification, Bill or official release that people are searching f
 
 These pages were correct to their sources on the date shown and have not been updated since. Check the current position before relying on one.
 
+- **[Patanjali Foods buyback on hold: what SEBI's rules say](/law-in-the-news/india-2026-12-30-patanjali-foods-buyback-sebi-rules)** (30 December 2026). A listed company must announce a buyback within two working days of the board resolution, use at least seventy-five per cent of the amount and cannot withdraw the offer after the public announcement, under the SEBI (Buy-Back of Securities) Regulations, 2018.
 - **[Used vehicle sales from 1 January: the official release](/law-in-the-news/source-2026-12-29-used-vehicle-dealer-transfer-rules-release)** (29 December 2026). The Government's press release on the rules that give an owner ten days to take a vehicle back from an authorised dealer and move it into the dealer's name after six months, reproduced in full from the Press Information Bureau.
 - **[Jio drops its ₹199 pack: what TRAI's tariff rules allow](/law-in-the-news/india-2026-12-29-jio-plan-withdrawn-trai-tariff-rules)** (29 December 2026). Prepaid mobile prices are left to the operator under the Telecommunication Tariff Order, 1999, which still requires thirty days' notice before a tariff plan is ended and a report to TRAI within seven working days.
 - **[MSME delayed payments: the Government's reply in full](/law-in-the-news/source-2026-12-28-msme-delayed-payments-rajya-sabha-reply)** (28 December 2026). The Government's press release on what Central bodies owe to MSME suppliers, the delayed payment cases pending in each State and the provisions of the MSMED (Amendment) Act, 2026 now in force, reproduced in full from the Press Information Bureau.
