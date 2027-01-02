@@ -321,7 +321,7 @@
  },
  "law-in-the-news": {
   "date": "2027-01-02",
-  "hash": "6773a5c68143"
+  "hash": "59fc7a2c3320"
  },
  "law-in-the-news/india-2026-12-24-fog-flight-delay-passenger-rights": {
   "date": "2026-12-24",
@@ -398,6 +398,10 @@
  "law-in-the-news/source-2027-01-01-fast-ds-foreign-assets-deadline-extension": {
   "date": "2027-01-01",
   "hash": "52e1f309446c"
+ },
+ "law-in-the-news/source-2027-01-02-gst-e-invoice-reverse-charge-notification": {
+  "date": "2027-01-02",
+  "hash": "ef7c6f3f3446"
  },
  "law-in-the-news/us-2026-12-24-tesla-cybercab-self-certification": {
   "date": "2026-12-24",
